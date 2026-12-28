@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering
+\singlespacing
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{Configuration} & \thsub{TTFT}{median (s)} & \thsub{Latency}{median (s)} & \thsub{Latency}{p95 (s)} & \thsub{Output tokens}{mean} & \thsub{Decode rate}{(tok/s)} \\
+\midrule
+AMALIA 9B DPO & 0.10 & 0.28 & 4.56 & 40.3 & 70.6 \\
+EuroLLM 9B 2512 & 0.09 & 0.33 & 6.43 & 61.7 & 70.1 \\
+Qwen3.5 9B & 0.15 & 0.19 & 0.48 & 10.8 & 76.6 \\
+Ministral 3 8B & 0.08 & 0.19 & 0.64 & 18.8 & 76.6 \\
+Nemotron Nano 9B v2 & 0.24 & 0.45 & 3.56 & 32.5 & 62.5 \\
+Llama 3.1 8B & 0.09 & 0.12 & 0.44 & 10.5 & 86.5 \\
+\bottomrule
+\end{tabular}
+\caption{TTFT, end-to-end latency, output length and generation speed on National Exams PT, RTX 5060 Ti.}
+\label{tab:rq2-exam-cost}
+\end{table}

@@ -1,0 +1,68 @@
+{
+  "id": "eu-mmlu-additional-300-20261107",
+  "status": "frozen_before_this_experiment_inference",
+  "objective": "Exploratory comparison on 300 additional language-screened EU-MMLU questions across six subjects, 50 per subject.",
+  "prior_results_known": true,
+  "selection_file": "experiments/eu_mmlu_additional_300/selection.json",
+  "selection_sha256": "17acf5a6e6ff18f349aa6201639551258a99bfd4bdeab25a10cdf94a3c49d901",
+  "prior_protocol_sha256": "e3215a12220e135a356a0513c4e332d66662d3a1ec7c5f970124cd1a82047c09",
+  "models": [
+    {
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "quantization": "Q4_K_M",
+      "runtime": "Ollama",
+      "runtime_version": "0.40.13",
+      "chat_template": "sha256:948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85"
+    },
+    {
+      "model": "qwen2.5:7b-instruct",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "quantization": "Q4_K_M",
+      "runtime": "Ollama",
+      "runtime_version": "0.40.13",
+      "chat_template": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175"
+    },
+    {
+      "model": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+      "digest": "6c3989a047a7f46a0b5c241e4b6a8c7ce1f3381390f7ce9b91afb40ebd40d3d2",
+      "quantization": "Q4_K_M",
+      "runtime": "Ollama",
+      "runtime_version": "0.40.13",
+      "chat_template": "sha256:62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef"
+    },
+    {
+      "model": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+      "digest": "10012c2e84134e5f979d7ca64435fbaa1275d20216b1c9a973d27afc77f28fe9",
+      "quantization": "Q4_K_M",
+      "runtime": "Ollama",
+      "runtime_version": "0.40.13",
+      "chat_template": "sha256:62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef"
+    }
+  ],
+  "system_prompt": "És um assistente. Responde apenas com a letra maiúscula da opção escolhida.",
+  "user_suffix": "\n\nResponde apenas com A, B, C ou D, sem explicações.",
+  "generation": {
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 16,
+    "num_ctx": 4096
+  },
+  "endpoint": "/api/chat",
+  "schedule": "The 300 preselected questions in fixed shuffled order split into five blocks of 60; for block b, model order rotates left by b modulo four. Each model completes all 60 questions of the block before the next model.",
+  "scorer_archive": "results/provenance/eu_mmlu_ptpt_holdout_20261106_code/experiments/eu_mmlu_ptpt_holdout/scoring.py",
+  "scorer_sha256": "6f6200098958b78f485669fc573264f79d283511be3e906f1c60ccf4fbd67eaf",
+  "archive_manifest_sha256": "af5b9783bd9b8225b5eefafe751717c4ac0b549e77a197d1791350dbafe4cf2c",
+  "preflight": "Verify source, selection and language-screen inputs, scorer archive, model digests, templates, runtime, mains power and all rendered prompts; recheck identity before each model block.",
+  "analysis": "Strict exact uppercase A-D accuracy and format compliance overall and per subject, diagnostic parser, error and generation-limit counts, and paired outcomes. Descriptive only; no significance claims.",
+  "deadline_utc": "2026-11-08T09:57:25.993546+00:00",
+  "deadline_policy": "The runner stops before the next request at the deadline, measured as 18 hours from the paired run start. A stopped run is incomplete and cannot be scored as the full sample.",
+  "failure_policy": "Backend errors are recorded individually; stop and leave the run incomplete after three consecutive backend errors. No silent retries or resumption.",
+  "limitations": [
+    "Selected after the previous EU-MMLU results and language anomaly were known; not an independent preregistered replication.",
+    "Only six subjects; management has no remaining automatically eligible questions and is excluded. Equal 50-question strata do not represent the full benchmark.",
+    "Automatic language screening and exact German matching do not certify pt-PT variety, translation correctness or answer keys.",
+    "Public data may occur in model training; translator independence from model teams is not established.",
+    "Different model templates, weights, quantization, order and runtime state confound comparisons. The chat endpoint differs from earlier runs; no direct comparison to published EU-MMLU scores."
+  ]
+}

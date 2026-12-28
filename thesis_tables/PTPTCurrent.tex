@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\singlespacing
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \tblspan{5}{National Exams PT} & \tblspan{2}{Documents} \\
+\cmidrule(lr){2-6}\cmidrule(l){7-8}
+\rowcolor{tblhead}\textbf{Configuration} &\textbf{Overall} & \textbf{Maths} & \textbf{Science} & \textbf{PT} & \textbf{Hum./Soc.} & \textbf{Qasper} & \textbf{XFUND} \\
+\midrule
+AMALIA 9B DPO & 48.4 & 16.5 & 38.5 & 50.6 & 61.9 & 6.3 & 0.5 \\
+EuroLLM 9B 2512 & 46.7 & 15.9 & 37.2 & 47.1 & 60.2 & 6.2 & 1.0 \\
+Qwen3.5 9B & 69.2 & 31.0 & 66.3 & 67.0 & 81.4 & 17.4 & 13.1 \\
+Ministral 3 8B & 60.3 & 21.7 & 55.5 & 55.3 & 74.2 & 10.7 & 12.0 \\
+Nemotron Nano 9B v2 & 57.2 & 40.9 & 48.4 & 51.4 & 67.8 & 10.2 & 4.7 \\
+Llama 3.1 8B & 30.2 & 15.9 & 23.2 & 32.5 & 37.6 & 14.2 & 8.4 \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy (\%) on National Exams PT, each item counting equally, and share (\%) of document tasks completed.}
+\label{tab:rq2-exams}
+\end{table}

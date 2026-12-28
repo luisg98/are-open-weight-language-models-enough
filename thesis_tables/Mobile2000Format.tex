@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+\textbf{Build} & \thsub{Frozen}{score (\%)} & \thsub{v3}{score (\%)} & \thsub{v3, 10 s / 30 s}{(\%)} & \thsub{Format}{compliance (\%)} & \thsub{Unparseable}{(items)} & \thsub{Capped}{(\%)} & \thsub{Summed}{time (min)} \\
+\midrule
+\tblgroup{8}{IPHONE 14 PRO, 6 GB} \\
+\hspace{0.75em}Qwen2.5 3B & 44.3 & 44.3 & 38.0 / 44.3 & 59.3 & 85 & 0.0 & 175.7 \\
+\hspace{0.75em}Llama 3.2 3B & 35.8 & 35.8 & 31.1 / 35.8 & 72.5 & 260 & 0.8 & 205.0 \\
+\hspace{0.75em}LFM2.5 2.6B & 30.5 & 31.0 & 2.2 / 10.3 & 1.6 & 885 & 47.4 & 1511.1 \\
+\midrule
+\tblgroup{8}{IPHONE 11 PRO, 4 GB} \\
+\hspace{0.75em}Qwen2.5 1.5B & 38.2 & 38.3 & 18.3 / 31.4 & 68.9 & 105 & 2.0 & 647.4 \\
+\hspace{0.75em}LFM3-1.7B & 31.5 & 31.5 & 0.3 / 5.3 & 0.7 & 853 & 48.2 & 2045.5 \\
+\hspace{0.75em}LFM2.5 1.2B & 25.4 & 25.4 & 7.3 / 21.8 & 9.1 & 313 & 2.9 & 644.7 \\
+\hspace{0.75em}Llama 3.2 1B & 18.8 & 22.4 & 10.2 / 20.1 & 1.4 & 492 & 8.3 & 602.4 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+Format measures strict compliance regardless of correctness. Summed inference latency excludes thermal waits.
+\end{minipage}
+\caption{Scorer versions, deadlines, answer format and summed time on 2000 phone questions.}
+\label{tab:app-phone-format}
+\end{table}

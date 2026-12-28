@@ -1,0 +1,36 @@
+{
+  "container": "image of the laptop runs",
+  "image_id": "sha256:6bf06fc4f2a6acc7556d553e18c6848eb67ed35bea8276b23899962f1349d03b",
+  "control_reproduced": "164/164",
+  "docker": "29.2.1",
+  "models": {
+    "qwen4_35b": {
+      "items": 164,
+      "solved": 141,
+      "percent": 86.0,
+      "base_tests_percent": 90.9,
+      "timeouts": 0
+    },
+    "gemma4_26b": {
+      "items": 164,
+      "solved": 151,
+      "percent": 92.1,
+      "base_tests_percent": 96.3,
+      "timeouts": 1
+    },
+    "eurollm_22b": {
+      "items": 164,
+      "solved": 70,
+      "percent": 42.7,
+      "base_tests_percent": 47.6,
+      "timeouts": 5
+    },
+    "gptoss_20b": {
+      "items": 164,
+      "solved": 150,
+      "percent": 91.5,
+      "base_tests_percent": 95.7,
+      "timeouts": 1
+    }
+  }
+}

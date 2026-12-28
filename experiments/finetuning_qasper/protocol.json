@@ -1,0 +1,89 @@
+{
+  "study_id": "qasper_lfm3_rag_ft_20261201",
+  "frozen_at": "2026-12-01, before any training run or any evaluation of a non-base arm",
+  "question": "Can retrieval, LoRA fine-tuning, or both raise LFM3-1.7B on the RQ1 Qasper instrument, and how close do they bring it to the larger configurations already measured on the same RTX 5060 Ti?",
+  "hardware": "Windows desktop, NVIDIA RTX 5060 Ti 16 GB, Intel Core i7-14700KF, Ollama 0.40.18. All arms run here; nothing is merged with M1 Pro results.",
+  "evaluation_items": {
+    "file": "~/.cache/rq1-suite/datasets/longbench_qasper/test.jsonl",
+    "sha256": "bf910be71128b53b9240dd9567cf30b93bc676b4b239e4917b9bced7c61b3d94",
+    "count": 200,
+    "provenance_check": "195 of 200 items map uniquely (question + answer + abstract) to the Qasper v0.3 dev split, the other 5 include dev among their candidate matches; Qasper keeps each paper in a single split, so training on the train split shares no paper with the evaluation items. Dev and test splits are not used for training or selection."
+  },
+  "training_data": {
+    "source": "Qasper v0.3 train split, https://qasper-dataset.s3.us-west-2.amazonaws.com/qasper-train-dev-v0.3.tgz",
+    "sha256_train_json": "9458bfe76074a8fa8d1685af02bcc73537aa6d338ad20591dfaff1946bc88bf4",
+    "papers": 888,
+    "questions": 2593,
+    "validation": "10% of train papers (seed 42), all their questions; used only for checkpoint selection by validation loss",
+    "paper_text": "title, abstract and each section's name and paragraphs, joined by blank lines (Qasper JSON); figures and tables omitted. Note: LongBench contexts are a different plain-text rendering of the papers, so train and evaluation inputs differ in surface format.",
+    "target": "first annotator's answer: 'unanswerable', 'yes'/'no', extractive spans joined by ', ', or the free-form answer; questions with no usable answer are dropped",
+    "input_mode": "each question is assigned, with seed 42, to the full-paper input or to the retrieved-chunks input with probability 0.5, so one adapter serves both evaluation inputs"
+  },
+  "prompt": {
+    "template": "LongBench dataset2prompt['qasper'], identical to the RQ1 matrix",
+    "chat_format": "LFM3 chat template with enable_thinking=False, verified on 3 items to give the same prompt token counts as Ollama's lfm3 renderer with think:false (3444, 4446, 3069)",
+    "context_budget": "8192 - 2048 - 32 = 6112 prompt tokens; longer contexts are cropped head+tail (keep start and end, binary search on characters) with the LFM3 tokenizer, as in the RQ1 runtime"
+  },
+  "retrieval": {
+    "chunking": "non-overlapping 200-word chunks of the context (LongBench Table 4's 200-word setting)",
+    "top_k": 7,
+    "embedder": "embeddinggemma via Ollama /api/embed (on-device-class embedding model, 0.3B)",
+    "query_prefix": "task: question answering | query: ",
+    "document_prefix": "title: none | text: ",
+    "scoring": "cosine similarity",
+    "assembly": "selected chunks in original document order, joined by blank lines",
+    "use": "identical procedure for training inputs and evaluation inputs; evaluation retrieval is computed once and frozen before any arm is generated"
+  },
+  "fine_tuning": {
+    "base_weights": "LiquidAI/LFM3-1.7B, revision 1da06bec6a819da10b54c67e5c90972b46d81871, bf16",
+    "method": "LoRA (PEFT), rank 16, alpha 32, dropout 0.05",
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj", "g_proj", "in_proj", "out_proj", "w1", "w2", "w3"],
+    "loss": "answer tokens only (prompt masked); target ends with <|im_end|>",
+    "optimizer": "AdamW, learning rate 2e-4, cosine decay, 3% warm-up, weight decay 0.0",
+    "batch": "1 sequence per step, gradient accumulation 16",
+    "epochs": 2,
+    "precision": "bf16 weights and compute, gradient checkpointing",
+    "seed": 42,
+    "checkpoint_selection": "adapter saved at the end of each epoch; the one with the lower validation loss is used; no evaluation item is read before selection",
+    "measured": "wall-clock training time, peak allocated VRAM, GPU board energy (nvidia-smi power.draw sampled at ~8 Hz, trapezoidal integration, idle baseline before load)"
+  },
+  "export": {
+    "merge": "LoRA merged into the bf16 base",
+    "convert": "llama.cpp convert_hf_to_gguf.py (commit 1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c) to F16 GGUF",
+    "quantize": "ollama create --quantize q4_K_M",
+    "modelfile": "same RENDERER lfm3, PARSER lfm3 and PARAMETER lines as the library build lfm3:1.7b-q4_K_M",
+    "control": "the unmodified base weights go through the identical merge-free convert/quantize/create pipeline (arm own_base)"
+  },
+  "arms": {
+    "lib_base_full": "Ollama library lfm3:1.7b-q4_K_M (digest b36a103f..., the RQ1 artifact), full paper",
+    "lib_base_rag": "same build, retrieved chunks",
+    "own_base_full": "own conversion of the base weights, full paper (pipeline control)",
+    "own_base_rag": "own conversion of the base weights, retrieved chunks",
+    "ft_full": "merged LoRA build, full paper",
+    "ft_rag": "merged LoRA build, retrieved chunks"
+  },
+  "generation": "Ollama /api/generate, think:false, temperature 0, seed 42, num_ctx 8192, num_predict 2048; one generation per item and arm",
+  "primary_metric": "LongBench qa_f1_score, max over reference answers (RQ1 scorer)",
+  "pre_specified_contrasts": [
+    "own_base_rag - own_base_full",
+    "ft_full - own_base_full",
+    "ft_rag - own_base_full",
+    "ft_rag - ft_full"
+  ],
+  "statistics": "paired over the 200 items: sign-flip permutation test on the mean difference (10,000 permutations, seed 42) with Holm adjustment over the four contrasts, and percentile bootstrap 95% intervals (10,000 resamples, seed 42). The lib_base arms and the RTX reference configurations are descriptive only.",
+  "secondary": [
+    "response length (eval_count), output-cap hits (done_reason == length), prompt tokens (prompt_eval_count), latency, decode tokens/s",
+    "capability retention: own_base and ft on the RQ1 GSM8K-300 subset and IFEval-541, same protocol and scorers",
+    "phone translation (descriptive): Artificial Analysis Pipette time to first token of LFM3-1.7B by prompt length (Literature/PublishedEvidence/09_aa_mobile_phones.py); a merged adapter does not change the architecture, so the base build's phone measurements apply"
+  ],
+  "reference_rows": "RTX matrix extension Qasper F1 (Results tab:rq1-matrix-rtx-extension): Qwen3.8 27B 49.54, Gemma 4 26B-A4B 46.89, EuroLLM 22B 45.51, Qwen3 14B think:true 45.28, gpt-oss 20B 40.22",
+  "amendments": [
+    "2026-12-01, before any own-build or fine-tuned arm was generated: Ollama 0.40.18 refuses create-time quantization of GGUF imports and quantizes safetensors imports only to int4/int8/nvfp4/mxfp4/mxfp8, and running llama.cpp's llama-quantize binary was not possible at the time. The own_base and ft builds are therefore registered in Ollama from their F16 GGUF (tags lfm3-qasper-own-base:f16, lfm3-qasper-ft:f16). The pre-specified contrasts (own_base vs ft, full vs rag) stay within one precision; lib_base (Q4_K_M, the RQ1 artifact) differs from own_base in both pipeline and precision, so lib_base vs own_base is descriptive only. A Q4_K_M re-run of own_base and ft can be added if the quantize step is allowed."
+  ],
+  "limitations_known_in_advance": [
+    "one model, one seed, one adapter",
+    "train inputs use a different plain-text rendering of papers than LongBench contexts",
+    "Qasper F1 rewards brevity (RQ1 found r = -0.90 between response length and score across configurations), so part of any fine-tuning gain may be conformance to answer length rather than comprehension",
+    "embeddinggemma is not the retriever used by LongBench (text-embedding-ada-002)"
+  ]
+}

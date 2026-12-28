@@ -1,0 +1,451 @@
+{
+  "schema_version": 1,
+  "created": "2026-11-23",
+  "purpose": "Operational speed eligibility screen; not a quality benchmark",
+  "final_speed_screen_protocol_sha256": "720cc8febcedc5648dae16a8dc13b1c64a06a6a7d368f6c17abf0548fe6479c2",
+  "final_speed_screen_protocol_file_sha256": "d7d406c8b8a589f3e9331eb3ba8e4e1f3355725d7c110a3466d06b984d0b294a",
+  "merged_speed_screen_results_sha256": "830a75a182474c04668906106e728b1819ecb070da3f98dc4183f01549f7cc0c",
+  "source_protocols": {
+    "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204": {
+      "protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931",
+      "purpose": "Operational screening only, not quality benchmark scores",
+      "environment": {
+        "hardware": "Apple M1 Pro",
+        "memory_bytes": 34359738368,
+        "macos": "27.2.1",
+        "ollama_version": "0.40.16"
+      },
+      "gate": {
+        "median_decode_tokens_per_second_min": 20,
+        "p95_total_seconds_max": 30,
+        "require_complete_visible_uncapped": true
+      },
+      "context": 8192,
+      "output_cap": 2048,
+      "temperature": 0,
+      "seed": 42,
+      "cases_sha256": "291d12265e83d1d683fdfe2548f19c8e6d1b413485e639bec57a351bfba75549"
+    },
+    "720cc8febcedc5648dae16a8dc13b1c64a06a6a7d368f6c17abf0548fe6479c2": {
+      "protocol_file_sha256": "d7d406c8b8a589f3e9331eb3ba8e4e1f3355725d7c110a3466d06b984d0b294a",
+      "purpose": "Operational screening only, not quality benchmark scores",
+      "environment": {
+        "hardware": "Apple M1 Pro",
+        "memory_bytes": 34359738368,
+        "macos": "27.2.1",
+        "ollama_version": "0.40.16"
+      },
+      "gate": {
+        "median_decode_tokens_per_second_min": 20,
+        "p95_total_seconds_max": 30,
+        "require_complete_visible_uncapped": true
+      },
+      "context": 8192,
+      "output_cap": 2048,
+      "temperature": 0,
+      "seed": 42,
+      "cases_sha256": "291d12265e83d1d683fdfe2548f19c8e6d1b413485e639bec57a351bfba75549"
+    }
+  },
+  "models": {
+    "lfm2_8b_a1b": {
+      "tag": "hf.co/LiquidAI/LFM2-8B-A1B-GGUF:Q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "pass",
+      "summary": {
+        "requests": 12,
+        "valid_requests": 12,
+        "median_decode_tokens_per_second": 100.28259775972262,
+        "p95_total_seconds": 7.049506708,
+        "median_first_visible_seconds": 2.254623812,
+        "all_responses_visible": true,
+        "all_responses_uncapped": true,
+        "decision": "pass",
+        "tiers": {
+          "short": {
+            "p95_total_seconds": 2.3897956249999996,
+            "input_tokens": [
+              862,
+              870,
+              856,
+              862,
+              870,
+              856
+            ]
+          },
+          "long": {
+            "p95_total_seconds": 7.049506708,
+            "input_tokens": [
+              3292,
+              3300,
+              3286,
+              3292,
+              3300,
+              3286
+            ]
+          }
+        }
+      },
+      "model_digest": "eade222fe2ddd3cd15f4afc654030af74dfe443d14fb3b7ef710f7d79d979ced",
+      "template_sha256": "654172451bcbb1598b99cde89141ae8654f4922841874a03322a301358397d51",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "fecae387371040e93b4c117b751d30d9167627a95d62475ce876c22e78e87a57",
+      "raw_journal_sha256": "2943c781a786b0e87f6cfd8be1b179709ba979803adc793af1a21f818a8fa0df",
+      "raw_journal_record_count": 12,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "lfm3_1_7b": {
+      "tag": "lfm3:1.7b-q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "pass",
+      "summary": {
+        "requests": 12,
+        "valid_requests": 12,
+        "median_decode_tokens_per_second": 92.00750006479143,
+        "p95_total_seconds": 5.586276917,
+        "median_first_visible_seconds": 2.128013979,
+        "all_responses_visible": true,
+        "all_responses_uncapped": true,
+        "decision": "pass",
+        "tiers": {
+          "short": {
+            "p95_total_seconds": 2.4232129170000003,
+            "input_tokens": [
+              864,
+              867,
+              858,
+              864,
+              867,
+              858
+            ]
+          },
+          "long": {
+            "p95_total_seconds": 5.586276917,
+            "input_tokens": [
+              3294,
+              3297,
+              3288,
+              3294,
+              3297,
+              3288
+            ]
+          }
+        }
+      },
+      "model_digest": "b36a103fe2f8fbe9df2ceec88b9cfdf842dc04aaabe2b4677d1acf8e16570b5d",
+      "template_sha256": "39302355407942b6b0b50e1a78741740fc8a31926a4febea429526497e0e6008",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "2abf0205d755e53c13b60a97797b10c3e467a8da7979fe0101f9258051ecb2bf",
+      "raw_journal_sha256": "d635ffeef11b4ad825a6485fffb2004928325fee803a2766236db50f3c4d2abe",
+      "raw_journal_record_count": 12,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "llama31_8b": {
+      "tag": "llama3.1:8b-instruct-q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": null,
+      "template_sha256": null,
+      "runtime_version": null,
+      "identity_record_sha256": null,
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "qwen3_4b_inst": {
+      "tag": "hf.co/unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "pass",
+      "summary": {
+        "requests": 12,
+        "valid_requests": 12,
+        "median_decode_tokens_per_second": 39.408760362246994,
+        "p95_total_seconds": 14.143763542,
+        "median_first_visible_seconds": 6.086611229,
+        "all_responses_visible": true,
+        "all_responses_uncapped": true,
+        "decision": "pass",
+        "tiers": {
+          "short": {
+            "p95_total_seconds": 5.405557833,
+            "input_tokens": [
+              892,
+              892,
+              887,
+              892,
+              892,
+              887
+            ]
+          },
+          "long": {
+            "p95_total_seconds": 14.143763542,
+            "input_tokens": [
+              3443,
+              3443,
+              3438,
+              3443,
+              3443,
+              3438
+            ]
+          }
+        }
+      },
+      "model_digest": "835c4e71a3ac9703263e9209e1a3484824acda01e6882257ac90409ea3d0b829",
+      "template_sha256": "847462f2d44a4647fc97adec342e3eadf1e1d8c4b78afe80f9255bd5c42d8ec3",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "cad807b3583f0d33bd41b92af979d7f89b66623f1f0b46fc6749a9de9f8b1832",
+      "raw_journal_sha256": "10ab7ee1d20bc68d162325d6fc447b1f174ba3a82b20211d186e0003f2b7fa7b",
+      "raw_journal_record_count": 12,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "qwen35_4b_inst": {
+      "tag": "qwen3.5:4b-q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "pass",
+      "summary": {
+        "requests": 12,
+        "valid_requests": 12,
+        "median_decode_tokens_per_second": 36.95523537384244,
+        "p95_total_seconds": 14.004116333,
+        "median_first_visible_seconds": 6.099246729000001,
+        "all_responses_visible": true,
+        "all_responses_uncapped": true,
+        "decision": "pass",
+        "tiers": {
+          "short": {
+            "p95_total_seconds": 6.008278417,
+            "input_tokens": [
+              928,
+              928,
+              923,
+              928,
+              928,
+              923
+            ]
+          },
+          "long": {
+            "p95_total_seconds": 14.004116333,
+            "input_tokens": [
+              3569,
+              3569,
+              3564,
+              3569,
+              3569,
+              3564
+            ]
+          }
+        }
+      },
+      "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "template_sha256": "39302355407942b6b0b50e1a78741740fc8a31926a4febea429526497e0e6008",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "f7f8db8de88da3cfe5b39cb433d3edcecaf3bb6e5c2a82cbba34d818634840a0",
+      "raw_journal_sha256": "4608317193ff183c552343099ce4f8bd0b806d4e6afadc3440b1110885998dfa",
+      "raw_journal_record_count": 12,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "qwen35_9b_inst": {
+      "tag": "qwen3.5:9b-q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "pass",
+      "summary": {
+        "requests": 12,
+        "valid_requests": 12,
+        "median_decode_tokens_per_second": 22.208906139247738,
+        "p95_total_seconds": 26.094223792,
+        "median_first_visible_seconds": 10.984270562999999,
+        "all_responses_visible": true,
+        "all_responses_uncapped": true,
+        "decision": "pass",
+        "tiers": {
+          "short": {
+            "p95_total_seconds": 10.649637333,
+            "input_tokens": [
+              928,
+              928,
+              923,
+              928,
+              928,
+              923
+            ]
+          },
+          "long": {
+            "p95_total_seconds": 26.094223792,
+            "input_tokens": [
+              3569,
+              3569,
+              3564,
+              3569,
+              3569,
+              3564
+            ]
+          }
+        }
+      },
+      "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "template_sha256": "39302355407942b6b0b50e1a78741740fc8a31926a4febea429526497e0e6008",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "ea1f2554361e9d17801b31cda22664c356b8b64fe70efdfd0c7e4b856c784f20",
+      "raw_journal_sha256": "c0dd8c6af02e946bf804d68a4d62da8e8a316d827f6cf1546e6656924c9a7ce6",
+      "raw_journal_record_count": 12,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "gptoss_20b": {
+      "tag": "gpt-oss:20b",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": null,
+      "template_sha256": null,
+      "runtime_version": null,
+      "identity_record_sha256": null,
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "gemma4_e4b": {
+      "tag": "gemma4:e4b-it-q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": null,
+      "template_sha256": null,
+      "runtime_version": null,
+      "identity_record_sha256": null,
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "gemma4_26b_a4b": {
+      "tag": "gemma4:26b-a4b-it-q4_K_M",
+      "measurement_protocol_sha256": "720cc8febcedc5648dae16a8dc13b1c64a06a6a7d368f6c17abf0548fe6479c2",
+      "decision": "pass",
+      "summary": {
+        "requests": 12,
+        "valid_requests": 12,
+        "median_decode_tokens_per_second": 33.01290919845775,
+        "p95_total_seconds": 16.19081125,
+        "median_first_visible_seconds": 7.287053396499999,
+        "all_responses_visible": true,
+        "all_responses_uncapped": true,
+        "decision": "pass",
+        "tiers": {
+          "short": {
+            "p95_total_seconds": 6.7041098340000005,
+            "input_tokens": [
+              928,
+              932,
+              925,
+              928,
+              932,
+              925
+            ]
+          },
+          "long": {
+            "p95_total_seconds": 16.19081125,
+            "input_tokens": [
+              3569,
+              3573,
+              3566,
+              3569,
+              3573,
+              3566
+            ]
+          }
+        }
+      },
+      "model_digest": "5571076f3d70050487b26b341705799e0ab29b808164f90d20d4cf84f699d251",
+      "template_sha256": "39302355407942b6b0b50e1a78741740fc8a31926a4febea429526497e0e6008",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "6d2cfbbc5854aef819c56902ab8fb84e8b97e667b46c8779f5a26d57733129cb",
+      "raw_journal_sha256": "ab91c41cb82cb4d5af1b74b4247b3cc9bcf3a78e63d18a0d89b954b8cf7e41f2",
+      "raw_journal_record_count": 12,
+      "screen_protocol_file_sha256": "d7d406c8b8a589f3e9331eb3ba8e4e1f3355725d7c110a3466d06b984d0b294a"
+    },
+    "inkling2mini_26b": {
+      "tag": "hf.co/ggml-org/Inkling-2-Mini-GGUF:IQ4_NL",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": "4d6ea481bbb14252747b3de13deae225623dd6f7821dd9d5bd52c471b4823327",
+      "template_sha256": "c6933b6ea5ec8e66de8f0344dee6ea7cdb4d587f69fc6d0351e8a90b0bc781c1",
+      "runtime_version": "0.40.16",
+      "identity_record_sha256": "0c9b616ee89d819187e894ecb05bfb2ac5414c643b5aa4685dc502dae3feff5c",
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "ministral3_3b": {
+      "tag": "hf.co/mistralai/Ministral-3-3B-Instruct-2512-GGUF:Q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": null,
+      "template_sha256": null,
+      "runtime_version": null,
+      "identity_record_sha256": null,
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "phi4_mini": {
+      "tag": "phi4-mini:3.8b-q4_K_M",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": null,
+      "template_sha256": null,
+      "runtime_version": null,
+      "identity_record_sha256": null,
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    },
+    "lfm25_26b": {
+      "tag": "LiquidAI/lfm2.5-2.6b:q4_k_m",
+      "measurement_protocol_sha256": "fc9210f075a645042bc23d292a249c81941dc3dc480805de5ac2567b3da87204",
+      "decision": "not_measured",
+      "summary": {
+        "decision": "not_measured"
+      },
+      "model_digest": null,
+      "template_sha256": null,
+      "runtime_version": null,
+      "identity_record_sha256": null,
+      "raw_journal_sha256": null,
+      "raw_journal_record_count": 0,
+      "screen_protocol_file_sha256": "bcb27ddc1817c288eee0801af5af056f0545d2c67782bf9ea5c053d91d1f7931"
+    }
+  },
+  "conditional_gate_outcomes": {
+    "inkling2mini_26b": {
+      "decision": "not_measured_backend_unsupported",
+      "error": "unknown model architecture: 'inkling2_loop' on Ollama 0.40.16",
+      "tag_removed": true
+    },
+    "gemma4_26b_a4b": {
+      "decision": "pass",
+      "median_decode_tokens_per_second": 33.01290919845775,
+      "p95_total_seconds": 16.19081125,
+      "valid_requests": 12
+    }
+  },
+  "notes": [
+    "LFM and Qwen model speed records were measured under the preceding screen protocol; its exact screen definition and raw data checksums are retained per model.",
+    "The final Gemma 4 26B-A4B screen used the corrected official Q4_K_M GGUF tag and the same 12 cases, gate, hardware, and Ollama 0.40.16.",
+    "Gemma default NVFP4/MLX and Inkling were not speed-measured because the pinned measurement interface requires llama.cpp native tokenization."
+  ]
+}

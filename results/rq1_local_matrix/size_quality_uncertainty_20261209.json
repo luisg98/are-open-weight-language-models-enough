@@ -1,0 +1,100 @@
+{
+ "source": "gsm8k_ai2_verifier_20261208.json",
+ "scaling": {
+  "total": {
+   "r": 0.6736837885759606,
+   "r2": 0.45384984699005954,
+   "p_permutation": 0.03236,
+   "r_ci95_fisher": [
+    0.0764976146375854,
+    0.915139432850851
+   ],
+   "r2_ci95_fisher": [
+    0.005851885045240521,
+    0.8374801815585772
+   ],
+   "r2_ci95_bootstrap_configurations": [
+    0.014330472403905965,
+    0.82822773174743
+   ],
+   "r2_leave_one_out": [
+    0.23938271824093593,
+    0.5803129472534586
+   ],
+   "p_holm_two_regressions": 0.06472
+  },
+  "active": {
+   "r": 0.580941489385128,
+   "r2": 0.33749301408901083,
+   "p_permutation": 0.08068,
+   "r_ci95_fisher": [
+    -0.07677633874013004,
+    0.8863618478527774
+   ],
+   "r2_ci95_fisher": [
+    0.0,
+    0.7856373253289901
+   ],
+   "r2_ci95_bootstrap_configurations": [
+    0.01161300544584083,
+    0.7895173544035864
+   ],
+   "r2_leave_one_out": [
+    0.16283601922140864,
+    0.5181797248194359
+   ],
+   "p_holm_two_regressions": 0.08068
+  }
+ },
+ "pareto_front_share": {
+  "lfm2_8b_a1b": 1.0,
+  "lfm3_1_7b": 0.0,
+  "qwen35_4b_inst": 1.0,
+  "phi4_mini": 0.9335,
+  "gemma4_e4b": 0.9765,
+  "ministral3_3b": 0.0,
+  "gemma4_26b_a4b": 0.9925,
+  "qwen35_9b_inst": 0.0145,
+  "llama31_8b": 0.0,
+  "gptoss_20b": 0.0
+ },
+ "pareto_replicates": 2000,
+ "minimum_detectable_difference_80pct": {
+  "humaneval_plus": {
+   "unadjusted": 12.91660028778258,
+   "holm_first_step_45_pairs": 18.849017149824355
+  },
+  "gsm8k": {
+   "unadjusted": 6.308900751670107,
+   "holm_first_step_45_pairs": 9.221076399470723
+  },
+  "longbench_qasper": {
+   "unadjusted": 6.5714158076424996,
+   "holm_first_step_45_pairs": 9.622588641039997
+  },
+  "longbench_multinews": {
+   "unadjusted": 0.7504256001218663,
+   "holm_first_step_45_pairs": 1.0988555688836932
+  },
+  "ifeval": {
+   "unadjusted": 6.113977586631146,
+   "holm_first_step_45_pairs": 8.943624207641957
+  }
+ },
+ "time_budget_tests": {
+  "ifeval_10s_lfm2_8b_a1b_vs_gemma4_26b_a4b": {
+   "first_pct": 69.31608133086876,
+   "second_pct": 56.931608133086876,
+   "first_only": 131,
+   "second_only": 64,
+   "p_exact_mcnemar": 1.8299205748631178e-06
+  },
+  "ifeval_30s_gemma4_26b_a4b_vs_lfm2_8b_a1b": {
+   "first_pct": 86.87615526802219,
+   "second_pct": 73.93715341959334,
+   "first_only": 94,
+   "second_only": 24,
+   "p_exact_mcnemar": 5.56043296400384e-11
+  }
+ }
+}

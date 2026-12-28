@@ -1,0 +1,10 @@
+{"arm": "own_base_full_fewshot", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-03T12:06:15.219888+00:00"}
+{"arm": "own_base_rag_fewshot", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-03T12:45:16.460370+00:00"}
+{"arm": "ft_retention_worked", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-03T13:32:09.972739+00:00"}
+{"arm": "own_base_retention_worked", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-03T13:34:21.453150+00:00"}
+{"arm": "ft_q4_full", "model": "lfm3-qasper-ft:q4_K_M", "digest": "be1ccb4a3d3c213df9aad5b2c152354c242fb7a2767e24ae84e55444977e5cff", "ollama": "0.40.19", "started_utc": "2026-12-03T14:19:45.125496+00:00"}
+{"arm": "ft_q4_rag", "model": "lfm3-qasper-ft:q4_K_M", "digest": "be1ccb4a3d3c213df9aad5b2c152354c242fb7a2767e24ae84e55444977e5cff", "ollama": "0.40.19", "started_utc": "2026-12-03T14:21:02.297030+00:00"}
+{"arm": "own_base_q4_full", "model": "lfm3-qasper-own-base:q4_K_M", "digest": "3fca7a8ff984604b73716a1da52e47671fe7c0a68aff0db83e593e878198eace", "ollama": "0.40.19", "started_utc": "2026-12-03T14:21:55.558163+00:00"}
+{"arm": "own_base_q4_rag", "model": "lfm3-qasper-own-base:q4_K_M", "digest": "3fca7a8ff984604b73716a1da52e47671fe7c0a68aff0db83e593e878198eace", "ollama": "0.40.19", "started_utc": "2026-12-03T14:38:11.633454+00:00"}
+{"arm": "ft_q4_retention", "model": "lfm3-qasper-ft:q4_K_M", "digest": "be1ccb4a3d3c213df9aad5b2c152354c242fb7a2767e24ae84e55444977e5cff", "ollama": "0.40.19", "started_utc": "2026-12-03T14:56:26.844254+00:00"}
+{"arm": "own_base_q4_retention", "model": "lfm3-qasper-own-base:q4_K_M", "digest": "3fca7a8ff984604b73716a1da52e47671fe7c0a68aff0db83e593e878198eace", "ollama": "0.40.19", "started_utc": "2026-12-03T15:03:56.560513+00:00"}

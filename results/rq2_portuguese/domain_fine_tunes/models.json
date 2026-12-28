@@ -1,0 +1,196 @@
+{
+  "conversion": "convert_hf_to_gguf.py --outtype f16, then llama-quantize Q4_K_M; add_bos_token true for Llama and false for Qwen",
+  "request": "raw rendered text to /api/generate; Unicode NFC for the Qwen models, as their Hugging Face tokenizer applies it",
+  "parallel_requests": 4,
+  "generation": {
+    "512": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "8192": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 9216,
+      "num_predict": 8192,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    }
+  },
+  "prompts": {
+    "general/llama31": {
+      "chat_template_from": "llama31_megascience",
+      "template_sha256": "4b6dc2858f867f486adf9321b72a8d5847246984273dc7a32de3e3eff0e7b57b",
+      "stops": [
+        "<|end_of_text|>",
+        "<|eom_id|>",
+        "<|eot_id|>"
+      ]
+    },
+    "general/qwen3": {
+      "chat_template_from": "qwen3_8b_megascience",
+      "template_sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+      "stops": [
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    "science/llama31": {
+      "chat_template_from": "llama31_megascience",
+      "template_sha256": "4b6dc2858f867f486adf9321b72a8d5847246984273dc7a32de3e3eff0e7b57b",
+      "stops": [
+        "<|end_of_text|>",
+        "<|eom_id|>",
+        "<|eot_id|>"
+      ]
+    },
+    "maths/llama31": {
+      "chat_template_from": "openmath2_llama31",
+      "template_sha256": "73e87b1667d87ab7d7b579107f01151b29ce7f3ccdd1018fdc397e78be76219d",
+      "stops": [
+        "<|end_of_text|>",
+        "<|eom_id|>",
+        "<|eot_id|>"
+      ]
+    },
+    "science/qwen3": {
+      "chat_template_from": "qwen3_8b_megascience",
+      "template_sha256": "87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5",
+      "stops": [
+        "<|im_end|>",
+        "<|endoftext|>"
+      ]
+    },
+    "maths/qwen3": {
+      "chat_template_from": "qwen3_8b_oda_math",
+      "template_sha256": "a13337ea164ac47b2c1e644b6338d5e7e91cdcb58218511899c083112472730c",
+      "stops": [
+        "<|endoftext|>"
+      ]
+    }
+  },
+  "models": {
+    "llama31_base": {
+      "label": "Llama 3.1 8B (base)",
+      "repository": "unsloth/Meta-Llama-3.1-8B",
+      "revision": "e9a141a2091ea561b96483212645a2a05e6f99fc",
+      "weights_sha256": {
+        "model-00001-of-00004.safetensors": "f8b9704ab09cdeb097aa4a0a24bca96f906eec36bad63ab495bc21475058601b",
+        "model-00002-of-00004.safetensors": "c28b25e7541751056ee126627e007f8d4288319733285e9f7b17b9ff6eb313f0",
+        "model-00003-of-00004.safetensors": "d8e9504dd4e4a146d484c52a97584ec14dac92237c46b064934af67a85e7d383",
+        "model-00004-of-00004.safetensors": "e4486f35c040f683f7d790354f66c169c109eb9fa0954a4a35d7c458a108405d"
+      },
+      "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+      "quantizer": "llama-bin-b12870",
+      "gguf_sha256": "5b653b604e50f8af4e661ac3a9ec4ba221ab86da6f2ef296bcf4a094aa9efa77",
+      "add_bos_token": true,
+      "ollama_digest": "7630af7cd972d2fa82ec5a66385afdcd5a6a8fdb98fc1eba57d0720f2c4d9eb7",
+      "runtime_version": "0.40.21"
+    },
+    "llama31_megascience": {
+      "label": "Llama3.1-8B-MegaScience",
+      "repository": "MegaScience/Llama3.1-8B-MegaScience",
+      "revision": "b91daec77bcb99ddbe9bc63da5977fc16b0a910a",
+      "paper": "https://arxiv.org/abs/2507.16812",
+      "weights_sha256": {
+        "model-00001-of-00007.safetensors": "1ec84b71af5e19a92b193efd99a2e9bbe66ca7523c24f98758cd7e4022830c69",
+        "model-00002-of-00007.safetensors": "e0fde2169b75f35afcd229e0b06bfc923aabd7e1fc81755f95add0db08eb230d",
+        "model-00003-of-00007.safetensors": "d8a1c57726c2e7f376d1f0cff28ce3c11736027b5bc96f4a2ab89a018cfa681d",
+        "model-00004-of-00007.safetensors": "081bc81673c731e6e400b60984492a16a4da9954c3aefa8a22101237b654985b",
+        "model-00005-of-00007.safetensors": "fbf83194346cdaf710e714fb2c33eef2752fb9675d27b58d2222110460c3aad3",
+        "model-00006-of-00007.safetensors": "d5759791abdbf713e150452e06aa45e3d365b860d5bd4b7e17a89b2c9028c64d",
+        "model-00007-of-00007.safetensors": "1a069a0aa1a9b01f078849b140a03c28983b1d9360bcbd0f76fe449ffe28299c"
+      },
+      "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+      "quantizer": "llama-bin-b12870",
+      "gguf_sha256": "5938a3f490d492c8f9f3b264afa95137065f415ab5d01fb3f0dd32d43f313764",
+      "add_bos_token": true,
+      "ollama_digest": "76b15e6f88548e6e52232cb9de1670b78290aa386e839bd8f43b702fd41e7ca4",
+      "runtime_version": "0.40.21"
+    },
+    "openmath2_llama31": {
+      "label": "OpenMath2-Llama3.1-8B",
+      "repository": "nvidia/OpenMath2-Llama3.1-8B",
+      "revision": "0f9db814ea4acd66485b9e6679b3e58df8663875",
+      "paper": "https://arxiv.org/abs/2410.01560",
+      "weights_sha256": {
+        "model-00001-of-00002.safetensors": "84b2e07b7eeeb67bcdc0330f049c9c46793b27d8e6752c4a5a314eb1b5738cdb",
+        "model-00002-of-00002.safetensors": "f70376f40bd5a8e85d08bb87023ee1553cc2bcdfd6fbd8c1b8938b4d04f7cd28"
+      },
+      "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+      "quantizer": "llama-bin-b12870",
+      "gguf_sha256": "ed265b509001b1fae3395ed50c256f82b5f433b5cc06710fc77e86f01e371c08",
+      "add_bos_token": true,
+      "ollama_digest": "6b6415f6022a1dec4975e2392a045c02ca2bb6f220ad8cf9a463732b3576fc3c",
+      "runtime_version": "0.40.21"
+    },
+    "qwen3_8b_base": {
+      "label": "Qwen3-8B-Base",
+      "repository": "Qwen/Qwen3-8B-Base",
+      "revision": "49e3418fbbbca6ecbdf9608b4d22e5a407081db4",
+      "weights_sha256": {
+        "model-00001-of-00005.safetensors": "9983f1b9ef2f60e7c3730d9bc11ada914e6ec630639b5b020a89bd158cd0446b",
+        "model-00002-of-00005.safetensors": "9aa12339835bf7a093d3d0b0a0d2d77f8538301cfc7f8e7ec7a585858ebf7a1f",
+        "model-00003-of-00005.safetensors": "c7dd5a191c8da555def0714550375b3c0117751add408fcdda0c2a79ac0186bc",
+        "model-00004-of-00005.safetensors": "ad8b708792105133e03fe19e2d56c89c709f677f01285f8b3ede8947d59fd9fe",
+        "model-00005-of-00005.safetensors": "fbf24915d47ea030bb68ab0b9488f4515a907185baa6dc26837c9c3f2326a550"
+      },
+      "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+      "quantizer": "llama-bin-b12870",
+      "gguf_sha256": "69144d24a366106e420e590ccb3a929afd0b4d37f21d687afbfc15474ad5cbaf",
+      "add_bos_token": false,
+      "ollama_digest": "13b761c3159de1c7180f9cf611b67724f20cf074a6a810fd630a69945f15de51",
+      "runtime_version": "0.40.21"
+    },
+    "qwen3_8b_megascience": {
+      "label": "Qwen3-8B-MegaScience",
+      "repository": "MegaScience/Qwen3-8B-MegaScience",
+      "revision": "250fc190ab841bb59870addd2ca87dd3b887d4d9",
+      "paper": "https://arxiv.org/abs/2507.16812",
+      "weights_sha256": {
+        "model-00001-of-00007.safetensors": "c965c7f29bc14a2fc5acf3a63f781d553f0a89c28a0768a9b4af71f23622c78c",
+        "model-00002-of-00007.safetensors": "c81cb1ba7b871af8c576f8b897d82c81896eda55919928ea197a48b70788c080",
+        "model-00003-of-00007.safetensors": "13495057ac0bd28b3b496577b52fca45ce86021d54b621a46bd871a1f98b1d9f",
+        "model-00004-of-00007.safetensors": "41f4d48fc9f67bfb9e9ceaa2758ece100566e576d8003405997250c57e95e9c2",
+        "model-00005-of-00007.safetensors": "110b991c4f3b5adc9b03c552def90103dcbdde304a9ae23d2be011ce812e6b90",
+        "model-00006-of-00007.safetensors": "a78dd0a77fcd82d8a85d715088b9e56e02fd5a06d525c0d82352a4b54ad50625",
+        "model-00007-of-00007.safetensors": "87df6bb29b0a93a723314f27a62fa2a0cea0a349abab35559b64313989159428"
+      },
+      "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+      "quantizer": "llama-bin-b12870",
+      "gguf_sha256": "14a8cfe367595f9807b75037ea9aff2b10bc96d6911f65aa88bd39dc1250a1a3",
+      "add_bos_token": false,
+      "ollama_digest": "9f7defb4f29e5f7651b8feb1a2fb0fcaaba5a8f4016d7a61441a32a4253c8a25",
+      "runtime_version": "0.40.21"
+    },
+    "qwen3_8b_oda_math": {
+      "label": "Qwen3-8B-ODA-Math-460k",
+      "repository": "OpenDataArena/Qwen3-8B-ODA-Math-460k",
+      "revision": "8e8758ee23e5d959dd844b3bb5c5344219544795",
+      "paper": "https://arxiv.org/abs/2601.09733",
+      "weights_sha256": {
+        "model-00001-of-00004.safetensors": "784e818ebb8229d36c45f3e1fc922cd4413e4204b0b798acf222555df2e1bf47",
+        "model-00002-of-00004.safetensors": "1a7353c61923cac6215d22f9b6b552d7f20b885ba77db95d1ac0ea87c4c22ff0",
+        "model-00003-of-00004.safetensors": "76032415f5c174d7f66b82888e2f62e046e8d1964df72cd101277959065b76cc",
+        "model-00004-of-00004.safetensors": "74d150e8e5d74162fe23f78f9a32cca7df9990e799cdaed0244a685154d2734c"
+      },
+      "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+      "quantizer": "llama-bin-b12870",
+      "gguf_sha256": "2eebc0192d5dd1384a779ab08be7bfa2668c6664ce5b61a3a94f3efbb30c162e",
+      "add_bos_token": false,
+      "ollama_digest": "cabee5f070b7637e6db35a4648234717cc88c0cd646c5792e71bc74164b740b4",
+      "runtime_version": "0.40.21"
+    }
+  }
+}

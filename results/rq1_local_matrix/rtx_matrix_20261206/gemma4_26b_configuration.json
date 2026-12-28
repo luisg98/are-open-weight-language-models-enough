@@ -1,0 +1,16 @@
+{
+  "model_key": "gemma4_26b",
+  "model": "hf.co/bartowski/google_gemma-4-26B-A4B-it-GGUF:IQ4_XS",
+  "digest": "14aa8aeefa40dfa6a554c5cc16b2d5ab13280696992839c4eb4e3b2470b0585c",
+  "runtime": "0.40.21",
+  "num_ctx": 262144,
+  "num_predict": 16384,
+  "think": false,
+  "temperature": 0,
+  "seed": 42,
+  "calibration": [],
+  "calibration_scope": "12 held-out GSM8K items only; not a global optimum",
+  "context_scope": "largest tested load with memory reserve; full-context stress not established",
+  "original_protocol_sha256": "9439df676c9e85d2bb598d91ceff336990fe34fa01c520042d2eaafb1be20bf7",
+  "created_utc": "2026-12-07T08:25:17.015860+00:00"
+}

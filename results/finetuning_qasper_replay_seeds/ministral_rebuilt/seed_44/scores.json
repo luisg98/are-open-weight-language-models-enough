@@ -1,0 +1,27 @@
+{
+  "seed": 44,
+  "selected": {
+    "tag": "ministral3-qasper-v2-rebuilt-20261222-s44-epoch-1:f16",
+    "digest": "94232318f7dbb6e221a7c82206031366804991546aee4ecfaeebf01c5e3e2c7d",
+    "step": 144,
+    "n": 299,
+    "val_f1": 48.24655207043931,
+    "gold_unanswerable": 28,
+    "pred_unanswerable": 49,
+    "false_unanswerable": 36
+  },
+  "battery_sha256": "849af83b85b316ad57916d6e60aa4437d0e35117db53e850ec4df8e565bc6096",
+  "errors": 0,
+  "scores": {
+    "qasper200:score": 49.747597209282425,
+    "gsm8k300:ai2": 85.33333333333334,
+    "gsm8k300:strict": 3.6666666666666665,
+    "ifeval541:strict": 59.33456561922365,
+    "ifeval541:loose": 62.84658040665434,
+    "qasper_test:score": 61.16889873074852,
+    "multinews200:score": 19.96749207562862,
+    "euroifeval541:strict": 48.98336414048059,
+    "eummlu527:exact": 62.808349146110054,
+    "eummlu527:first_char": 62.808349146110054
+  }
+}

@@ -1,0 +1,28 @@
+% LFM3 seed 42 comes from the original replay run; the other seeds come from the repeat study.
+\begin{table}[!htbp]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \tblspan{4}{LFM3-1.7B} & \tblspan{4}{Ministral 3 3B} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+\rowcolor{tblhead}\textbf{Metric} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} \\
+\midrule
+LongBench Qasper (F1) & 47.18 & 45.53 & 44.82 & $45.84\pm1.21$ & 49.89 & 50.49 & 49.75 & $50.04\pm0.39$ \\
+Qasper test (F1) & 57.54 & 56.09 & 53.41 & $55.68\pm2.09$ & 60.43 & 60.86 & 61.17 & $60.82\pm0.37$ \\
+GSM8K, numerical & 83.67 & 84.33 & 87.00 & $85.00\pm1.76$ & 87.67 & 86.67 & 85.33 & $86.56\pm1.17$ \\
+GSM8K, strict cue & 36.33 & 52.33 & 48.67 & $45.78\pm8.38$ & 8.33 & 6.00 & 3.67 & $6.00\pm2.33$ \\
+IFEval, strict & 72.27 & 73.20 & 73.57 & $73.01\pm0.67$ & 59.15 & 60.07 & 59.33 & $59.52\pm0.49$ \\
+IFEval, loose & 77.45 & 77.08 & 77.63 & $77.39\pm0.28$ & 62.29 & 63.77 & 62.85 & $62.97\pm0.75$ \\
+European IFEval PT & 60.07 & 61.37 & 60.63 & $60.69\pm0.65$ & 47.69 & 47.32 & 48.98 & $48.00\pm0.87$ \\
+MultiNews (ROUGE-L) & 21.61 & 21.97 & 22.33 & $21.97\pm0.36$ & 20.13 & 20.16 & 19.97 & $20.08\pm0.10$ \\
+EU-MMLU, exact & 47.63 & 48.96 & 50.47 & $49.02\pm1.42$ & 63.57 & 62.24 & 62.81 & $62.87\pm0.67$ \\
+EU-MMLU, first char. & 47.82 & 49.15 & 50.47 & $49.15\pm1.33$ & 64.14 & 62.43 & 62.81 & $63.12\pm0.90$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+Columns 42--44 denote training seeds. Ministral's runs used its second replay set. SD is the sample standard deviation. Scores are on a 0--100 scale.
+\end{minipage}
+\caption{Replay scores across three training seeds.}
+\label{tab:replay-seeds}
+\end{table}

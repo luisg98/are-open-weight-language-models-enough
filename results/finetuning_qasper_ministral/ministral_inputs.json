@@ -1,0 +1,44 @@
+{
+  "study_id": "qasper_ministral3_ft_20261213",
+  "examples": {
+    "train": 2294,
+    "val": 299
+  },
+  "mode_counts": {
+    "train": {
+      "full": 1124,
+      "rag": 1170
+    },
+    "val": {
+      "full": 149,
+      "rag": 150
+    }
+  },
+  "train_prompt_tokens": {
+    "n": 2294,
+    "mean": 3420.904533565824,
+    "median": 2296.5,
+    "max": 6112
+  },
+  "train_cropped": 411,
+  "eval_full_tokens": {
+    "n": 200,
+    "mean": 4690.025,
+    "median": 4874.0,
+    "max": 6112
+  },
+  "eval_full_cropped": 45,
+  "test_full_tokens": {
+    "n": 1451,
+    "mean": 4645.628532046864,
+    "median": 4931,
+    "max": 6112
+  },
+  "test_full_cropped": 369,
+  "sha256": {
+    "train.jsonl": "3baa732046cc03d7e6f396fc50c096792c70cfb554ce21552e8473f92065d455",
+    "val.jsonl": "a758734f12fd0c12cc4a135c0dd25850672bd827ac93fadb29c1e7d070068c3b",
+    "eval_prompts.jsonl": "c5a0d7b50b2d98774a967bd9565fb8237f07c22f8520f8b798cc9facbd534a47",
+    "test_prompts.jsonl": "23c11568382938c16edb3388890361f2629a0358fbc30488ecf509e33509263d"
+  }
+}

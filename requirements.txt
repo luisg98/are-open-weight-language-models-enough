@@ -1,0 +1,7 @@
+# Packages of the checks in verify_all.py
+numpy>=2.0
+absl-py>=2.1
+immutabledict>=4.2
+langdetect==1.0.9
+nltk>=3.9
+py3langid==0.4.0

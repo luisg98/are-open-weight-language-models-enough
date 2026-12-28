@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\singlespacing
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrccccc@{}}
+\toprule
+\textbf{Fine-tune} & \thsub{Output cap}{(tokens)} & \textbf{Guess} & \textbf{Base} & \textbf{Fine-tuned} & \thsub{Difference}{(95\% interval)} & \thsub{Unidentified}{base / tuned (\%)} \\
+\midrule
+Qwen3-8B-MegaScience & 512 & 20.7 & 45.3 & 62.4 & +17.0 (+14.2 to +20.0) & 31.3 / 12.3 \\
+Llama3.1-8B-MegaScience & 512 & 20.7 & 4.0 & 20.6 & +16.6 (+14.6 to +18.7) & 81.6 / 47.9 \\
+Qwen3-8B-ODA-Math & 8192 & 14.9 & 31.9 & 85.1 & +53.1 (+49.2 to +57.2) & 29.9 / 12.6 \\
+OpenMath2-Llama3.1-8B & 8192 & 14.9 & 3.0 & 17.2 & +14.2 (+11.5 to +17.2) & 80.2 / 45.0 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+Guess: multiple-choice letters guessed, other items blank. The bases are not instruction-tuned, and unidentified answers count as wrong. Post-hoc gains on the items that both models answered identifiably, by row: $+4.6$ (1193 items), $+18.9$ (206), $+50.9$ (527), $+18.2$ (88).
+\end{minipage}
+\caption{Accuracy (\%) of four fine-tunes and their base models on the exam items of their area.}
+\label{tab:ft-domain-pairs}
+\end{table}

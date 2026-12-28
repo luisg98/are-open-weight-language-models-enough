@@ -1,0 +1,205 @@
+{
+  "models": {
+    "qwen4_35b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 5,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 26.11265434,
+        "estimated_main_wall_seconds": 28117.774385412235
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 5,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 22.9552508,
+        "estimated_main_wall_seconds": 4456.762045702873
+      }
+    },
+    "gemma4_26b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 8.6180762,
+        "estimated_main_wall_seconds": 9556.41040848575
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 4.24124602,
+        "estimated_main_wall_seconds": 882.8294543417287
+      }
+    },
+    "eurollm_22b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 20.94835204,
+        "estimated_main_wall_seconds": 22647.95794828143
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 17.56724284,
+        "estimated_main_wall_seconds": 3428.016143502796
+      }
+    },
+    "gptoss_20b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 5,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 11.3760555,
+        "estimated_main_wall_seconds": 12433.139938807755
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 5,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 24.13534062,
+        "estimated_main_wall_seconds": 4679.073267799232
+      }
+    },
+    "amalia_dpo": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 3.06357612,
+        "estimated_main_wall_seconds": 3613.789845006983
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 3.03188664,
+        "estimated_main_wall_seconds": 644.3631122625899
+      }
+    },
+    "eurollm9": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 4.0359209400000005,
+        "estimated_main_wall_seconds": 4641.063581702218
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 3.34935848,
+        "estimated_main_wall_seconds": 704.1810843621497
+      }
+    },
+    "qwen35_9b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 2.43915798,
+        "estimated_main_wall_seconds": 2945.5511869461507
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 2.66692242,
+        "estimated_main_wall_seconds": 575.4985283004819
+      }
+    },
+    "ministral3_8b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 3.67980442,
+        "estimated_main_wall_seconds": 4284.5491772385085
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 4,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 2.82758142,
+        "estimated_main_wall_seconds": 609.9895795220276
+      }
+    },
+    "nemotron9b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 3.01028072,
+        "estimated_main_wall_seconds": 3577.683409425372
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 3.4282095,
+        "estimated_main_wall_seconds": 719.9178570390795
+      }
+    },
+    "llama31_8b": {
+      "qasper": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 2.06425666,
+        "estimated_main_wall_seconds": 2564.1999072072795
+      },
+      "xfund": {
+        "n": 5,
+        "valid_nonempty": 5,
+        "errors": 0,
+        "thinking_nonempty": 0,
+        "visible_reasoning_markers": 0,
+        "mean_seconds": 2.4100566,
+        "estimated_main_wall_seconds": 525.089093957725
+      }
+    }
+  },
+  "estimated_main_hours": 31.002177765362326
+}

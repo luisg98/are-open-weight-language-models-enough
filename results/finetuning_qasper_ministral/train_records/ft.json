@@ -1,0 +1,51 @@
+{
+  "study_id": "qasper_ministral3_ft_20261213",
+  "finished_utc": "2026-12-14T04:39:24.438285+00:00",
+  "probe_only": false,
+  "probe_longest": false,
+  "seed": 42,
+  "replay": false,
+  "vram_cap_gib": null,
+  "empty_cache": false,
+  "steps": 288,
+  "train_examples": 2294,
+  "val_examples": 299,
+  "trainable_params": 24707072,
+  "total_params": 3873797120,
+  "tokens_processed": 15790332,
+  "train_time_s": 17068.6738376,
+  "tokens_per_s": 925.1059660660933,
+  "peak_allocated_vram_gib": 10.61046028137207,
+  "peak_reserved_vram_gib": 12.7578125,
+  "idle_gpu_power_w": 26.38,
+  "power_samples": 132112,
+  "mean_gpu_power_w": 131.99630328811918,
+  "gross_gpu_energy_j": 2252886.8083010167,
+  "net_gpu_energy_j": 1802615.1924651288,
+  "history": [
+    {
+      "epoch": 1,
+      "val_loss": 0.912639625448353,
+      "step": 144,
+      "elapsed_s": 8544.0156451,
+      "adapter": "~\\.cache\\qasper-ft\\work_ministral\\lora\\epoch_1"
+    },
+    {
+      "epoch": 2,
+      "val_loss": 0.9331798888556226,
+      "step": 288,
+      "elapsed_s": 17068.6738103,
+      "adapter": "~\\.cache\\qasper-ft\\work_ministral\\lora\\epoch_2"
+    }
+  ],
+  "selected": {
+    "epoch": 1,
+    "val_loss": 0.912639625448353,
+    "step": 144,
+    "elapsed_s": 8544.0156451,
+    "adapter": "~\\.cache\\qasper-ft\\work_ministral\\lora\\epoch_1"
+  },
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "sdpa_kernel": "memory-efficient"
+}

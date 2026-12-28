@@ -1,0 +1,4231 @@
+{
+ "note": "Second review of the edition. removed: questions excluded, by reason. changed: corrected prompts, with [before, after] for the length, the item hash and, where it was wrong, the key.",
+ "items": 6643,
+ "groups": 793,
+ "removed": {
+  "ocr_damaged": [
+   "eduqa-1997-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-6-o1",
+   "eduqa-1997-Matem_tica_135-2._fase-gNA-p2-item-6-o1",
+   "eduqa-1998-Matem_tica_135-1._fase_1._chamada-gNA-p1-item-1-o1",
+   "eduqa-1998-Matem_tica_135-1._fase_1._chamada-gNA-p2-item-5-o1",
+   "eduqa-1998-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-7-o1",
+   "eduqa-1998-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-9-o1",
+   "eduqa-1998-Matem_tica_135-2._fase-gNA-p1-item-2-o1",
+   "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-6-o1",
+   "eduqa-1999-Matem_tica_135-1._fase_1._chamada-gNA-p2-item-1-o1",
+   "eduqa-1999-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-6-o1",
+   "eduqa-1999-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-9-o1",
+   "eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-7-o1",
+   "eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-5-o1",
+   "eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-9-o1",
+   "eduqa-2000-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-7-o1",
+   "eduqa-2000-Matem_tica_435-2._fase-gNA-p5-item-6-o1",
+   "eduqa-2001-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-1-o1",
+   "eduqa-2001-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-4-o1",
+   "eduqa-2001-Matem_tica_435-1._fase_1._chamada-gI-p5-item-6-o1",
+   "eduqa-2001-Matem_tica_435-1._fase_2._chamada-gI-p3-item-1-o1",
+   "eduqa-2003-Matem_tica_435-2._fase-gI-p5-item-6-o1",
+   "eduqa-2004-F_sica_115-1._fase-gNA-p5-item-6-o1",
+   "eduqa-2005-Matem_tica_435-2._fase-gI-p6-item-7-o1"
+  ],
+  "garbled_formula": [
+   "eduqa-2011-Matem_tica_A_635-1._fase-gI-p7-item-5-o1",
+   "eduqa-2023-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1",
+   "eduqa-2024-Filosofia_714-1._fase-gNA-p3-item-5-o1",
+   "eduqa-2026-Matem_tica_A_635-1._fase-gNA-p5-item-5-o1"
+  ],
+  "missing_material": [
+   "eduqa-2006-Biologia_602-1._fase-gNA-p8-item-1-o1",
+   "eduqa-2006-Biologia_602-2._fase-gNA-p8-item-1-o1",
+   "eduqa-2016-Geografia_A_719-2._fase-gIV-p10-item-2-o1",
+   "eduqa-2018-Geografia_A_719-2._fase-gNA-p10-item-3-o1"
+  ],
+  "duplicate": [
+   "eduqa-1997-Qu_mica_142-1._fase_2._chamada-gNA-p3-item-3-sub-3.3",
+   "eduqa-2013-Geografia_A_719-Fase_especial-gII-p7-item-4-o1",
+   "eduqa-2023-Economia_A_712-1._fase-gNA-p5-item-3-o1"
+  ],
+  "above_2048_tokens": [
+   "eduqa-2021-Hist_ria_A_623-Fase_especial-gIII-p9-item-5-o1",
+   "eduqa-2022-Hist_ria_A_623-1._fase-gIII-p11-item-4-o1",
+   "eduqa-2022-Hist_ria_A_623-Fase_especial-gI-p4-item-1-o1",
+   "eduqa-2023-Hist_ria_A_623-1._fase-gIV-p15-item-5-o1",
+   "eduqa-2026-Portugu_s_639-1._fase-gI-p3-item-3-o1",
+   "eduqa-2026-Portugu_s_639-Fase_especial-gI-p3-item-3-o1"
+  ]
+ },
+ "changed": {
+  "eduqa-2006-Economia_A_712-1._fase-gNA-p8-item-20-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1948,
+    505
+   ],
+   "item_sha256": [
+    "d25c584ab9195f8117d26ed2c0cea446bc1c07cdfa38d5328ef4df3ff5bb7376",
+    "1e363d70d9fa3e769f938273a4f0803234529cf991729951113c518d8cc54ccb"
+   ]
+  },
+  "eduqa-2006-Filosofia_714-1._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    734,
+    581
+   ],
+   "item_sha256": [
+    "62bc55a49c7aea644185a4f6e646b8a655c87285b8ddee070a89fc497082ffbf",
+    "9b26f43d2bc3950d6418af709ddbd63f08d6e82d7205f174f55db06b2cbd1d1b"
+   ]
+  },
+  "eduqa-2006-Literatura_Portuguesa_734-1._fase-gI-p3-item-3-sub-1.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5592,
+    1500
+   ],
+   "item_sha256": [
+    "8b498638a93bb82bc875781944f7a04a26a0e2c00a4dcc14296a44bd74f2d9d8",
+    "70ac2aa93a9a6f395404580ea50344656a95d805e60fbad5f413a4c46549a014"
+   ]
+  },
+  "eduqa-2007-Filosofia_714-1._fase-gI-p6-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    969,
+    679
+   ],
+   "item_sha256": [
+    "484ac2ab3a44dd7f1247a717810f107f57ef41b230f3c514539f97afc40e875e",
+    "55863d1fad8563a84d25b0fe1519f33c90f352451b22a2c25a591da16dd3494b"
+   ]
+  },
+  "eduqa-2007-Filosofia_714-2._fase-gI-p6-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    976,
+    686
+   ],
+   "item_sha256": [
+    "f45d681d2df71faeacf61771fa810e7383fda276b7ce8648a5a23e29a1f74cd1",
+    "0bc1c33ed783be93a1431500a605e06bef74db31b9bbdd27e3291bdeb99a62df"
+   ]
+  },
+  "eduqa-2008-Biologia_e_Geologia_702-1._fase-gIII-p13-item-8-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4002,
+    1597
+   ],
+   "item_sha256": [
+    "df82184d00bdef150a69aa9d1510bfde79f1fed9bcaddd3786cdf413a1fe980e",
+    "403a3c3f5676947837b123305a7fcb159930988778113da6070184e3094120b3"
+   ]
+  },
+  "eduqa-2008-Biologia_e_Geologia_702-2._fase-gI-p5-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    1528,
+    1864
+   ],
+   "item_sha256": [
+    "7bb98f8035e4be0b80cd9d6895e6e8ff3e33772a4555ab91de4466289af5268c",
+    "ab2e48731aa657bd0cce9d67a12e0ef4a0d703f57f01730e9b6260097e112153"
+   ],
+   "key": [
+    "A",
+    "C"
+   ]
+  },
+  "eduqa-2009-Biologia_e_Geologia_702-2._fase-gIII-p11-item-7-sub-7.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3054,
+    595
+   ],
+   "item_sha256": [
+    "2acf7fce8817e67e43fa583bc8f629411a718a4a6c2a3876c44c392b8bb4e1e1",
+    "098270f47ac76634762b9386d2cb81143633da2c9a575b714b1431ac22b5f637"
+   ]
+  },
+  "eduqa-2010-Economia_A_712-1._fase-gI-p8-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2559,
+    550
+   ],
+   "item_sha256": [
+    "8d7887b621a7faeeab734bd5a76e6b7231b48475e13ffbf7d378b44385db0166",
+    "1801816432e6a56ca415acc85d55aa6f60470541a961e9d71896bc65d0fe372a"
+   ]
+  },
+  "eduqa-2010-Economia_A_712-2._fase-gI-p7-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3578,
+    461
+   ],
+   "item_sha256": [
+    "1735e07395c8e2cfa87eb84bae6f28904447caa1a760f3bae18b23bf7b71a203",
+    "7968e552e52fe1ffbab0fa64aed4882cd35fe63f8bab2d5517a9d9ae1186993b"
+   ]
+  },
+  "eduqa-2011-Economia_A_712-2._fase-gI-p5-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3000,
+    600
+   ],
+   "item_sha256": [
+    "bb2563d1b241bf2a7a19bf83f8b7f4774b78c9ad19e9d0180837a9a6fa74e8b5",
+    "2e4d02ef52befbabbff1f58b296082d80d62a08c08d6f9d8ae700576651daa6b"
+   ]
+  },
+  "eduqa-2011-F_sica_e_Qu_mica_A_715-2._fase-gI-p6-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1738,
+    1680
+   ],
+   "item_sha256": [
+    "a48fcc9f34dbc7a6580d2b4a3aab6c160406756dcc525c067002df43ca9ca8aa",
+    "f06977bcb0bd800a21fbfa356262d2ca93287c5b0851c39af146bb1fde303cca"
+   ]
+  },
+  "eduqa-2011-F_sica_e_Qu_mica_A_715-2._fase-gII-p7-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    669,
+    533
+   ],
+   "item_sha256": [
+    "13651fcbf50877f53f94a756d93c24f5c74201454a5a32205b4024cd9ec4ed01",
+    "83008dd0bb97d2ef749502f8f7977eb24829c3edd6524003935e38f3fdbb40ac"
+   ]
+  },
+  "eduqa-2011-F_sica_e_Qu_mica_A_715-2._fase-gIII-p9-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    564,
+    507
+   ],
+   "item_sha256": [
+    "3f15e05863b5f06350c51a362e0d742fb8c6d51f4b98f77ca3e4a3e8b1bb716d",
+    "cbb48a870717a72eea7732568aef129cf1f844595a018d71c6611f03c0a0803c"
+   ]
+  },
+  "eduqa-2011-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p12-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    841,
+    361
+   ],
+   "item_sha256": [
+    "14f05e5000082f1e706a3a52860d3e6b9da40953af20ab0f0b8a2c576ba90ab5",
+    "91ff59a77661fb27ca3ac72c01e9165ae35749926ca4378256584def2a01ff75"
+   ]
+  },
+  "eduqa-2012-Economia_A_712-1._fase-gI-p8-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3535,
+    698
+   ],
+   "item_sha256": [
+    "2d62358c754daaffd08060f64d23779eea7b6ed183c5715120cf1ec1f5519122",
+    "b7ec383dc9a5f96097982550f02e2abdf201265ac612ad87e4f3e4f81b87f32c"
+   ]
+  },
+  "eduqa-2012-Economia_A_712-2._fase-gI-p9-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2427,
+    649
+   ],
+   "item_sha256": [
+    "5835df96e285f9f143c515c7a8fadcdb12c036969a3f1d7127dd9ca6e11963ac",
+    "1b894b708cffe557778e4b8d016f513b703745e1bd1977616d78eb47f9ef3036"
+   ]
+  },
+  "eduqa-2012-Filosofia_714-1._fase-gII-p4-item-2-sub-2.4": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1439,
+    438
+   ],
+   "item_sha256": [
+    "892038d8ff92959bc9648d46bb9d78e60c3b1f40c9934ca2ae549f19e46aa00a",
+    "e9f1c5433532e86b7de1c010410d2ce1de8ccede048033aca467b6654dc2aa71"
+   ]
+  },
+  "eduqa-2012-Filosofia_714-2._fase-gI-p2-item-3-sub-3.3": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    637,
+    577
+   ],
+   "item_sha256": [
+    "1933473617b01cfd29d1a73f109c4b1cd5153f4fbc885d056d29c61f72507fc2",
+    "532ced4b43f01333d980dabc041f38f823291824e6ef23789acdc06eef646577"
+   ]
+  },
+  "eduqa-2012-Filosofia_714-Fase_especial-gI-p2-item-3-sub-3.4": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1463,
+    1400
+   ],
+   "item_sha256": [
+    "901f07a80c67eec8fc06a0e9f8961a6d57cb81c2edac3d53c56971263bd743c3",
+    "05f2049b08f931c11451c87d50108785f95eeb7b0d0f1fdaea959412a73464ab"
+   ]
+  },
+  "eduqa-2012-F_sica_e_Qu_mica_A_715-2._fase-gI-p6-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2006,
+    1589
+   ],
+   "item_sha256": [
+    "0306f98da8256cf3578afb4b4d4fcd4157155a6657709d137a4bdbcd51d88638",
+    "b403d21a37e34edda31332fd9b836f4eca71e222b6e57e2d4b1cef8dfb6aefde"
+   ]
+  },
+  "eduqa-2012-F_sica_e_Qu_mica_A_715-2._fase-gIII-p8-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    915,
+    855
+   ],
+   "item_sha256": [
+    "682f04c62d7419917a975196d5711c6a623b53030a121decb1418a202b6381ec",
+    "64ad195ba6987cbd3947e7ff261c18a14857afde366f2cb059c19314e47fe584"
+   ]
+  },
+  "eduqa-2012-F_sica_e_Qu_mica_A_715-Fase_especial-gIII-p9-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    994,
+    935
+   ],
+   "item_sha256": [
+    "5bfb06699b5eb9801631150f5dfa0add93d3dfadf05f039aac9c0c2fb0c4c4db",
+    "534dd1655b0ab004f8bc1125997b299b59adb4d80f846dc3eae769ac9a526643"
+   ]
+  },
+  "eduqa-2012-Geografia_A_719-2._fase-gII-p7-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1490,
+    502
+   ],
+   "item_sha256": [
+    "5cee3feb0c1a9c475bc4f08d0dd17025dcef860b4cd9fb0e56ae30059a006756",
+    "9778b3d8b7f4845ce39c584e0ce1e95a221670b44e8f9d66702bc1ee194c2fee"
+   ]
+  },
+  "eduqa-2012-Geografia_A_719-Fase_especial-gIII-p9-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2579,
+    596
+   ],
+   "item_sha256": [
+    "d57830ea8c4fecb0bdce2076ff6dd21e927f580ab07020928ef18e62e8b6ce05",
+    "b73fca514fab349b052929be0e92c05895c7e8df2f10744c44ac69aedb6fbd2e"
+   ]
+  },
+  "eduqa-2013-Biologia_e_Geologia_702-2._fase-gIII-p10-item-8-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5305,
+    4021
+   ],
+   "item_sha256": [
+    "76dda8e813312f8cdd7222722772f756d557b239fb68e977f2025cd5b73876ce",
+    "c15d505694314214c0bfa0400b0e89b47d6afe68e0e9c908244e8a8494633095"
+   ]
+  },
+  "eduqa-2013-Filosofia_714-1._fase-gI-p3-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    431,
+    690
+   ],
+   "item_sha256": [
+    "f5a045dbb418e0b2010ce59c25f6e46fd23fd319050e47f000f26001ecd80df4",
+    "686732cb32b238105ad40bce0c95139dacd575c8cf0b90dfe39fe59b8fc21801"
+   ],
+   "key": [
+    "B",
+    "D"
+   ]
+  },
+  "eduqa-2013-Filosofia_714-1._fase-gI-p4-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    475,
+    860
+   ],
+   "item_sha256": [
+    "a312e89baa030aef58afa3bd0bf6c01960d88130861da98e5a90a91f51bf4656",
+    "c9f7dd3a8c978ab13a60e54ac355e2b01a01c6a09b075155367d639a65e29c3f"
+   ],
+   "key": [
+    "B",
+    "C"
+   ]
+  },
+  "eduqa-2013-Filosofia_714-1._fase-gI-p4-item-9-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    569,
+    506
+   ],
+   "item_sha256": [
+    "523aae19ff64983cbd4d102e22d73861d851eb0b4e638960db09c212a7110750",
+    "52891923c49b294baf30bc04abe74be13cf1cecd9c0325d7cf9522fc72a65566"
+   ]
+  },
+  "eduqa-2013-Filosofia_714-2._fase-gI-p3-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    453,
+    735
+   ],
+   "item_sha256": [
+    "e794d7b4698c3430e733deddc7303ee48371acc7b5aada51ac15cb86acf678b5",
+    "9e41136372fedf816a86bcd0ff53902aabdb579b298ad3e968c4901768b94dbf"
+   ],
+   "key": [
+    "D",
+    "A"
+   ]
+  },
+  "eduqa-2013-Filosofia_714-2._fase-gI-p4-item-4-o1": {
+   "changes": [
+    "statements_restored",
+    "trailing_text_removed"
+   ],
+   "characters": [
+    530,
+    823
+   ],
+   "item_sha256": [
+    "e5731b7ff836eed89279342dbc12f05dc1b33da9652969719854fde24723bc81",
+    "d77a6bfb362ea01c112e4cfd82245552516aa820e51f44e3b44df50b585e50c0"
+   ],
+   "key": [
+    "D",
+    "B"
+   ]
+  },
+  "eduqa-2013-F_sica_e_Qu_mica_A_715-1._fase-gIV-p10-item-3-sub-3.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1294,
+    934
+   ],
+   "item_sha256": [
+    "bb3dcce8f9882abb99a18c4fcf3310b3b4a36204deb3c5c830aa77f027b03595",
+    "a7d1738d1b78c5b62ed56b27063c9104f73e172d4a82ef9c2def78c31a6ac75d"
+   ]
+  },
+  "eduqa-2013-F_sica_e_Qu_mica_A_715-Fase_especial-gVI-p11-item-2-sub-2.4": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    750,
+    689
+   ],
+   "item_sha256": [
+    "776e76b43769fa332fef402ba6a2132b17b3ac7ba31bbc9e6cc7f50a7739cb16",
+    "e3500564a9dcbd99375a10d3b9f6a4e09bcbbcb39f9cb60b6c84017d697c203c"
+   ]
+  },
+  "eduqa-2013-Geografia_A_719-2._fase-gII-p7-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1903,
+    743
+   ],
+   "item_sha256": [
+    "c640adb6598749edcb61bff16489e7ce63fcb0016e3419ce436a15c5edf8e72c",
+    "551c50e547fabfa5157f11c529f9ba737c2bbc88c0ea5cdb8d88a7e683c4ac5f"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-1._fase-gI-p2-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    600,
+    717
+   ],
+   "item_sha256": [
+    "e88d12244b19882d4e30680060e011d0cec972b58b53615e2d28d23bc6e1225c",
+    "8289c6942dd3034e8f2c0bdc4cb3ea115cb99d4e4d751b4a825ec7d42aacb217"
+   ],
+   "key": [
+    "D",
+    "B"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    578,
+    737
+   ],
+   "item_sha256": [
+    "2ce0206761ce2de764ddbc948996642b298fa2b5ad6e1367a374c7d162fb8bfa",
+    "f1d64e010befb350311340396da79a93dc5ad650ef30c2fa8fdcf3e5974f2452"
+   ],
+   "key": [
+    "C",
+    "D"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-1._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    550,
+    316
+   ],
+   "item_sha256": [
+    "5689c879f2687c47a6bb298f6514eca43460f768086a42512d67a8c395ff435c",
+    "3ee2b3c93e0615398645e0caec9f6afb47a68e13952d56986787fc9c1af5314d"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-2._fase-gI-p2-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    500,
+    672
+   ],
+   "item_sha256": [
+    "aca75d4fa6fe613a6cecd6e63ec28781dc1f56ffa4038d7c8cb08fab0635406f",
+    "75a6d425ad2c9c319366d16339b6ddb7f50963da81a055da3087db506e817eea"
+   ],
+   "key": [
+    "A",
+    "B"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-2._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    444,
+    603
+   ],
+   "item_sha256": [
+    "e867041469c130c355c25235879e320a1f123be1e0b0d4838704c5134909a50c",
+    "465bce4764995fb9ba882bc6a5b723522b57caf4917fcb727402de7c7cece344"
+   ],
+   "key": [
+    "A",
+    "C"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-2._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    671,
+    437
+   ],
+   "item_sha256": [
+    "30e9e6473fb5be35f67d249785cedee2d0939a0980f2fe98459b6547791eec07",
+    "7bbbb0972803691eb65dd89573b8285009ffb5bcd5190a76340864227dce04d9"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-Fase_especial-gI-p3-item-2-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    635,
+    737
+   ],
+   "item_sha256": [
+    "c806496f32e7c8a8182db322b3343f1d7d8c4af342d4d6ad38c8fe4e736a0b77",
+    "4653ac03a616cec6d1cac9fad352f511e6c5edfda0873390e965e5cf22c1b1ea"
+   ],
+   "key": [
+    "A",
+    "B"
+   ]
+  },
+  "eduqa-2014-Filosofia_714-Fase_especial-gI-p4-item-3-o1": {
+   "changes": [
+    "statements_restored",
+    "trailing_text_removed"
+   ],
+   "characters": [
+    698,
+    678
+   ],
+   "item_sha256": [
+    "3cfd884e56ed1bded5ad9fc51f49f955790aa30c866651c77fc433a9eb628f11",
+    "b3df0234dfbe2a88231e552dd60e2e761b492ecf3d389f37c25a5a5c684e6aca"
+   ],
+   "key": [
+    "A",
+    "C"
+   ]
+  },
+  "eduqa-2014-F_sica_e_Qu_mica_A_715-1._fase-gIII-p7-item-2-sub-2.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1491,
+    1431
+   ],
+   "item_sha256": [
+    "c78536232be680a619e6adf59ae2ad7b3352c5cbdc8b571596643b0692fa6fc0",
+    "2191367a2e015077fbefa3c7bc55d0ec9408c3eccd52d8374c8fb99d3b766194"
+   ]
+  },
+  "eduqa-2014-F_sica_e_Qu_mica_A_715-2._fase-gVI-p14-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    278,
+    219
+   ],
+   "item_sha256": [
+    "ebab46eec4fded6c13d4985170aed148cc21ca984de25219cb12fb9e0bb1d8e3",
+    "631eaa2736fecb20d37ef18935b76c56e564cb5fcbb4f0a6161415a047979379"
+   ]
+  },
+  "eduqa-2014-F_sica_e_Qu_mica_A_715-Fase_especial-gIV-p10-item-4-sub-4.3": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    645,
+    587
+   ],
+   "item_sha256": [
+    "d3210ad4728735065676529e4cbe01eb345a25896fabde95c16b9ab77b891f17",
+    "7c2c42446c0e8b2855c8a7be4edaba5d3c75ea21435ce79e4ecce97bdc91b91e"
+   ]
+  },
+  "eduqa-2014-Hist_ria_A_623-1._fase-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6049,
+    3128
+   ],
+   "item_sha256": [
+    "ffcabb66f467bb687ccc67d5a0b512d7695511cdbf6e82784fbc125912b9938c",
+    "71fa50edf4b1dbf1c63b55908ed290cfecf2d2952ea9f48db9465138bf941868"
+   ]
+  },
+  "eduqa-2014-Hist_ria_A_623-2._fase-gII-p7-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    12751,
+    3938
+   ],
+   "item_sha256": [
+    "a912b5d8f9d1e5fa089b04221e33da55f8d4f61c0a79ac369c156d3a4fa59665",
+    "e5f435bf70ad255a3996bb3518ff4a1c03e8ff9eebb75c489304ca8ab6e99968"
+   ]
+  },
+  "eduqa-2014-Hist_ria_A_623-Fase_especial-gII-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7246,
+    3720
+   ],
+   "item_sha256": [
+    "b0d0f9954d3ab3bc97e72a87e60983dde3d358307fe51118281c5f7f00bb25f6",
+    "c85f607a1b2d442f2536b1245dd20ecdf21d4d054a83c9b7fe9e004b5c86663c"
+   ]
+  },
+  "eduqa-2015-Economia_A_712-2._fase-gI-p10-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    867,
+    793
+   ],
+   "item_sha256": [
+    "d819b5be231b87a685e3736195a34b72b05faf230c2420a0e4edc85565c651cd",
+    "cfcb5b098d597526b4898c50bf289cd6947ddafabab81e820cfbf28577f5afe3"
+   ]
+  },
+  "eduqa-2015-Economia_A_712-Fase_especial-gI-p8-item-20-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1675,
+    1595
+   ],
+   "item_sha256": [
+    "c0b9bd6b274bda18373bde5c6ae5d7f898dc764345cd68efe96f74d0d11d355a",
+    "7e0b66ef204a82902b3d4df8ca9211942a7d176c57f8a1efe097c7e5186acf5c"
+   ]
+  },
+  "eduqa-2015-Filosofia_714-1._fase-gI-p2-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    385,
+    671
+   ],
+   "item_sha256": [
+    "b896b26afa3538befbc43554aa44a8193a36fa48404fb810b014a2ec7ade3fd9",
+    "2cfc5ec997419d6ce7418c4e6548f6c980ff19d827381c3c74c8c012355dfdd8"
+   ]
+  },
+  "eduqa-2015-Filosofia_714-1._fase-gI-p2-item-2-o3": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    669,
+    766
+   ],
+   "item_sha256": [
+    "e26de124962d82adaba19fdf09aac1fc538ed916b00c6b66d89cb28f9c4944e2",
+    "e4be601a8b6d13da1f70a6760d2958bccde2d87d7d90a946d671d3056effe687"
+   ]
+  },
+  "eduqa-2015-Filosofia_714-1._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1345,
+    1105
+   ],
+   "item_sha256": [
+    "3678ece8609a652cb1c732411db4b2738627760222f9dcfa74f33071dee0018a",
+    "da9e088ec4ff2f142e18f5ae4ac605acefe3c3c2e0736abe7169ac1b9b93f18e"
+   ]
+  },
+  "eduqa-2015-Filosofia_714-2._fase-gI-p3-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    823,
+    579
+   ],
+   "item_sha256": [
+    "cb44a7317f018835ecad8a1b07138601b02ed3ba20f78265ae776c175b29367e",
+    "9a901f120a4639ec00b09c2440f9f1908d53bacf34cd7cfa7a74ea9eaaca8b11"
+   ]
+  },
+  "eduqa-2015-Filosofia_714-Fase_especial-gI-p2-item-3-o1": {
+   "changes": [
+    "statements_restored",
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1210,
+    581
+   ],
+   "item_sha256": [
+    "40ef502c7b80a2469443d6f9c62c34272ef7ec85d611cf2b67b8b89c13da5ee5",
+    "19ed854fae421c99c5e1915f9e32617d38d9beb308d9bed4af4849cdb3f07f34"
+   ],
+   "key": [
+    "A",
+    "B"
+   ]
+  },
+  "eduqa-2015-Filosofia_714-Fase_especial-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    704,
+    464
+   ],
+   "item_sha256": [
+    "f7fb46a2876fafa8a22b8dc92c6638706979d9381bc6c9c3bdce7b029148413c",
+    "7ec84bbbb4db34e1cb780285d5939d8be1369918cbb8784df0f4468242446814"
+   ]
+  },
+  "eduqa-2015-F_sica_e_Qu_mica_A_715-1._fase-gI-p6-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1467,
+    1411
+   ],
+   "item_sha256": [
+    "9ba5eb2282e3dfcbe2ef06cec1b459302041cdcaf4d83e68e41922f0a01db6d8",
+    "05caf4a2416e2fb0bbe06c6b5b854e49d028417f8747d7774a5a752e7159c05f"
+   ]
+  },
+  "eduqa-2015-F_sica_e_Qu_mica_A_715-2._fase-gIII-p9-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    623,
+    433
+   ],
+   "item_sha256": [
+    "a441a047d7705b2b93df262ea1d125642fa4bfbb2aed536fdcbb07e22a4975ff",
+    "3f6f8f0f1ab208e78a08fc14caa77bcaca4b26cc55fb763c50176c7d4beb11d7"
+   ]
+  },
+  "eduqa-2015-F_sica_e_Qu_mica_A_715-Fase_especial-gIII-p8-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    490,
+    434
+   ],
+   "item_sha256": [
+    "3b47edb9e6c81ea5c4e234dd01e681825a459a8c4170b93fbbfe70dd3a0b5348",
+    "bad063dadcc45e9be3055a9f97e33beeb11f0a9bea1cd61bf6d94e7773d91479"
+   ]
+  },
+  "eduqa-2015-Hist_ria_A_623-1._fase-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5922,
+    3352
+   ],
+   "item_sha256": [
+    "09e3c51052d983cd1563415f1303cf1891bd7861a68c33b2023d55d1dddfb50e",
+    "ae917edc4d203648a43040e4e3bc3ced0fbf1f0c6c0ba6dcd37604830d9cd27d"
+   ]
+  },
+  "eduqa-2015-Hist_ria_A_623-2._fase-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5444,
+    1601
+   ],
+   "item_sha256": [
+    "281795aa577fc13d360006d532aa0064c897b1647b530c0b18c3f11b2bc32026",
+    "d23a0f0883f34e4e795617dcee5f45e8b51e2c82fe7548320e9c834921b05f8f"
+   ]
+  },
+  "eduqa-2015-Hist_ria_A_623-Fase_especial-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7803,
+    3628
+   ],
+   "item_sha256": [
+    "d4f981faadd638f4d4aed35115cf56b01ce084ea094be08e943605a5976a3864",
+    "5c06434217ccc2f8cd13014d4855de8d0da14d18c98a3d677f3114bc6f93b64d"
+   ]
+  },
+  "eduqa-2015-Hist_ria_B_723-1._fase-gI-p5-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6814,
+    3451
+   ],
+   "item_sha256": [
+    "9d03dc935da3c0b0a49eece2f55dc8cb5f3bc0a3b2f6e8e1c23de348aa41b85f",
+    "3bfda4ee4fabf06c562c065cfb7dc2522bfe7e54c065b2694117c78a31ff6cc0"
+   ]
+  },
+  "eduqa-2015-Hist_ria_B_723-2._fase-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7969,
+    4136
+   ],
+   "item_sha256": [
+    "356d38c79a1d7599b695742b1dd8e1bf43c1509e10bc0e00b0000bd782631869",
+    "9e7531287d5e5f976dc45934dc7e1fc63cdaafe83dfb726e4345a149028711b1"
+   ]
+  },
+  "eduqa-2015-Hist_ria_B_723-2._fase-gII-p7-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7921,
+    3984
+   ],
+   "item_sha256": [
+    "9ed8095d0808c5384956d1d4e9b4cff78912e2ef294f59956178f235df8bc6ed",
+    "e8e7b3303e1e7eeec4d83469a62dc5f0a70b332cb1c7fc678518eb9bee0adfbe"
+   ]
+  },
+  "eduqa-2016-Filosofia_714-1._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    488,
+    568
+   ],
+   "item_sha256": [
+    "e860198d30e96d81b7298443c43dae2d39b797ef48e2acffdf42e1c6e3c70351",
+    "ae8e9a9ffa839d1fd765a8830d8da65b5b862b4f156209526490b0500f7abe25"
+   ],
+   "key": [
+    "A",
+    "D"
+   ]
+  },
+  "eduqa-2016-Filosofia_714-1._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    822,
+    581
+   ],
+   "item_sha256": [
+    "9e124f35450c5ec4e9fa8b321426826167f506f819cdad1ef66ef2b6f895d1d1",
+    "be5b1b0cb98b73db423e3ab56b34e67b8952f6ec70dd6da34da6279fab41f6c0"
+   ]
+  },
+  "eduqa-2016-Filosofia_714-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    413,
+    491
+   ],
+   "item_sha256": [
+    "02115a9da0c0854aceea7568cc58f6dfe61d2ca74ab5686624f479fa0651174a",
+    "8d1b891d35745376a2d744b1053ff6ea2b63893bb7caca218fc82da6fe8a05ff"
+   ],
+   "key": [
+    "C",
+    "D"
+   ]
+  },
+  "eduqa-2016-Filosofia_714-2._fase-gI-p3-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    779,
+    537
+   ],
+   "item_sha256": [
+    "3fe9fdde9ee6138543ed4abd9de9aad29f7c605f751736c111eba0934fafeffb",
+    "9511b4884291156c34f7dc80a7ec5b8de165cdfbbe5881a56c4e70478f2acf63"
+   ]
+  },
+  "eduqa-2016-Filosofia_714-Fase_especial-gI-p2-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    606,
+    822
+   ],
+   "item_sha256": [
+    "8d6cba74a87ba09d743e53fc05f974ea563cc4c1fd355ee8008b0f99ad9135a6",
+    "eb1b0735a5606151348f4faad03511038a69507c6f72938292197a5f6d8c365b"
+   ],
+   "key": [
+    "B",
+    "A"
+   ]
+  },
+  "eduqa-2016-Filosofia_714-Fase_especial-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    711,
+    469
+   ],
+   "item_sha256": [
+    "7cab667866eb68b6d5395d97e90b3fc7c228450e9584b9023ab60dd434bc66d0",
+    "02f94491f85ac0f3f908bb9278e6f67f8d049394050763a66f83b4ae20b9f1c5"
+   ]
+  },
+  "eduqa-2016-F_sica_e_Qu_mica_A_715-2._fase-gIII-p9-item-2-sub-2.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    752,
+    617
+   ],
+   "item_sha256": [
+    "723cc113f0001adc22702cc72b4b3369d239c6875c9dfeb50a2ceb4cb3cf26dd",
+    "ab2659d32e20fdb2dd1abeb3b87c31eb5180cd25a8a5bb9b2c5e8a8f04ef3211"
+   ]
+  },
+  "eduqa-2016-F_sica_e_Qu_mica_A_715-Fase_especial-gII-p8-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    851,
+    624
+   ],
+   "item_sha256": [
+    "396798b569b7358603045f2e18234f6f544bd954b1af25be56de97a9de79cfa8",
+    "80bedcbe496febd6434d1661afe78873c4a68b8c74a4ad0df5e911702a8d74c0"
+   ]
+  },
+  "eduqa-2016-F_sica_e_Qu_mica_A_715-Fase_especial-gIII-p9-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    749,
+    494
+   ],
+   "item_sha256": [
+    "7c0afdf954eb60b31e128da0b910b9a6fd73f5f02455fa6b752e4370ef2d2fc1",
+    "f7ffbb6c50c4eeadb81d6cc817464ff327173b1c3d3d0cc55da83fdef5bdad38"
+   ]
+  },
+  "eduqa-2016-Hist_ria_A_623-1._fase-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8548,
+    4218
+   ],
+   "item_sha256": [
+    "49d0beaad3b7a69133c3000a92442f96152777bcdb6658e2c0cbf3eab8277198",
+    "ca476a5e10bb20409e2c7d2ad54a587253dd4cc166d07671682ddd393b8fb371"
+   ]
+  },
+  "eduqa-2016-Hist_ria_A_623-2._fase-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8254,
+    3420
+   ],
+   "item_sha256": [
+    "86f4271c6ea4aecf0b06f8a224a0767b32dd083466fbe7e1844c36c37522a053",
+    "5ca1a911b418899d53d8c89ff1a12f94ec773ca13bbcc58b879ca7b11702ec53"
+   ]
+  },
+  "eduqa-2016-Hist_ria_A_623-Fase_especial-gI-p3-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4917,
+    3738
+   ],
+   "item_sha256": [
+    "39ba56f7e57bfc84890e14739bc35f79817918d00baf1b7ceb715d7f704f959c",
+    "c97dfd7f5e0f1d33c50d9795f2a0aecaad4d3576bd444e9abeb4bf5c547e5147"
+   ]
+  },
+  "eduqa-2016-Hist_ria_A_623-Fase_especial-gII-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5139,
+    1225
+   ],
+   "item_sha256": [
+    "f3ff8812333c865116d7b810ca3eb568ee2d37632fa14ecb63325acae70f22e2",
+    "beff2de88c5d7d631d57cc33cb2658753e7e83b15e8b3e9c34309cfb8cf60fab"
+   ]
+  },
+  "eduqa-2016-Hist_ria_B_723-1._fase-gI-p5-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    15904,
+    11657
+   ],
+   "item_sha256": [
+    "c76fad06671b79b197900a4a116da8084c9998d1bec232003d9e560be3e19c12",
+    "7aaf03f4ad24fb437b877d8873e8522b87944179d69c702aa41c176f0510aec5"
+   ]
+  },
+  "eduqa-2016-Hist_ria_da_Cultura_e_das_Artes_724-2._fase-gI-p6-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1215,
+    1159
+   ],
+   "item_sha256": [
+    "226037822b59417712cc2897f2c7b7ba1bb3f452dd96cd5153875d87343005a6",
+    "fb0ed9d83dbf86dfcb403cb84733d16d99ab29ebee8778fb397f713ff3b8a92b"
+   ]
+  },
+  "eduqa-2017-Economia_A_712-2._fase-gI-p10-item-19-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    869,
+    811
+   ],
+   "item_sha256": [
+    "c90c5ed96bb3b78b3ce78a08f2c780d58e4ce9f38e17e143d93e8cbc73d7b57c",
+    "d58cedb9d24ff2f181f46d4a32d503bf509adce71d5a13d7ce106d87ad49f31c"
+   ]
+  },
+  "eduqa-2017-Economia_A_712-Fase_especial-gI-p11-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1089,
+    1026
+   ],
+   "item_sha256": [
+    "011351129d68bcd78568795b1640dcc70a938e03603e656278fb30182ee47517",
+    "0b916d4f6530cb56f12bdfc2d6a719a53256e77cddbc2f6e213898801faac608"
+   ]
+  },
+  "eduqa-2017-Filosofia_714-1._fase-gI-p2-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    198,
+    412
+   ],
+   "item_sha256": [
+    "046bc3288816b863ca6c640452344a69478655f2831b4470355965e57923a897",
+    "5ca9e32454e038a7c7ca1f46995d46ecc73ef3d1fe7a4f05b40291cb5d320164"
+   ],
+   "key": [
+    "C",
+    "A"
+   ]
+  },
+  "eduqa-2017-Filosofia_714-1._fase-gI-p3-item-8-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1150,
+    846
+   ],
+   "item_sha256": [
+    "dc853c5142e575fcdc7801bca4e1d43bfac314328f19660c0a129a4be88b3f6f",
+    "bfd3d76330c7c8d1ec5920007d85e1096c1a6b6859ab7123fd794785ba962e24"
+   ]
+  },
+  "eduqa-2017-Filosofia_714-2._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    410,
+    351
+   ],
+   "item_sha256": [
+    "39cb4fac0ad10782b6aa60cc89bcd76e782c9656c437491b58e645c97d766e1c",
+    "430b9a3cfd4e228c43865164b6502c80f16c75f084d8b7e45967f8957d4838e1"
+   ]
+  },
+  "eduqa-2017-Filosofia_714-Fase_especial-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    751,
+    393
+   ],
+   "item_sha256": [
+    "7a69bc8d87c961c35a22174e770ae980894daa40ad7cfad4b2221e4ba006b773",
+    "8b211670a15a87baf545296314f869264319acd5944bd61915917b9eba2c6198"
+   ]
+  },
+  "eduqa-2017-F_sica_e_Qu_mica_A_715-1._fase-gI-p6-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    657,
+    601
+   ],
+   "item_sha256": [
+    "5b127e04f3c8d3e890814e600447e443db9d4e63ca83b91b60dbf8438fb42146",
+    "9ec6dff4f204f4e3481f1c1ba8de0bed0aab6296fb8534f7d2d3f74727129be9"
+   ]
+  },
+  "eduqa-2017-F_sica_e_Qu_mica_A_715-1._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    487,
+    426
+   ],
+   "item_sha256": [
+    "96f76cc7bf4e96c349e2ff0bbd353abb93566ada5885df3be4efb7d1e84a1c02",
+    "81aa32cbd5bcd43c3a87358e291c519fa70b5094b729f8f1383705573bfedce7"
+   ]
+  },
+  "eduqa-2017-F_sica_e_Qu_mica_A_715-Fase_especial-gIV-p9-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    593,
+    526
+   ],
+   "item_sha256": [
+    "6516b117602f144af0d509f7195b34288a6d66dd7172107ea757888dd7a39998",
+    "a5c87eee1ed344e19e48975cefb1c2ae2c8a0550408ef207c6c7b6193fb2ff5f"
+   ]
+  },
+  "eduqa-2017-Hist_ria_A_623-Fase_especial-gI-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5819,
+    2063
+   ],
+   "item_sha256": [
+    "ae0ab2164a5bcc268d1c16fe99649e5fa98ad5fe0c8c058f8fc6f501d0cf039c",
+    "cccb8063c2c60df74236b59c86af1636a2642e7b769ea63270103a381cb73e4c"
+   ]
+  },
+  "eduqa-2017-Hist_ria_B_723-2._fase-gI-p3-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6054,
+    4244
+   ],
+   "item_sha256": [
+    "5f2aff1125c196875ee6cd84e4435a6aa9c632ab3fabfbc678e71e0682380682",
+    "37e6ef5c92ea8957dc5a8178f99b12a68815e3d850ae1b7d1cdc69d50bb16205"
+   ]
+  },
+  "eduqa-2017-Hist_ria_da_Cultura_e_das_Artes_724-1._fase-gII-p7-item-4-sub-4.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    427,
+    365
+   ],
+   "item_sha256": [
+    "82e6f2286f5c12081bbe9afcc8f3973e3b0dd818dba05448ce75cc040f6c88ce",
+    "6a0b2abf753ceb65be6ccffa2daff0146a0d6ff81d714d5504b2931d9f621581"
+   ]
+  },
+  "eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.1.1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1081,
+    868
+   ],
+   "item_sha256": [
+    "52964e54dca05a0bb532a14532c47757bf838a20361af388bb51908238a2c0ab",
+    "e4adb5e1af4a905474ab7de4d66124107dd6967edd4b1f34b7f53e15541de45b"
+   ]
+  },
+  "eduqa-2018-Economia_A_712-1._fase-gI-p6-item-8-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    658,
+    559
+   ],
+   "item_sha256": [
+    "d24b9024815b7dabae3b97e6abe0bb025445cd6596098336295da1088eb76400",
+    "72b13d508fa0f93298cc86d395a3f13a06b34cbed62374293c9701e260700cfe"
+   ]
+  },
+  "eduqa-2018-Economia_A_712-1._fase-gI-p6-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    640,
+    497
+   ],
+   "item_sha256": [
+    "481bfda67e63b60ca66822b7bcfcc377b8ca92247d00122f1b71feb98486c1cc",
+    "3dc2480d6f545b4392a25e0d221e979ce90aed9b89d5c8ada6ae299a98cda6f6"
+   ]
+  },
+  "eduqa-2018-Economia_A_712-1._fase-gI-p10-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1152,
+    1096
+   ],
+   "item_sha256": [
+    "92559645b3c09cbdd19d2f99046d6712a56e54b5789e1e4692004819ed33da91",
+    "c6809a684704f3854a441131b133008baeee5097bced6367343104f5e037f681"
+   ]
+  },
+  "eduqa-2018-Economia_A_712-2._fase-gI-p10-item-18-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    621,
+    564
+   ],
+   "item_sha256": [
+    "b1a2ec1af20db6d51c2eec39d959adcee5d3056d7bc4a56efa15288e434866d0",
+    "ccabc0b9ad25626d8e667fb7d170c767533426625c91f29567cf76919875618f"
+   ]
+  },
+  "eduqa-2018-Economia_A_712-Fase_especial-gI-p10-item-19-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    828,
+    770
+   ],
+   "item_sha256": [
+    "929facb916a396328cb3b218f891d3ff38fabf8be13c2aa78ff149f997fe07c6",
+    "eb97d7e83777278e22423971cb2bcc58ff5dd42498d66b475f1eabfd028b7974"
+   ]
+  },
+  "eduqa-2018-Filosofia_714-1._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1078,
+    713
+   ],
+   "item_sha256": [
+    "73b1735096254b6049c877213843673b9c02694e379cc8f66cbcb2ec5b03cad7",
+    "f931fb83bb1b7d55f7c6322e5640f7f44d33ec82286807e6e9210823ceef973e"
+   ]
+  },
+  "eduqa-2018-Filosofia_714-2._fase-gI-p3-item-8-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    701,
+    388
+   ],
+   "item_sha256": [
+    "edaaa1f2665185af99a84a4f8b3de9950d0917521ffa4eb40def4052883a9b9b",
+    "58fb8feaadfbb97ab8e4d3c16f7b245cc024b1e5ea08813457db5fdfd3742274"
+   ]
+  },
+  "eduqa-2018-Filosofia_714-2._fase-gI-p4-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    369,
+    535
+   ],
+   "item_sha256": [
+    "02fed4c8eee6f3721c1665fa158acf843e7a9af6b01a4ab740c9619b8b1930ff",
+    "59cf60fed9e8866f1af5c5dadfab46d237ab64dd9e5dcc4a7046c1e4c97e07b8"
+   ],
+   "key": [
+    "A",
+    "D"
+   ]
+  },
+  "eduqa-2018-Filosofia_714-Fase_especial-gI-p3-item-4-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    465,
+    742
+   ],
+   "item_sha256": [
+    "aa85283ac4526b1c912bc3f49cf4ffd68290f7cde539374a72f979a20fa9df7f",
+    "2c676e40f848216c7ae913acdbe4ebe1e4e52d94a89702d36eb0744833e5d3cc"
+   ],
+   "key": [
+    "B",
+    "A"
+   ]
+  },
+  "eduqa-2018-Hist_ria_A_623-1._fase-gI-p4-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5767,
+    2566
+   ],
+   "item_sha256": [
+    "10d6cd1a3a581b5c906f1e6b1c9f3ecf7ca1bbad82fe672c631d1ab97d725856",
+    "615adb261e51c8592ccb35deff487edb8a2f9231c9a3235d519fa3b88bf74ff2"
+   ]
+  },
+  "eduqa-2018-Hist_ria_B_723-1._fase-gII-p7-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8902,
+    3720
+   ],
+   "item_sha256": [
+    "9bb572d7260e43cfafe0720c09747c100239ac6f30d15918aff42ca15c5e9640",
+    "df39259c946a621395f2fbaac298a3bca3a0a25a6cdb3b293736665a9b03cfc8"
+   ]
+  },
+  "eduqa-2018-Hist_ria_da_Cultura_e_das_Artes_724-1._fase-gI-p3-item-2-sub-2.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1099,
+    1041
+   ],
+   "item_sha256": [
+    "e92f742250593a927425056753e5150a99a2af65c9957ffe2eb3a6a2a35a88eb",
+    "3ce9589287e230144c0a2250adf5a31dbdb9c208b264bcd076b658c040c84dfb"
+   ]
+  },
+  "eduqa-2018-Hist_ria_da_Cultura_e_das_Artes_724-2._fase-gI-p4-item-3-sub-3.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1325,
+    1265
+   ],
+   "item_sha256": [
+    "7350baeda1a118e64a0c9f31c39b5f9e8c909fd6b9caf390de01cbc90b0a92eb",
+    "712804f16d64fb5366867f016df2a9e7d2554311e034ed658c5c748c2ed65234"
+   ]
+  },
+  "eduqa-2018-Portugu_s_639-2._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4508,
+    3939
+   ],
+   "item_sha256": [
+    "60f06d78d8f337f900b7d1f432c34577b313355249d8f0a2fb1e0b990a0812fd",
+    "89ba75068e4bb32abac772c0c2f3995c1ece6ab2197dec4cc2d96ef4052d20f4"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p2-item-2-o1": {
+   "changes": [
+    "other_item_removed"
+   ],
+   "characters": [
+    888,
+    428
+   ],
+   "item_sha256": [
+    "ae50514ba2306ab5a8a88e3aa88c7bb8eb0e833964bc69f825f124c2a96dc63b",
+    "7f4a72993412ff0044037777b1e9498d5274e2eccc5d657faf876855e0accfd5"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p2-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    440,
+    337
+   ],
+   "item_sha256": [
+    "2454fcde5b23adbac18d6e2e32ec99015f231dd2b034833e591ae8e74c3632f0",
+    "c67db6e4f479c976691ad78c930143123aec7acef41d01aa5f892fb87c61476a"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p3-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    303,
+    195
+   ],
+   "item_sha256": [
+    "807095f3e63f97374b8baaae7617687caf88b908dc15175c416b19b33de863c1",
+    "9aff6a5f943aae8e2ebaf606a8124bf7355e8ee9298bb3684b531c30f5dc3c76"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p3-item-8-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    768,
+    464
+   ],
+   "item_sha256": [
+    "5af3b3aee2fca1b256fc2328ce78787ede4e0141da18067477d681d4948b0d9d",
+    "6a8f9d80fe39b90a269ca65388e80a024c7f2f6a6b76cab090b35e54a8bf17e6"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p4-item-2-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    264,
+    342
+   ],
+   "item_sha256": [
+    "f8ea545fde4f79c0d8b63edebf09f20670c1323354343a62e34555c086fb1166",
+    "3a84ec35d6b6717ea24e8cba7a1fbcde605fb2eef1dc77b98a656f42b58fc7e6"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    396,
+    361
+   ],
+   "item_sha256": [
+    "88ca7620813f90ae865cc569448481700e4276f90614b945a0ccbccc75a66900",
+    "96abbf6e5e5a385b45a871537a9494723fd742efb2519d685bd5bb357bafb320"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-1._fase-gI-p4-item-2-o2": {
+   "changes": [
+    "statements_restored",
+    "trailing_text_removed"
+   ],
+   "characters": [
+    529,
+    524
+   ],
+   "item_sha256": [
+    "5eb9cae0d30bf980d84f8b7d0fbda7f03e95be613ff693ddc86131f0984a87d3",
+    "752c47022d1cd47d1f3a368b30882be7ea80389f1532c21edfd1abef6bb00209"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-2._fase-gI-p2-item-1-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    375,
+    330
+   ],
+   "item_sha256": [
+    "381a8b5ccddcb4ba0774c4c884604435791bfe8f930c6150bb8a0ae16ab7acc0",
+    "f36711540f7669b551d32f611fe391227abe9ce98848d95aaeb21e3511937a14"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-2._fase-gI-p2-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    727,
+    620
+   ],
+   "item_sha256": [
+    "81a2d6e753e7a207a17032b2cbd7e6c148a1ac893e3d60782532736c2340fe30",
+    "633d244b6f358deaf7047bdcc242b42d3bcf1d6974b8d1f5088f0512413caf88"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    435,
+    490
+   ],
+   "item_sha256": [
+    "d4cdfbe8bda0ee3771b579c6557fbf29e248a5d6446f3c30285b6240472d223a",
+    "2b9e64524a9a2c3b69d835ef0a81e0e42d3207d672b36e5b41f43c473fbf73dc"
+   ],
+   "key": [
+    "C",
+    "D"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-2._fase-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    721,
+    360
+   ],
+   "item_sha256": [
+    "4d7a8f122b3c5f8b399732a8561be079d886dd595ae6799c0410c12045a5501d",
+    "b2bf685e80fe6d8b29ab8c733a7b0bbec2d27cb193a387eb368efffcb7235c18"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-Fase_especial-gI-p2-item-2-o2": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    399,
+    528
+   ],
+   "item_sha256": [
+    "4de30241ad1c653ca6d0cbba7c57a1d2def0e1ac5075e280438473706b3de5d5",
+    "415bda9173853c801424bf67182f091b64d711d01addc28b8da5500742445ff1"
+   ]
+  },
+  "eduqa-2019-Filosofia_714-Fase_especial-gI-p4-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    819,
+    459
+   ],
+   "item_sha256": [
+    "27bb3d1ab37e6164675e63ed24ad55518c83a421f77c4feed7d32b09c32e0a7c",
+    "ae273a5b00e6ac5b37444543fc92fef37488e8a19146aa8dc4b73634cfd9b554"
+   ]
+  },
+  "eduqa-2019-F_sica_e_Qu_mica_A_715-1._fase-gII-p6-item-2-sub-2.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1020,
+    854
+   ],
+   "item_sha256": [
+    "35e115b73193d20c7e102a3bf54fd8389de415efdc5027a9d8c8c03eb3d99c79",
+    "ed364189cb3f7e8c96e8f26e7e775785e3b82124208a77caef0702a59672b0bb"
+   ]
+  },
+  "eduqa-2019-Hist_ria_A_623-2._fase-gI-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4639,
+    2070
+   ],
+   "item_sha256": [
+    "1ca7f229c76a8036e208e7959020a79b9d3e825d29e95f2ea7bdd0389f9a183c",
+    "011d5da75fefcc4b4a9fa93297e94b24af30baec25a4420d71a52244511d23e8"
+   ]
+  },
+  "eduqa-2019-Hist_ria_A_623-Fase_especial-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6338,
+    2268
+   ],
+   "item_sha256": [
+    "b414bf34e87ac4473338cdec5a152ded0942dd7ef242fdfc8fa7bc42b95e3db7",
+    "93fc0f352d61b4a51ae7031eb184d2ff00c1301e5ef5e08255245ada3108ccb7"
+   ]
+  },
+  "eduqa-2019-Hist_ria_B_723-1._fase-gII-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8882,
+    4386
+   ],
+   "item_sha256": [
+    "de593bbaa9c33f636289ae955c8bd8a99b396182edc3ac469f26984e282d5479",
+    "3107533a2f85873824dd95c051f574cb4249dcfbce4c4fc8cbb44e2a6490db70"
+   ]
+  },
+  "eduqa-2019-Hist_ria_B_723-1._fase-gIII-p8-item-2-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    4731,
+    4861
+   ],
+   "item_sha256": [
+    "92997efb16d20322622b7a10505c737973255d139166f1521e210b2f01d2ccb0",
+    "8e44a4da31eac2064f0877fb3c11ae443bfbb8af7331591c039dc4f1ff6f17ab"
+   ]
+  },
+  "eduqa-2019-Hist_ria_B_723-2._fase-gII-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    10140,
+    2641
+   ],
+   "item_sha256": [
+    "739099a057fc892604b16507fdff0c92ab38ea9d4a93ab9f47c7170c0f79f941",
+    "d65a7438e178ba91fd96e8222b8643df280666b056b4e76990256561f5f5ef5b"
+   ]
+  },
+  "eduqa-2019-Hist_ria_B_723-2._fase-gIV-p11-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    4202,
+    4195
+   ],
+   "item_sha256": [
+    "4eeafdbff29d51ba9bef5912bf9f9c2b2b742597412ba128511c6e899c8eaf6d",
+    "9a9eca56f2a527d65845a12964bf42aebf8612129b3d59f06725897100e1aff7"
+   ]
+  },
+  "eduqa-2019-Hist_ria_da_Cultura_e_das_Artes_724-2._fase-gII-p7-item-4-sub-4.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1565,
+    1505
+   ],
+   "item_sha256": [
+    "24941ec0495233c936e58ef546ea3d026659ea13ecd621cb79b4e7ff607c991c",
+    "a8f50a3f4d8a6e464b874047ea488954e8a5912dc1a7d8eb15be13a03ee177a1"
+   ]
+  },
+  "eduqa-2019-Portugu_s_639-1._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4022,
+    3285
+   ],
+   "item_sha256": [
+    "402a749f3bb23105eaaf11a769a7a2f7ea11f0c1d4b178c7d2478fefbd0ff444",
+    "e49ac2ab3540e95f759a6cf0ad31445eaf06430079695f0bd455ec7bc29e2f47"
+   ]
+  },
+  "eduqa-2019-Portugu_s_639-2._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4898,
+    4166
+   ],
+   "item_sha256": [
+    "a2f8105a6c045d6777ba90c415d317e96f43d46394294c25601cfb4aaebe0bfc",
+    "d977ba5011bf1cfa586dbbce5218a2f5af5e7bad7efc6ef68288c1e289998fce"
+   ]
+  },
+  "eduqa-2020-Economia_A_712-1._fase-gI-p11-item-15-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    518,
+    461
+   ],
+   "item_sha256": [
+    "2e0a49d70e3b742ff355c71a5ed32515becc0eb6fbac97fdf40dfc2e29d693a1",
+    "e3bb9431d6d4d897014aa11189f9ecf559f3a7907acfc2884e42836fcc2cccd4"
+   ]
+  },
+  "eduqa-2020-Filosofia_714-1._fase-gNA-p3-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    375,
+    574
+   ],
+   "item_sha256": [
+    "233a32a7d641fbc347dc43cb82386d5e1893c16a8955b5c2d4bb90cff680b2e3",
+    "dbf2308125c85b9a7e4faf29469acd5fc63fdedb8a485bc2f5fcadb3e18f3bc8"
+   ],
+   "key": [
+    "B",
+    "C"
+   ]
+  },
+  "eduqa-2020-Filosofia_714-2._fase-gNA-p3-item-2-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    315,
+    449
+   ],
+   "item_sha256": [
+    "b08f45834a523bb710e8e17e29a673ceda60f63cfea6a8d8c51af8f37d4fb8aa",
+    "7668753812c54d7f5b5f05b8d31b6329cc77206bf7495831ca3e7d4db2306114"
+   ]
+  },
+  "eduqa-2020-Filosofia_714-2._fase-gNA-p3-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    971,
+    371
+   ],
+   "item_sha256": [
+    "05f424d18dd6976d8b9edd04c53605ed201e4b97fa837e59b208edfb2672356e",
+    "61cdb627924b00d6ab3483e77abd8ae0c6f8320d2082251733a93f3501e3ec0a"
+   ]
+  },
+  "eduqa-2020-Filosofia_714-Fase_especial-gNA-p3-item-10-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1038,
+    353
+   ],
+   "item_sha256": [
+    "47b6ff53019f40aba9f7cc049f49e91cd66085107453286bb8ccd2d8275feb57",
+    "b619140966ea6f2459dd06a9c90821a139784c356bcadc38f6e6f93374a78cff"
+   ]
+  },
+  "eduqa-2020-F_sica_e_Qu_mica_A_715-1._fase-gIV-p13-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    887,
+    512
+   ],
+   "item_sha256": [
+    "fcd49602225e24141c5cf7bc01247a39decf520a285d7ce2f20f6031dd040c29",
+    "7c37609c6313968e35bad569eacd88eede1210ac434c0b51e8882cb891353186"
+   ]
+  },
+  "eduqa-2020-Hist_ria_A_623-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    9636,
+    3157
+   ],
+   "item_sha256": [
+    "518d124e790b330ce633b664c7271c152cac0d86694f877f76faf661b98599a1",
+    "6eb7f2f1382ba4fed44c42b5dc646ea6b481b9b19deb40d053c0a5116ce794c5"
+   ]
+  },
+  "eduqa-2020-Hist_ria_A_623-2._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    10975,
+    3016
+   ],
+   "item_sha256": [
+    "aef58bc671c08b832e7382cb19098bd8d7202ff163a4deadd5d53e071c52b7bc",
+    "8da91347fea5a4826bb119570a6b7b44afffba6c259950f59900a46503bfe8c3"
+   ]
+  },
+  "eduqa-2020-Hist_ria_B_723-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7604,
+    2861
+   ],
+   "item_sha256": [
+    "2513098d59b12ab8928c338497b580b3e718b903464a7a45a884a950970440db",
+    "71e3a138df261c871c8f6caf3a0fed78ffce07cdb3d72848c560c9b1670e34d8"
+   ]
+  },
+  "eduqa-2020-Hist_ria_B_723-1._fase-gIII-p9-item-5-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6428,
+    6736
+   ],
+   "item_sha256": [
+    "951bdbc31bbfec565bc31ac061bd3db87f535ab8e6a01f2f15f990cb1059c005",
+    "deb957c3717425d80ca1f91ba5591275a8107e3af48c5a67ef381b21e1b2c53b"
+   ]
+  },
+  "eduqa-2020-Hist_ria_B_723-2._fase-gII-p6-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    9167,
+    6361
+   ],
+   "item_sha256": [
+    "82d1135f1fcc08a944e42a115c73ffd9a253dad2fb4f1bc6014127f18c15ae79",
+    "8f77490c899b0292840f18d196a7ada3ce4e41efac10680b5cc57cc0bb427709"
+   ]
+  },
+  "eduqa-2020-Hist_ria_B_723-2._fase-gIII-p9-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    3750,
+    3706
+   ],
+   "item_sha256": [
+    "58ccba28e201a1a52f3204c51e567c227ae1353f107be9ecf16fa6b31f6985cc",
+    "ccde0b7704bec040418a64f116630ecdb226648863d553f71141399a13c27f83"
+   ]
+  },
+  "eduqa-2020-Portugu_s_639-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6370,
+    6842
+   ],
+   "item_sha256": [
+    "4a3a1024fc8c34e79a9ea90aa4e9e08b7ce35b2d0cce5868ed0f4aad7c5fc116",
+    "dfca276c9a063b0b49ab919cd661381f328f1429e9d9b68bb684d01ba396df6b"
+   ]
+  },
+  "eduqa-2020-Portugu_s_639-1._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6301,
+    6513
+   ],
+   "item_sha256": [
+    "9e6c6d4dcb0c1e56db9c7dc497713a4980f7e8f0f45a1f0cb41fc8fb9f44df2c",
+    "1035e34a9a9ccc220c9aa9cec48f56746f5d6617a8f11f5fffe17b7795b21fab"
+   ]
+  },
+  "eduqa-2020-Portugu_s_639-1._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    4191,
+    4235
+   ],
+   "item_sha256": [
+    "402cd79ae15623bec41c2e94f74c685d4d52153ed5d37b42e11400ff69bf3a06",
+    "6d84e87c7342d41ea467345554c59c84bc9a29b457f397d526e68d2edc7d1e91"
+   ]
+  },
+  "eduqa-2020-Portugu_s_639-2._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    5358,
+    6001
+   ],
+   "item_sha256": [
+    "3b536eedbd9c847ddb234eeaa2d909ddf3958f9ae9fe2c326c49d013abf8ca50",
+    "10bd03f7301a422db380cc34f615b119383f53985a883c06123d9d4a17bc9bce"
+   ]
+  },
+  "eduqa-2020-Portugu_s_639-2._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    5441,
+    5861
+   ],
+   "item_sha256": [
+    "eb253b5fe90a06bc04be8c793bc10a135e092a49cd9ca5fd144a2dd2e2aa04ce",
+    "ef3d81802196b773178c7cb6f88181a742f71815d2c8e02fac17abe1e8a1eaeb"
+   ]
+  },
+  "eduqa-2020-Portugu_s_639-Fase_especial-gII-p8-item-7-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    4763,
+    4915
+   ],
+   "item_sha256": [
+    "37f03cb6551901b3ec3f963f09fdfb18214691315f421dbbfbff96c092bfe1d4",
+    "ba0bf5395f09e229215997e67d5af2f933a4f9a4dbd38e12f95234b86e2f8147"
+   ]
+  },
+  "eduqa-2021-Economia_A_712-1._fase-gI-p2-item-1-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    644,
+    545
+   ],
+   "item_sha256": [
+    "87687cdeae3198d273f4b5ce2bfe147ffadfe50086f19538ca028e8e862fc47b",
+    "c429f4bfe929784092b8636713170c7b82fa4a1626d255c6b8db028c1d3556a6"
+   ]
+  },
+  "eduqa-2021-Economia_A_712-1._fase-gI-p10-item-16-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    503,
+    445
+   ],
+   "item_sha256": [
+    "bca5b4503b7200ccc253aafdf767ef22ea24ca269ceeb1ba9e09918be1760549",
+    "b247e4764c0b2d9d0d4554ae43a1e8241fac3285dbf47e7d3767d54c614d19e1"
+   ]
+  },
+  "eduqa-2021-Economia_A_712-Fase_especial-gI-p2-item-1-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    460,
+    357
+   ],
+   "item_sha256": [
+    "2b093a144309a12858b658ab82bc901111b39dacff8cac7f1869d2d3f5b6cb14",
+    "23f0c4c54a00dfb5548da6a02e49c3f573be4e0885c7cc46105c4ee53598ad18"
+   ]
+  },
+  "eduqa-2021-Economia_A_712-Fase_especial-gI-p5-item-8-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    1200,
+    1320
+   ],
+   "item_sha256": [
+    "2ec2384adf96bcee65f605d546118fa30f56fcacd830f82c99882e04c20a635b",
+    "f9434fc0522a2c30d91418dc9b31cb623bca8219864f5f85161164e272a00e90"
+   ]
+  },
+  "eduqa-2021-Economia_A_712-Fase_especial-gI-p8-item-12-sub-12.1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1090,
+    141
+   ],
+   "item_sha256": [
+    "3189ad304ded3bff7ab0dab7555cd3631e0e59383eeaca087844495629595aa8",
+    "eb1e6a7cf66f31c3d832ad0539af89761dbb1db1e546bf6763473a03bc209f82"
+   ]
+  },
+  "eduqa-2021-Economia_A_712-Fase_especial-gI-p10-item-15-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    994,
+    1013
+   ],
+   "item_sha256": [
+    "11390214609691730344bce7315540aed7c9df1569818dbffa4fdfed5544b886",
+    "65a332db9fc20c1a7c518e6858ce3e2f40649ad1d94e2d9d3b838a7f7f800f64"
+   ]
+  },
+  "eduqa-2021-Filosofia_714-1._fase-gNA-p3-item-3-o1": {
+   "changes": [
+    "question_restored"
+   ],
+   "characters": [
+    365,
+    1032
+   ],
+   "item_sha256": [
+    "b0d9224b9c4af33cb64bc141c53eb7c665c92263021e92aea76ddcfe4724c20f",
+    "f51dc5ed86e481a0e13dd517b8a65ad5585b77d27ee73dfa22a426cc8344a117"
+   ]
+  },
+  "eduqa-2021-Filosofia_714-2._fase-gNA-p2-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    318,
+    215
+   ],
+   "item_sha256": [
+    "9ff1076adbfdf3f1d4a6b176bcb123a0ce52bc808ba142c933bd9aa62dae1d46",
+    "1c4fac14d698c8e468963268793e19ab786bc99013b343cdb991c672daaea419"
+   ]
+  },
+  "eduqa-2021-Filosofia_714-2._fase-gNA-p2-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    349,
+    252
+   ],
+   "item_sha256": [
+    "eca3cc4a325afc42280d9904f47fa70d62fd232e472a4a2e958f8230110d6565",
+    "c4635769d00068b8f06f60f4b0542777433ad8ce169f34ca73df3b7be96aa75c"
+   ]
+  },
+  "eduqa-2021-Filosofia_714-2._fase-gNA-p3-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    655,
+    444
+   ],
+   "item_sha256": [
+    "a598faca0259745e6486a82e8ab35fde38c41d30aebda5b6c023ff03d1ce4f34",
+    "f857df176601040df2f852933b448bf7b608c7e154a4d3c043234832ea593637"
+   ]
+  },
+  "eduqa-2021-Filosofia_714-Fase_especial-gNA-p4-item-9-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    942,
+    827
+   ],
+   "item_sha256": [
+    "6f1a7e85f64619e7bf0908603d0cbecfbd26b60a3da71cfcf80e963b3282b673",
+    "cb8c71922c585884a1bdafc6949d0a356c597b680944a03a6de2f97180803146"
+   ]
+  },
+  "eduqa-2021-Hist_ria_A_623-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6969,
+    2560
+   ],
+   "item_sha256": [
+    "75da3fa7c1dca5a77845d13a041dac0d5d2b970ebcd9593bb67370fc5c764fe9",
+    "e8e1acdff5802c210c0b55043facea8087e4cf559ecf20224d7a6a7a6afc8d99"
+   ]
+  },
+  "eduqa-2021-Hist_ria_A_623-2._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7194,
+    2395
+   ],
+   "item_sha256": [
+    "15c7b6c0b9eb74483e87db3261031e0b085bb40a7e0ae306a5a3d08a70957a82",
+    "fcace5b3fdd0b4753d858546440758037711033584fa762a0457ebeac0dc3958"
+   ]
+  },
+  "eduqa-2021-Hist_ria_A_623-2._fase-gII-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    10509,
+    5261
+   ],
+   "item_sha256": [
+    "7367efe786721efc1d5d68e018903beff4014d843d27f63f2ae5bf8b6c1900ee",
+    "3e5ae0c78c34f9d9711e45d2211ca02a7a8789bd83fba10b93fa8cb9c648d182"
+   ]
+  },
+  "eduqa-2021-Hist_ria_A_623-Fase_especial-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4386,
+    850
+   ],
+   "item_sha256": [
+    "fd9f6727b5385663d13e3443cae4162fc98abf85df1c540539cd4d4cfce6a550",
+    "e3776db5a2d499264a27e5cb876e87c4757a8793a20c92c1dd7fe129ff8ebee2"
+   ]
+  },
+  "eduqa-2021-Hist_ria_A_623-Fase_especial-gII-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    23398,
+    3937
+   ],
+   "item_sha256": [
+    "04baa673e942ab429dd7dfa9f5836034ce9ec624a01b1369d37e918cf4c2a7fa",
+    "3821d66da7c0054f916bc1666a0034537800eb754ef1d143b271df719ee867d6"
+   ]
+  },
+  "eduqa-2021-Hist_ria_B_723-1._fase-gI-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    23663,
+    3666
+   ],
+   "item_sha256": [
+    "3e93179be0594b8087ec37a3363fc4a7455c74ad4adc409aca3c1077adf473a8",
+    "5f314a8e2c59185f1feeef4f08573aa4e2f37b869055cbf1645cfcd707ca70a7"
+   ]
+  },
+  "eduqa-2021-Hist_ria_B_723-2._fase-gIII-p8-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    5507,
+    5591
+   ],
+   "item_sha256": [
+    "528d05b6fccef8c9ee1447aee019b50adedc9ee83f8310fdcec7cc2cef4c525c",
+    "bb234dd3d5f0abbfa2ac184d6a90d9b188cc0299ad360bcc45bf08d1caec1efc"
+   ]
+  },
+  "eduqa-2021-Hist_ria_B_723-Fase_especial-gI-p3-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    3486,
+    3593
+   ],
+   "item_sha256": [
+    "3df310574a93da6a045ac20093387fe8030a01fa1418370b24cf3b7664de809e",
+    "f5320d841a06b6226e9b7f8aef588f3ff43663699bf7d0c11678cc55a77c77c4"
+   ]
+  },
+  "eduqa-2021-Hist_ria_B_723-Fase_especial-gII-p6-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    9296,
+    5821
+   ],
+   "item_sha256": [
+    "adcc2d69aa7c655123d49f3bdff02cf6dd23f3e13bdf6872d1d59b7115404fca",
+    "fdd27fb07b35a2b76f84ebb3b6d59a0b16f3693a9a7bf079f89969f0196eb25b"
+   ]
+  },
+  "eduqa-2021-Hist_ria_da_Cultura_e_das_Artes_724-2._fase-gII-p6-item-3-sub-3.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    543,
+    480
+   ],
+   "item_sha256": [
+    "b0ac330946a95279aa3cb2411500e04039257af841a3cc40ec3716ad2325aa0e",
+    "7c6cea6da3b0e3491382502b3d8b3a87ec32cadc9fde80b34e54201a5581c770"
+   ]
+  },
+  "eduqa-2021-Portugu_s_639-1._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2105,
+    2048
+   ],
+   "item_sha256": [
+    "f5338840c3097eb914e936fe26dae649f70ae502a747ea3e22d62bb8840c1726",
+    "91fa6129bfb2cba78b782f3dcd39d9ac24ec31425605e7a5135a19362ec11b68"
+   ]
+  },
+  "eduqa-2021-Portugu_s_639-1._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4760,
+    3952
+   ],
+   "item_sha256": [
+    "9cde92f7e76409260b73ad6ee3586ac56f044e4fb66d4afbc342f40e28038990",
+    "f52b48dd98c442c2f89d6f8780f8924bb04c7114ba2143bba5c84df0a7394e5a"
+   ]
+  },
+  "eduqa-2021-Portugu_s_639-2._fase-gI-p2-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5259,
+    1841
+   ],
+   "item_sha256": [
+    "fc0aa252ac866c43707a87bad3e2b3ca2e9866e93387981c249844c99fc6c253",
+    "e13ba532a568a9f9fa9966400647f1d81c8ef1c4dcd4799cd4b78b8cdeb2ec5a"
+   ]
+  },
+  "eduqa-2021-Portugu_s_639-Fase_especial-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5962,
+    2416
+   ],
+   "item_sha256": [
+    "bea50b8b58f71df8c139d145c8b4f647902e78e09f3b123da7569c1864ad9b9f",
+    "a50216f3031447a784a6214d9150cc2547efde3a82adc1505f872a64b3c5e079"
+   ]
+  },
+  "eduqa-2021-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2467,
+    2410
+   ],
+   "item_sha256": [
+    "1e03647688415bdfdcb9755f5ecb275bfef6a4e9e1e6d58884ad5af202004c49",
+    "f59d971fcce2a5c0cc87efc51ee4eef9655a419d9ad34cb76b6f9fe3eeb18c94"
+   ]
+  },
+  "eduqa-2022-Economia_A_712-Fase_especial-gI-p9-item-15-sub-15.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3512,
+    3445
+   ],
+   "item_sha256": [
+    "6f3bc5e1f058c5dc7d5a4994338a60dbb410cc20100ae43fa534292b58f5d171",
+    "30f74d65671ccfff6a5593eeb12424e527db622bdf98675218e742b544f0922a"
+   ]
+  },
+  "eduqa-2022-Geografia_A_719-1._fase-gNA-p11-item-6-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    672,
+    767
+   ],
+   "item_sha256": [
+    "a938098c8c7d4e58b0fd1141fcef47cb9c379c9ec20e7426538c9d34dd41eb2c",
+    "9c340a0c75497a3ca4fce90b773d7972b7779a7c1fcb9da6911cedbc153cab46"
+   ]
+  },
+  "eduqa-2022-Hist_ria_A_623-1._fase-gI-p4-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5258,
+    1951
+   ],
+   "item_sha256": [
+    "59bfc365dd5880c74fdcbb26703d62492b57601f044cb433bfce7926a96544b0",
+    "594954e4735ac36e8dc2c5abf093a8fe1a291fda7a633584f6c7a20c640f28c7"
+   ]
+  },
+  "eduqa-2022-Hist_ria_A_623-1._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    21324,
+    3790
+   ],
+   "item_sha256": [
+    "bac6d25fff14f127eed853dfb956cdf2d7b1a615aa707e1b690453d87336271d",
+    "e0e2802219b0310fa0c1b58d6829bce55d1371cf65a760c03548f188edb6148f"
+   ]
+  },
+  "eduqa-2022-Hist_ria_A_623-2._fase-gI-p4-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6015,
+    1826
+   ],
+   "item_sha256": [
+    "901190307ec8d3982f4f2f7170a41160a42b63805afbc80a37e061af95e07919",
+    "8a43894f57e56eb2953b7cea0f22116734d0f23ae7c59457f3deeada921d6adc"
+   ]
+  },
+  "eduqa-2022-Hist_ria_A_623-2._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    10121,
+    4648
+   ],
+   "item_sha256": [
+    "0706e7f89014e7547d875f472632334895a392fd81f1cfd20a0e8b759e0d724d",
+    "b04630c2bd91d3b7c83f8ccc5acbea9adac16d4ab7d82925b07356579fb2533d"
+   ]
+  },
+  "eduqa-2022-Hist_ria_A_623-2._fase-gIII-p9-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6163,
+    6252
+   ],
+   "item_sha256": [
+    "818c7e7459cdd12adc79d04d73bc09659e0baba1b7466d8545721355699fe4f2",
+    "679080e4ddaa3145a18cfec5d4aaf8d51b77c072f2ed19a054fd5631476f4e70"
+   ]
+  },
+  "eduqa-2022-Hist_ria_A_623-Fase_especial-gIV-p14-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6853,
+    6979
+   ],
+   "item_sha256": [
+    "61c3aba0986a9c84f23d2bb9a5ea3a8e7b0b437772ce105adff5db70d0780049",
+    "69b474a21334032ee8dc50a2900226bc4c77a1ef13e8e3e3cd7e7a0a8493a70f"
+   ]
+  },
+  "eduqa-2022-Hist_ria_B_723-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    3943,
+    4043
+   ],
+   "item_sha256": [
+    "8fc7a62d6921552866d7a856d2b0b8b7089ca58dc20c3311e98294ad1ea5b10f",
+    "bcb33534c82c61934bc57d14f0e879ece65fb1b0aecace77651e0390cb3c1a35"
+   ]
+  },
+  "eduqa-2022-Hist_ria_B_723-2._fase-gIV-p15-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6536,
+    6643
+   ],
+   "item_sha256": [
+    "d3e0e183d189f90b01841bda88da19435c0b9bbef2236221a86fe762828e8c2b",
+    "8bdb49587ab0407271870a386f2d10ae5f87dbc86cee827dbd4e65c2558a4d00"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-1._fase-gI-p2-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5156,
+    1512
+   ],
+   "item_sha256": [
+    "c5fb7c109eae2297211955454c67bfbe7abb474622cd998bd4ce034929203274",
+    "829c071d7d4001d18420547ef965818380526fbaac41f9eaae1e4e381f1c06d7"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-1._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1539,
+    1480
+   ],
+   "item_sha256": [
+    "c09de35aa4b3b08ee08a90fe8cfe1125fb8b3fa7dd135a6b8c6df6c6fd1a2b51",
+    "053a8752d1b325e317355e2f8254fba55f5c787512b94e710803373cc6b438fc"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-1._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5011,
+    4309
+   ],
+   "item_sha256": [
+    "91a98a2f1eea32aae88219cf15ad5c4704b3ddb15d1b0e2b2ac51f99086e7681",
+    "915a2aaf31ba4e22fb3f4cbb23c24bb824984b5f47e4cbefa6e5ef8cb94774bd"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-2._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3544,
+    3485
+   ],
+   "item_sha256": [
+    "92bb2cef756e98b192646097f4e1bd73b8edd6264d05c7ac70e7e4041b45ad62",
+    "454d3b6df80b736bbbd01297430dcfb8be67152c9576734070d4486becdf30a0"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-2._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5195,
+    4381
+   ],
+   "item_sha256": [
+    "a49c0f3d46f1de6e1dbff2351c7ea6ed054701f945ef8672ffa86cb30fa629f0",
+    "813071034eef084dfdcedf3e04f733d72d7cc06ef541711403cffac362de2ee1"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-Fase_especial-gI-p3-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6218,
+    2741
+   ],
+   "item_sha256": [
+    "724a2592af6bf6019210ff9384f5c118f8dc849f7969c6ad28b5db4350e50705",
+    "3ceec401aeef0c35a0c119f55ac960a3c23837789223430681779dc1dec05ecf"
+   ]
+  },
+  "eduqa-2022-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2563,
+    2503
+   ],
+   "item_sha256": [
+    "bc8a062b67b9994d4d6fa21417d9e66406f610975d29c6d6ceb227b1dcbfd430",
+    "212a9b5313aced2b1906015cc83377713a0a23f8974bc75e1aad028e9e5a43d2"
+   ]
+  },
+  "eduqa-2023-Economia_A_712-1._fase-gNA-p1-item-1-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    793,
+    692
+   ],
+   "item_sha256": [
+    "5725bb37c0a9d8695c63617a06cf54a0c18a5552b05fa1edc59139534f0bf3b3",
+    "eb6475737a95c8bb1ccd2945d7df41f19dd387fd5249ec6549718597240b5f13"
+   ]
+  },
+  "eduqa-2023-Economia_A_712-1._fase-gNA-p5-item-3-sub-6.2": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    940,
+    857
+   ],
+   "item_sha256": [
+    "9ac55c20881297dfade7ceb767aa7c1e92f74d7839091f19f3c2b4f524a492f6",
+    "5b104cd356361fe19c1a5bb3d8a9fe75d058d713d00a767e6aaad459d936874a"
+   ]
+  },
+  "eduqa-2023-Economia_A_712-2._fase-gNA-p1-item-1-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    715,
+    621
+   ],
+   "item_sha256": [
+    "36ba73dfafeaeb1579c9517ddd4697d3448d19e061156d000fe7457f79ab5cfe",
+    "cc9776ffa2c84d592bb52d5bbd312d3d1c625c51739def40815f85ba9fc3987c"
+   ]
+  },
+  "eduqa-2023-Filosofia_714-2._fase-gNA-p2-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    438,
+    329
+   ],
+   "item_sha256": [
+    "e7296b4b88dc4482ccb6eb2bb98bb59fab67a3d4cf95c5e75a84a18dbd533707",
+    "3ef493058b52141e3241cf55b5aeee8f3e41a3363698d6763475fc508e478b3e"
+   ]
+  },
+  "eduqa-2023-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-3-sub-6.2": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    273,
+    182
+   ],
+   "item_sha256": [
+    "86e01bb9621aac9d12b5f28bdf3303a646323509752da2bec5af88521298bcc1",
+    "cd3f293ccb2ee8b60e90ede38a15b6daa2bf430b68096ac028575c35af963112"
+   ]
+  },
+  "eduqa-2023-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-3-sub-6.4": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    590,
+    499
+   ],
+   "item_sha256": [
+    "30e4175a7a15ed5578e9e27bf0e112b049b46b9b7b7c0c5838b16a00900c75fb",
+    "d4cd5b76c734841b5dbddf8df9d97bc01b024f26b8906110439135c71c44938d"
+   ]
+  },
+  "eduqa-2023-Geografia_A_719-1._fase-gNA-p11-item-3-sub-5.5": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    743,
+    655
+   ],
+   "item_sha256": [
+    "e3a6e2d43dd2ce027b174f425418bf6d32ddffbfdd25160e3c8f0f844109f715",
+    "a4bd3e8abd4b10b0a9b3a789582015544ab9382d068808d29453793c443aa0bc"
+   ]
+  },
+  "eduqa-2023-Hist_ria_A_623-1._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8194,
+    1858
+   ],
+   "item_sha256": [
+    "7647e9cca3b9fde5de9e7db896451d984484ff6720db711563aef94de680ed28",
+    "07f86c193c2cd719e1e503e0a8890477354c9ddb8b5ba5e0e9b871d48d5020e6"
+   ]
+  },
+  "eduqa-2023-Hist_ria_A_623-1._fase-gII-p6-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    10128,
+    6872
+   ],
+   "item_sha256": [
+    "bb95cf15854dcdec260c0c610b1c042e444852ee574664e27cdb295159198005",
+    "b4c5c25277287df1092669914503575733b2eaa1a22119a6eaf30b4cc42c1e6c"
+   ]
+  },
+  "eduqa-2023-Hist_ria_A_623-1._fase-gIII-p10-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    3904,
+    4056
+   ],
+   "item_sha256": [
+    "082070331f0f6b052be8cfb595deffff41bb957f37b2b7b093c2a16994a6866f",
+    "8957d7144dd7dcf35336add57800d5108e3fd662c574a5f72304dd59c6882be8"
+   ]
+  },
+  "eduqa-2023-Hist_ria_A_623-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7675,
+    1795
+   ],
+   "item_sha256": [
+    "db6c2c5fe6f0ae6d1c4221db6bd0f1677167897225d1c928ae728f4fb2b26b33",
+    "14df3038304877bc03451a9f5c76c4a567e9a018488303456f3b5ff14e55bc8e"
+   ]
+  },
+  "eduqa-2023-Hist_ria_A_623-2._fase-gIII-p9-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    5451,
+    5566
+   ],
+   "item_sha256": [
+    "aa1ecfb4cc712ee50a64d84534fb907863dce5fecbf05cf464208e6329df539d",
+    "1a881ce60da2b0b2d743eccc52015c1d6cdfb43a46fd2f5dc9636599de0cdc96"
+   ]
+  },
+  "eduqa-2023-Hist_ria_A_623-Fase_especial-gI-p4-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7322,
+    2463
+   ],
+   "item_sha256": [
+    "9e2a265ef7a8a5c7654a50095b98a4c90435ed3b01ff89dfa7244b01d642f056",
+    "b7f8a71d2e7b5750bee47006e3ef12a36882034d647ea45db3d54308ee82df18"
+   ]
+  },
+  "eduqa-2023-Hist_ria_B_723-1._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7755,
+    2050
+   ],
+   "item_sha256": [
+    "2408cce97db70e963ee8657529ffa52929a260431aa080a17dde784085804a3f",
+    "b4ef061cf79f3e8fa715dd5b4e33a9bc4537ba49ea372cfa8f5ce9cd82849f0e"
+   ]
+  },
+  "eduqa-2023-Hist_ria_B_723-1._fase-gII-p5-item-2-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6430,
+    6554
+   ],
+   "item_sha256": [
+    "009910c6992a2a8cf61a7b367bd3efbc468e5f869519187f4a54ff829d717a44",
+    "47615415df71773846c20ea53944d9b894ab4948b15a37f8f9b4c1a88f6860c0"
+   ]
+  },
+  "eduqa-2023-Hist_ria_B_723-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    14375,
+    7762
+   ],
+   "item_sha256": [
+    "6dbdb6507058da97086bb436cd1ebcd3cc6cc1736d1e206ab7eec17f077ff992",
+    "d9e46da1152313c76335016b15463652ea0d605413e9d71533ff33d2f9910a7d"
+   ]
+  },
+  "eduqa-2023-Hist_ria_B_723-2._fase-gII-p5-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    7530,
+    7509
+   ],
+   "item_sha256": [
+    "c30c8c7dc4ed25d3584f67a6e0cc20ac1bcf1d83cb4ac4ba1e911d283fb5012f",
+    "9ae25c73cf0c992bacd5fcad69c555209476a4903b1442864feab1e09b18ac92"
+   ]
+  },
+  "eduqa-2023-Hist_ria_da_Cultura_e_das_Artes_724-1._fase-gII-p6-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    2038,
+    2035
+   ],
+   "item_sha256": [
+    "b713df3cab534af42fcf1237907983aa41b328c2d185163bd7766d5adade67ec",
+    "995610d9b0a5bcfcc40d487b1f0a41248c469ae59395502e520f3265e102b593"
+   ]
+  },
+  "eduqa-2023-Portugu_s_639-1._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7729,
+    6063
+   ],
+   "item_sha256": [
+    "5feb23d0c212d5e82ef96fc6023c72af3d709ef1cb8dafd865767a688872b990",
+    "62966118b40a55bb5fc759e895e6c9bbd0926a0f08b57af21be487871427d02b"
+   ]
+  },
+  "eduqa-2023-Portugu_s_639-1._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4716,
+    3647
+   ],
+   "item_sha256": [
+    "0b837fff197e9f7607dd06f767d9ed8b494e1412cdbc3bf4c9d71b5373204748",
+    "5378aa045bc3fff2f4653fda3673e5296c6e5a767f40688e1bb639d3206edb32"
+   ]
+  },
+  "eduqa-2023-Portugu_s_639-2._fase-gI-p2-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4713,
+    2582
+   ],
+   "item_sha256": [
+    "d83ded29fe759b22cdd59d5da51f9d0b5d36a1deaabdf232e5e86f7c8f346fc0",
+    "e5b060f6b50223482a6c713ec6794cbabce0cef6fa6ae7abef7ea0f074d3289e"
+   ]
+  },
+  "eduqa-2023-Portugu_s_639-2._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2503,
+    2445
+   ],
+   "item_sha256": [
+    "87f212d10ee1bdf9065fa13151610e37fb40eea7296361dd7f8639c95d568da5",
+    "9864cd7b6e8e58ca2498107c821894a26859afe40b53d6314bfa1f5fe48c8977"
+   ]
+  },
+  "eduqa-2023-Portugu_s_639-Fase_especial-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6860,
+    2230
+   ],
+   "item_sha256": [
+    "3f12cb304a22fdb1574a5cf949c6a0a6afe39a6cedc10ae0f67d33e847420c47",
+    "8cb73936ac96ab632bd0c2f481540c6dd20b5b6b3a217a9c4cfa7582eec78d0e"
+   ]
+  },
+  "eduqa-2023-Portugu_s_639-Fase_especial-gII-p9-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4912,
+    4109
+   ],
+   "item_sha256": [
+    "f252f58c487d8a03c4946cb02a0dadde2c26d5ee58c4c725ad03ddd3ccdf0d7c",
+    "e1a61ee7b26f235e24e8c1e5045b7b12210200624f5d2b7af5c4eece745afd47"
+   ]
+  },
+  "eduqa-2024-Economia_A_712-1._fase-gNA-p5-item-7-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    935,
+    1162
+   ],
+   "item_sha256": [
+    "4864008463b9b68954db2e68b73d0e67862989032852a1799fbe8cf27a08b903",
+    "10be5625a2f6b7b09818ec8c3bf9c6275e2133016f09e1d0abf21570a69e7d1e"
+   ]
+  },
+  "eduqa-2024-Economia_A_712-2._fase-gNA-p6-item-9-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    1146,
+    1403
+   ],
+   "item_sha256": [
+    "40241ca381b00b40380d2a84597a5631d7020e8eaf0dd884e5f3374b9c3ff175",
+    "d7c6a84398f11cd8963cc8e6017f8db7d04bb2f5157a020feb07520d1813e8fa"
+   ]
+  },
+  "eduqa-2024-F_sica_e_Qu_mica_A_715-1._fase-gNA-p4-item-3-sub-1.2": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    469,
+    246
+   ],
+   "item_sha256": [
+    "addc22e2e9dbe7d1b97ca0ba939d2065b582ef17a97dc7af841e27f63d9059b2",
+    "70380b91a3c6c07f68d4919d987f7bd6f80396c8d61fbc2560c96c2d398f81dc"
+   ]
+  },
+  "eduqa-2024-F_sica_e_Qu_mica_A_715-2._fase-gNA-p5-item-3-sub-1.3": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    737,
+    654
+   ],
+   "item_sha256": [
+    "edc8e928fe070a75754d99c4a310240943a0d5bf5f31c22aab16b13ca6b46a7d",
+    "2f9547efd1001a2a5d2734640183af8c7547ca05cbcf8b751515b94288bf3f64"
+   ]
+  },
+  "eduqa-2024-F_sica_e_Qu_mica_A_715-Fase_especial-gNA-p6-item-3-sub-3.1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    879,
+    916
+   ],
+   "item_sha256": [
+    "fd32c554847acb5dccbd41050e16e7a29c3314e94a601a03d83869d735a14920",
+    "ebb0d209ed76865a5890f8753896f0ed7d5fae983b22b7f5a5b009c281e932d0"
+   ]
+  },
+  "eduqa-2024-Geografia_A_719-1._fase-gNA-p9-item-3-sub-3.2": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    1165,
+    937
+   ],
+   "item_sha256": [
+    "b92ce5d47383387e889b1c10105e287e917bf245b236ef31840dc3db4c6e3007",
+    "303f0ce2ebb1d32709bd3d1ae7fa137740985670b3e5f6b65c4cecf6843d8030"
+   ]
+  },
+  "eduqa-2024-Geografia_A_719-Fase_especial-gNA-p12-item-3-sub-6.3": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    906,
+    822
+   ],
+   "item_sha256": [
+    "b9458409767e8674be8c90000bf430aa7b14da9567d8d913348a0242c442afb1",
+    "00feaa63b6a86760bbced5a4fb1325ee5f38c47a0d188d9571ba734f0919a358"
+   ]
+  },
+  "eduqa-2024-Hist_ria_A_623-1._fase-gII-p9-item-2-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    9392,
+    9544
+   ],
+   "item_sha256": [
+    "bd3f43265ac11db8aec1b9eaf03e01597bd4eb8a614399adc070ebc9414a862f",
+    "2be432004021a5fb5340640c985c199b9b72add4db6101cc1a1cfdcdb91944cf"
+   ]
+  },
+  "eduqa-2024-Hist_ria_A_623-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5015,
+    1239
+   ],
+   "item_sha256": [
+    "96b33fed0c3f82ae44aeca344dde96cd1e54928eafdddc1512a1cb06d7f357f4",
+    "7a8fcfec2fe7b80766fd5e3ec78aa08d0b00765ca63e7ede9542970b7ab4c019"
+   ]
+  },
+  "eduqa-2024-Hist_ria_A_623-2._fase-gII-p5-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    4556,
+    4587
+   ],
+   "item_sha256": [
+    "c4a4721a8b06d570d22a47427ca2fc08a80ccc9563fcefbdb323a58d6b468b78",
+    "4c495b8392a59d58afb29abfcd5192a35108fffb0f2321c352401ac4fc82c3d2"
+   ]
+  },
+  "eduqa-2024-Hist_ria_B_723-1._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    11001,
+    4930
+   ],
+   "item_sha256": [
+    "ecb061bcf0182ca96c7f88fb6a6ebc4be2ceb99b144b5129a1d93db9996bd7f6",
+    "1f98f22f105c137ffd4e23728c05f105c93f7aec6da30f0b7c2f4df8d2d750d2"
+   ]
+  },
+  "eduqa-2024-Hist_ria_B_723-1._fase-gIII-p10-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6784,
+    6916
+   ],
+   "item_sha256": [
+    "6099fd09cf3751dc3e7208ca9337f45bac0dd499566bb30ab5103f49e8e44b19",
+    "54d7d700addd56882b6e16a5f0f63a65665564fc510413380d8237bc2788c998"
+   ]
+  },
+  "eduqa-2024-Hist_ria_B_723-2._fase-gI-p5-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5055,
+    1634
+   ],
+   "item_sha256": [
+    "1cf3daf17e731dc7c9454533ef56b5c78897830411f2268a2df68a010401ac47",
+    "272ea27efa2bc9b80ae5eba37afe4ac4627cfbf7f45987bd2e254c9da24909f7"
+   ]
+  },
+  "eduqa-2024-Hist_ria_B_723-2._fase-gIII-p10-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6324,
+    6472
+   ],
+   "item_sha256": [
+    "6f8410831689f33d52312a45bb2ab699e82e14eaf5fba2e9e3d29f40782ab487",
+    "87f745cfee3e09633b81bc5a41626657a1d9480b75643cd44510a15c65ad918e"
+   ]
+  },
+  "eduqa-2024-Hist_ria_da_Cultura_e_das_Artes_724-2._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    1912,
+    2027
+   ],
+   "item_sha256": [
+    "139cc7932b466637337b5c5c654caac583112fadf354e06518704a333a7eaa52",
+    "b8a20ee9b82da595d985ac18c7797b14e171e319d45ed4544ad27c766525bfb1"
+   ]
+  },
+  "eduqa-2024-Portugu_s_639-2._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6635,
+    5221
+   ],
+   "item_sha256": [
+    "4218ac0a28475a02c487c3bc752da46cb03800f89bed5ae7ee7fced129835e4c",
+    "9a5204a639082b974f84540ad3890bbb9103c7a7afab9454ec09226d472ed6ee"
+   ]
+  },
+  "eduqa-2024-Portugu_s_639-2._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    4671,
+    4665
+   ],
+   "item_sha256": [
+    "3c1d3a73fee0061b53f86fc6265cd4a40ab918bd28fe57cb5101271710703895",
+    "9dff9913216dff4a5d4f5c494102adf22e72804ad13907bf91aabd304db9e81e"
+   ]
+  },
+  "eduqa-2024-Portugu_s_639-2._fase-gII-p7-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4178,
+    3459
+   ],
+   "item_sha256": [
+    "f82f3179f9a24178b7a19ce70ce2dfc03c54bc74e7d702d60c6db93d34b3c637",
+    "ed1188a2f94ec389b115383239054b1e758d1414ce14bc13ff52e721e8c4e79a"
+   ]
+  },
+  "eduqa-2024-Portugu_s_639-Fase_especial-gI-p2-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    2245,
+    2354
+   ],
+   "item_sha256": [
+    "8f17f8f91f885646c5d76dd629f05f6abae3349b307a58427332c9d0d2ce1768",
+    "4fabde42beb396634c4879c88dcb5409e1255cf7816d0b3ad23a84af5f20b69b"
+   ]
+  },
+  "eduqa-2024-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2466,
+    2400
+   ],
+   "item_sha256": [
+    "7be698fe10119036ad03018881a2cbdb64e017c4c9c0e6d3d55254817efd78a4",
+    "8f67f07d661ab405d5fbbd7259fcaabbe05af55f437850f466ea31d16ae38a7b"
+   ]
+  },
+  "eduqa-2025-Economia_A_712-1._fase-gNA-p5-item-5-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    714,
+    921
+   ],
+   "item_sha256": [
+    "dd97ae8643c8efbde4db4ec4ea602031fb2f3890402762ae3abed67091729166",
+    "98b0cdda657f391b29ff7867d5806e1eec7d334a0f2f571158c66ed04b232775"
+   ]
+  },
+  "eduqa-2025-Economia_A_712-2._fase-gNA-p2-item-2-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    873,
+    1066
+   ],
+   "item_sha256": [
+    "bfe91227bf19dee89120e90392775383d2704736593b35223bd1a38bb429809e",
+    "8da5e6064e3a95ccfb8d8bab7527b9ef95710e248bf280a7ddae4a4108891813"
+   ]
+  },
+  "eduqa-2025-Economia_A_712-2._fase-gNA-p3-item-5-sub-5.3": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    2158,
+    2203
+   ],
+   "item_sha256": [
+    "ea2aebe608eefe2cad7647aaff114f5359f4d7f4f5980563ee49d1b59a1347ec",
+    "f4acaad10861ed544701dc1f0e1db72c29fdb9761d7aa4ad857e1d4faeec2792"
+   ]
+  },
+  "eduqa-2025-Economia_A_712-Fase_especial-gNA-p12-item-19-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    993,
+    1158
+   ],
+   "item_sha256": [
+    "b55b6ae491f4e44d8eceee3814f09e3d85583890e569152ad7a8c7df23076388",
+    "8458906baa03e4ecbfbf737ead21b1e1959adeea722b2f2cf9ae7736277d9c68"
+   ]
+  },
+  "eduqa-2025-F_sica_e_Qu_mica_A_715-2._fase-gNA-p7-item-3-sub-3.1.3": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    1295,
+    1299
+   ],
+   "item_sha256": [
+    "87e522c7a23fa5f97589671adbb466af57ab3c28292abde604b21f7bdd9e80de",
+    "603f420214eef2812340725197fdf7763e75e9fab80cfa6b3fbc7ecdb79371f9"
+   ]
+  },
+  "eduqa-2025-Geografia_A_719-1._fase-gNA-p10-item-3-sub-6.2": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    689,
+    557
+   ],
+   "item_sha256": [
+    "baece7e0fcaa720d075401d4d76274185460d9180d5517abf6228750205f3c0a",
+    "e9578dfee39c21232988acee1bb503d067a3e9f0ebb8ff599a3c38649a51a18c"
+   ]
+  },
+  "eduqa-2025-Geografia_A_719-1._fase-gNA-p10-item-3-sub-6.5": {
+   "changes": [
+    "leading_text_removed"
+   ],
+   "characters": [
+    973,
+    841
+   ],
+   "item_sha256": [
+    "28bafcda86e06f57a39ece70f85b9815169e69dc85ceac2f3a5caab024c72988",
+    "b69ecaf7f54063d4902dfabbb6804295923f2d4c52f7ab2eb25d080e5a68076f"
+   ]
+  },
+  "eduqa-2025-Geografia_A_719-1._fase-gNA-p11-item-7-sub-7.1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    1702,
+    1858
+   ],
+   "item_sha256": [
+    "c899d9584a82904101029225057d748f24edfc226853c79e4b1d794bdadc1a7d",
+    "25b20de50dc4a70b7101eed0d057d183a9dfb01e94f5ad51f8feb63b05adc858"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-1._fase-gIII-p12-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6844,
+    6942
+   ],
+   "item_sha256": [
+    "2d84160f15168b8c9f13734bac449ff24b36982e1687a0636053399c8d738730",
+    "3c7692cd09c43da6f9994387471535b38a880bed57e52527c74b9d49303ff260"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7731,
+    1475
+   ],
+   "item_sha256": [
+    "89d290faa9707bc0ce621d8881a46f270f79dc91c4d338f1636e4a9c2e3dfd9c",
+    "a882d60b7768ab21ce98473a228e16edaf5532b349e6fad5e93dd6ee63e8f487"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-2._fase-gII-p7-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    13764,
+    7201
+   ],
+   "item_sha256": [
+    "e3b1bf520336f62a6f12b060c5d7d909d05eaa39ed1e4f3e1293fdbfd3e06df2",
+    "17d3747d88a3c9493a0e63c795c37691ee3cc7336bfc6701502697268148c531"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-2._fase-gIII-p10-item-4-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    7322,
+    7436
+   ],
+   "item_sha256": [
+    "105b9af42912d3b26dceaddc48f7698712566d9866eed9c0a3747fbf3f06a357",
+    "3834004c8ac6ed68982f7c149b65f7f4e678b600a38e46e599d811fe8f94fb42"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-Fase_especial-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5866,
+    971
+   ],
+   "item_sha256": [
+    "11acc95ce2cedd1bec41ec121352ef71bdbeb5642e569232502cf4ed8dc1db75",
+    "b271e6456ad5dee61d379e7436cc4a2798c833e97ddfa7b78f5d3d9f0725047b"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-Fase_especial-gII-p6-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    11168,
+    5263
+   ],
+   "item_sha256": [
+    "2d231458693de2480ed690931027d8988755fbe965b03d6d84a2fd72ad899315",
+    "f3b213e8fcaf62ea3b4d01e9d09b2473eae70f4fe2561253da27c5f6a77b1f84"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-Fase_especial-gIII-p8-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    6743,
+    6718
+   ],
+   "item_sha256": [
+    "706063fcc95c9fcab4e38ab62e21310ae306f653d0a31d4986322f5e5d2f1b6a",
+    "440c85d102788f9d8f6e39aae9c01d5dd0ac396a59f87065edc5769cb49a3c1d"
+   ]
+  },
+  "eduqa-2025-Hist_ria_A_623-Fase_especial-gIII-p9-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    14979,
+    6336
+   ],
+   "item_sha256": [
+    "e580ac49090fb525dae89b4faed990ca712ca505cfaf99333d46c114b66af132",
+    "fbeaeeec3280e5be294e59399da5d13ef32f2818f499fe7c54a7c77e13b5a272"
+   ]
+  },
+  "eduqa-2025-Hist_ria_B_723-1._fase-gI-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7717,
+    5399
+   ],
+   "item_sha256": [
+    "da2c93ecaf4944747a8b2356e3578cc011520ac635c0f6184ea949e3a39a5183",
+    "f732db121c7620832dda45c1bfff1c4ea1265c317948469b9ffee2dfaa4b59ea"
+   ]
+  },
+  "eduqa-2025-Hist_ria_B_723-1._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    3000,
+    3071
+   ],
+   "item_sha256": [
+    "3552e3985f871c38d00fd1da71654e77a0e292bc0a5c4ac55023a8c692c45a66",
+    "7288b35e514decd13876aca3b5da6b5b1506e3a8d99d75af06bab257155bb2f4"
+   ]
+  },
+  "eduqa-2025-Hist_ria_B_723-1._fase-gIII-p10-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    9668,
+    5893
+   ],
+   "item_sha256": [
+    "a5c1f35bb23f2965f8b7d93017540862a981b32530b269a4f57e92ed71c9d25b",
+    "cfe871df620d5c9af6fb3308774a384a8714e27171d4ff85693db04d3120da29"
+   ]
+  },
+  "eduqa-2025-Hist_ria_B_723-2._fase-gII-p6-item-1-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    2773,
+    2798
+   ],
+   "item_sha256": [
+    "7ff1274de2b7ab72cfa18a87ebde7580aed15c0d79bcbfb6dd953882cac5a2cb",
+    "e3c0fca92ebdf5dbfb7b551225bb0c6b8ff2f01b48fde9f23e9c2f04220e90d6"
+   ]
+  },
+  "eduqa-2025-Portugu_s_639-1._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    3977,
+    4185
+   ],
+   "item_sha256": [
+    "9ceda3f6825850d075ea45a020a3b559b760ac59cdd5d905ea4a8baf704bb4b2",
+    "cc601bba6272ccf452040e5188ce64994d7186e792e4362336790455fcf41296"
+   ]
+  },
+  "eduqa-2025-Portugu_s_639-1._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    4331,
+    4275
+   ],
+   "item_sha256": [
+    "ac3910a0cd1f43553b146d91463a38f536f98c1d8d2084f2a2887921b92822ce",
+    "93549e46ba95059531a7c845e4740ce707a4fecf197dcac5d145a98dc7e792f2"
+   ]
+  },
+  "eduqa-2025-Portugu_s_639-2._fase-gI-p4-item-6-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    2245,
+    2338
+   ],
+   "item_sha256": [
+    "18ca02f1791359b4acda742e00659addd6e9689af1ac9971c52970109c02b57d",
+    "4deede12eb50ccaef0871b5e971ba5e0a78e939db6f3995a08cebe3632114e7f"
+   ]
+  },
+  "eduqa-2025-Portugu_s_639-Fase_especial-gI-p2-item-3-o1": {
+   "changes": [
+    "options_restored"
+   ],
+   "characters": [
+    1826,
+    1873
+   ],
+   "item_sha256": [
+    "9642ce95e0b81a0be8b10d8216ebe57ada44397ae6c33a53d6ed0de20102cc8f",
+    "d20f51b38d4d3d895b55456211a56376966bf82c915322bbe12205909d1703c3"
+   ]
+  },
+  "eduqa-2025-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2224,
+    2161
+   ],
+   "item_sha256": [
+    "02702a7dfaa7a05b566de7b569e052d880dd5e96fd6ea6a01cbd89d70a053444",
+    "c8c6874d2da0e222be430d43ad1a85982f6c8b2e4d0ff66b2d18947002a8b85f"
+   ]
+  },
+  "eduqa-2026-Hist_ria_A_623-1._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6541,
+    1115
+   ],
+   "item_sha256": [
+    "140b63cee56c6e0fc247291431044d2b726cc860d84f54e82795785413e1be31",
+    "0ce56d94265513a5fc6e9dbc09f0301c2f6169f721a034deb12da9cca479d26e"
+   ]
+  },
+  "eduqa-2026-Hist_ria_A_623-1._fase-gII-p6-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    11545,
+    5709
+   ],
+   "item_sha256": [
+    "87e2a25b711f6bb442302d3c5d1fc08d9cca94acab1f87dc31e3f31a077ce257",
+    "c5c1cbf0415c8291d75d42e0a97a1a3eae0df5b9eb24199bff073208d41f7ec4"
+   ]
+  },
+  "eduqa-2026-Hist_ria_A_623-2._fase-gII-p7-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    21370,
+    6336
+   ],
+   "item_sha256": [
+    "b4c8c267f4d854f96f4a0417082a435c41d1cfcf4c0dd6af14424e32660f5c3b",
+    "7ed73ef6a98bf5ccb5dc505948699e2066888db4a61f215ba4bd4065a8c57d09"
+   ]
+  },
+  "eduqa-2026-Hist_ria_A_623-Fase_especial-gII-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8536,
+    3661
+   ],
+   "item_sha256": [
+    "5512cc4b2798be75c0e6cadedcc153430d1946b625eb3c02c5b845787ea2701a",
+    "b078124d02c0f005e732e7e18654a73e4fb7d694703024e5d95e51a07342195e"
+   ]
+  },
+  "eduqa-2026-Hist_ria_A_623-Fase_especial-gIII-p9-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    11664,
+    6012
+   ],
+   "item_sha256": [
+    "fd7fd72beeaaa88abf35505487b0393db3e8aa55a2d8262b635462421254d1a0",
+    "b9e1b523f1e508068b2e7bdf556357666323830366c6e7943f9860c73fa0feee"
+   ]
+  },
+  "eduqa-2026-Hist_ria_B_723-1._fase-gII-p5-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    9806,
+    4195
+   ],
+   "item_sha256": [
+    "b698752bb6abcdb323a229b0162e9de5532952073066cc9a7469814272628dfe",
+    "328e6beaedff738b174a3576a0f2902fdff599db70678166606ade475abeace4"
+   ]
+  },
+  "eduqa-2026-Hist_ria_da_Cultura_e_das_Artes_724-Fase_especial-gI-p3-item-1-sub-1.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1914,
+    1766
+   ],
+   "item_sha256": [
+    "f459de6190df0a8ecd2c2457b580ddc83c4b3baf55fde469c95f385ceb692017",
+    "42a7127ec7edbc67b5e3afb1e0d3ff51c964a3daa40e46a6ac4e53f8858fe03d"
+   ]
+  },
+  "eduqa-2026-Literatura_Portuguesa_734-Fase_especial-gI-p3-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8211,
+    6490
+   ],
+   "item_sha256": [
+    "d06f67d62938985c89cb0cb18b442f27d7ef45bb15a362731a1e498c1546864c",
+    "095081989069c5bd546bcc6432776649fba3921a718743e686447d9531433c5a"
+   ]
+  },
+  "eduqa-2026-Portugu_s_639-1._fase-gI-p7-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6318,
+    6260
+   ],
+   "item_sha256": [
+    "abf4528be50c5246938487e7bb5f07cb93920b2063d3f20545cb8147f3d086dd",
+    "05d9d67fd37ff88c94862f789b78c7fc5a83cb0d8f3c382ac890fd5f08e6f86c"
+   ]
+  },
+  "eduqa-2026-Portugu_s_639-2._fase-gI-p3-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8303,
+    4749
+   ],
+   "item_sha256": [
+    "126bee76fe8e1015674843652c09d9e31193ec17697a638424e86eb0c7d3cd28",
+    "bb20d0d16b7ab6f14093fb49773887bc078ead2babc2b974e56e936f883d61d0"
+   ]
+  },
+  "eduqa-2026-Portugu_s_639-2._fase-gII-p8-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5589,
+    4753
+   ],
+   "item_sha256": [
+    "05843e282ae0250ebe07b47a151a5da4460cd69145093a82cf229b253865ba7b",
+    "ec151cf343a2533600b2d4ef1924979be412bbc662019e16f906095f67b93f45"
+   ]
+  },
+  "eduqa-2026-Portugu_s_639-Fase_especial-gI-p6-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6537,
+    6480
+   ],
+   "item_sha256": [
+    "7bf86a61795cbcbbfd3fbfd3784b58ebc8c985b8c3fde482ffbd4d251f3e473a",
+    "5df18c20989b7aec93cba5d41d11a1d98db2a481399f80d37f700f29975e88e4"
+   ]
+  },
+  "eduqa-2026-Portugu_s_639-Fase_especial-gII-p10-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    5234,
+    4558
+   ],
+   "item_sha256": [
+    "22da445f979c69d9526b1829a06f2aa70ced8edd5bda793e83236aa232177e49",
+    "0bd67182883d8558e9c491465c37ae94fbf7ee5fd2780aea43fa7ab6eb44a285"
+   ]
+  },
+  "eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p6-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1223,
+    889
+   ],
+   "item_sha256": [
+    "c5824defba10669c6f1ecc1372df6f335a325badf44066810bb9383bdb480ad8",
+    "37a6a4c2f7c3e270424737bbe956f10f844585968f0efc27970d1261bae6d9e9"
+   ]
+  },
+  "eduqa-bas-2012-L_ngua_Portuguesa_91-1._fase-gII-p10-item-5-sub-5.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1306,
+    732
+   ],
+   "item_sha256": [
+    "4ca53d2edc17cd9e359f807f496120af118332accafe26c2e0083278e032dfc4",
+    "14dd201cebbcbc58cb00cc8e932931bd42edd6977bd2965e7a7502bf9ee0f194"
+   ]
+  },
+  "eduqa-bas-2012-L_ngua_Portuguesa_91-2._fase-gI-p4-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    8475,
+    4908
+   ],
+   "item_sha256": [
+    "08473355b087e44125b8ea4fc0db623fc0f162ca90afc865b28f20f2a291e733",
+    "fab6c89f7f9c4bf290c0ea084c4eb33c5936180e19dd40d232534e386e0ec80c"
+   ]
+  },
+  "eduqa-bas-2013-Portugu_s_91-1._fase-gI-p4-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7135,
+    5211
+   ],
+   "item_sha256": [
+    "632a7cd3c5fb979ff38ee28fb40d80276731b81eddee0e8f46f0677858c6b905",
+    "7fff9a4e2e751533e43d091906bb704b29ac6b003d48ac06d58429745cfc87a5"
+   ]
+  },
+  "eduqa-bas-2013-Portugu_s_91-2._fase-gI-p3-item-2-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    3264,
+    3194
+   ],
+   "item_sha256": [
+    "d5b8c02ce052edbe1f670bab80ecd109857c2dd9e7cfb4dd4277b7bd4ae0032d",
+    "72cbdd3bfc760d3ab6f5877c266606aa540c39abb7d5531e3a573f7063ef9c49"
+   ]
+  },
+  "eduqa-bas-2013-Portugu_s_91-2._fase-gII-p10-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    2974,
+    2362
+   ],
+   "item_sha256": [
+    "32f8042a2a8838e7e18376f21f913f610dcb4456d23e3fa9d058d9c8b94a749c",
+    "f79867d3b589ad9ee06f73d170d74267c54fdb1fb43d46a0064d8f7bd4f28247"
+   ]
+  },
+  "eduqa-bas-2014-Portugu_s_91-1._fase-gI-p3-item-2-sub-2.5": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    9551,
+    4770
+   ],
+   "item_sha256": [
+    "fa082c20d97136a459b8f5f39d3c0a2baaad7e6a5e7ba1f40d7991abb85ce3d0",
+    "b70eb04d50a279dc23671835d302c75b310f38f5e502851269e83a9f44cc9e43"
+   ]
+  },
+  "eduqa-bas-2014-Portugu_s_91-1._fase-gIII-p10-item-5-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1205,
+    644
+   ],
+   "item_sha256": [
+    "2c7a4e8fcb531b73a56dac8040d62c2e2cef5263f4dd1a02339626ffd61f25fc",
+    "65730133e162bc1399b1b6b33bb429a5f2e8777556e46966627f9b648da41f48"
+   ]
+  },
+  "eduqa-bas-2016-Portugu_s_91-2._fase-gI-p6-item-3-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6492,
+    4084
+   ],
+   "item_sha256": [
+    "7790cb41a447c55f31c4e4efef4ccab6ad2a995bb95cd92587863034db354004",
+    "efd8e35880a5be24ecbfeaed4e0ac990148f2e8820cdacee3606d0d1018e0c19"
+   ]
+  },
+  "eduqa-bas-2017-Portugu_s_91-1._fase-gII-p5-item-4-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    7913,
+    4227
+   ],
+   "item_sha256": [
+    "5b659e32e469b41abb3307c5ba2e26819d5c20ded9e42cb858505edafe59909b",
+    "12d53ff37ad1e16b29b1a3ca044191042e9d2d3b4b170708afccfd516cb3e55c"
+   ]
+  },
+  "eduqa-bas-2017-Portugu_s_91-2._fase-gII-p5-item-2-sub-2.3": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    6438,
+    4119
+   ],
+   "item_sha256": [
+    "b74f898a7eb64cc51bcb760d4ac9e4851e684a817a98bf1ae2f4905b440bcaff",
+    "b0510afe82010e694c203ed5b058887285a116f3376c9f5dc1fcf3113ee98d7a"
+   ]
+  },
+  "eduqa-bas-2018-Portugu_s_91-1._fase-gIII-p12-item-6-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1226,
+    711
+   ],
+   "item_sha256": [
+    "ca7a218eb578d9dd0b40b84eed22cdc29c0f5152780e69b189c56523aefe0fc2",
+    "98ffdaa7fc96bd096897e8e95651e6441528252c1f1a42c41007a9f10d933e05"
+   ]
+  },
+  "eduqa-bas-2018-Portugu_s_91-Fase_especial-gIII-p11-item-5-sub-5.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1959,
+    849
+   ],
+   "item_sha256": [
+    "7a57468ee75d793a3fc9cfb7c92701d4039eda1c464cecdbd9050b6aa96572c5",
+    "014623b5e3e22fce1e7405006648402825c458ba2468d684fa1aaa86ec9dca8f"
+   ]
+  },
+  "eduqa-1999-Psicologia_140-1._fase_1._chamada-gNA-p3-item-3-sub-3.2": {
+   "changes": [
+    "other_item_removed"
+   ],
+   "characters": [
+    813,
+    537
+   ],
+   "item_sha256": [
+    "9e1c0293600eb4d76de006545e9f5ddb0b541add77a18866ee27db0c856227ca",
+    "901e677bb18c1f385795de1c75a7697c53c74ec41927a4231cb7818aa83c251e"
+   ]
+  },
+  "eduqa-1999-Psicologia_140-1._fase_2._chamada-gNA-p3-item-4-sub-4.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    702,
+    665
+   ],
+   "item_sha256": [
+    "074cb27a430c81c71ec6db798cde74c8b516c41c4bb5a327e33700b34bc9d319",
+    "d3220411e4f71dde29cb00c5e6dfb8a7054ebcba07c5569e208e86b3d441d0aa"
+   ]
+  },
+  "eduqa-1999-Psicologia_140-1._fase_2._chamada-gNA-p6-item-10-sub-10.1": {
+   "changes": [
+    "trailing_text_removed",
+    "option_label_restored"
+   ],
+   "characters": [
+    771,
+    273
+   ],
+   "item_sha256": [
+    "eaca472334b2e592d8deb3f26770252eef8f83a4d041876b1979f15c9e9eef2a",
+    "bc2bb7028b9bddbaa5257a2f5914b5502b3653c148383d8c48935ecdb9d48dd7"
+   ]
+  },
+  "eduqa-2000-Psicologia_140-1._fase_2._chamada-gI-p7-item-10-sub-10.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1301,
+    922
+   ],
+   "item_sha256": [
+    "0754892b35f917bedca8ac570decf3eb78dcbd24fffd61504ca6e33f7c25ddba",
+    "61eca73452de2f95840a76a2bb75714f094d15d68226e16374b2f5a3f3853898"
+   ]
+  },
+  "eduqa-2000-Psicologia_140-2._fase-gI-p7-item-10-sub-10.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1386,
+    1008
+   ],
+   "item_sha256": [
+    "88f4df7d0d5f09bd2cf04a9529c9a01dd8dbb6d2a3aa6bf1805f67f2eb1a27a0",
+    "346abac5ee6c4466f81b2668fa5c55f1631b143df0e1af397114f4f2a63a6a99"
+   ]
+  },
+  "eduqa-2005-Psicossociologia_141-2._fase-gNA-p9-item-26-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    907,
+    424
+   ],
+   "item_sha256": [
+    "b93c3731f1d61b0b68fae7e903ee24258a02928de0e0f4f9ae4acd83e798e6a4",
+    "2e2c3e5d8c3bff014fe09e1225a818dabf119531277bc5b9ced1ec675e077341"
+   ]
+  },
+  "eduqa-2005-Psicossociologia_241-1._fase-gNA-p4-item-7-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    334,
+    130
+   ],
+   "item_sha256": [
+    "55c78131052f3f293c1e9974de302f623729921030d0475171914c33fe4bf804",
+    "f86eff8064d0a8d2342e01cad0590af7bb5bbbb874312b03c59a259b34772502"
+   ]
+  },
+  "eduqa-2005-Psicossociologia_241-1._fase-gNA-p8-item-20-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    820,
+    365
+   ],
+   "item_sha256": [
+    "8fe2da93ec8a03472ebbc8bdc5a4b0019b5618d69bade2b8543608f40f7f48cd",
+    "31c1a5c895cc2a004a6d39820e1f402a15bea1ee0fcb5259d31f0f728485c342"
+   ]
+  },
+  "eduqa-2006-Biologia_602-2._fase-gNA-p9-item-3-o2": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    224,
+    411
+   ],
+   "item_sha256": [
+    "45c989d9fb9c85be3ab226431747b794e7854e6189c669ada6a3b051f718f28d",
+    "d10ab8b7ab4f4e1722a19ad4ed9617a9c71ebef28e67ac09aa6cd56dd13c88d2"
+   ]
+  },
+  "eduqa-2006-Portugu_s_B_639-1._fase-gNA-p4-item-1-sub-1.1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1009,
+    567
+   ],
+   "item_sha256": [
+    "d6b888b3b9c777c4a5a097dc27fd6040d0093c66307ee17903eaf9b74c9a4cf7",
+    "54c2c967b31f4b997b57da34f388936c667cec3df1534bd846195eede22ddfab"
+   ]
+  },
+  "eduqa-2006-Qu_mica_642-1._fase-gI-p8-item-5-sub-5.2": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1722,
+    1667
+   ],
+   "item_sha256": [
+    "7fb3f6da7b5d328d6f3d2056a4b9185de4aa6cad6d9c525ea7d6e5f11be9b51f",
+    "44f847c67c86514527cf3a5524b9c7eb9157b228aaa5f2b63b3c7b9dd069aab5"
+   ]
+  },
+  "eduqa-2007-Biologia_602-2._fase-gNA-p7-item-3-sub-3.4": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1696,
+    942
+   ],
+   "item_sha256": [
+    "4f9cf70dd06c334ac42d632eb89bb38516b6bd6e90a6656e5f35cf68b5573909",
+    "15db7df4732a2a6de6b54f215c614618a9aadbff25495c1556ad02863cdaa4bd"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-1._fase-gI-p7-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    936,
+    1158
+   ],
+   "item_sha256": [
+    "bbbbbe1e95999cc3611e9a6fe7b6cb67136dee9ee7e6da4d1b662fa38d1e7426",
+    "56d9e2c94ffe5ed71c05ad857c36282db1c3757b09898cc63cc584a5c12b8f32"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-1._fase-gI-p7-item-3-o2": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    934,
+    1221
+   ],
+   "item_sha256": [
+    "0bc82020c8739c674e21266ce213950fa0ddceb2f16903f99552da6a813b1b5e",
+    "9771dcda5124da07eeabda7c8eb46ba3621d947cf44c3739f004ad017afb43e7"
+   ],
+   "key": [
+    "A",
+    "B"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-1._fase-gI-p7-item-3-o3": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    1131,
+    1418
+   ],
+   "item_sha256": [
+    "1952f891b8ed0717cd4b3f062167d8a03fb3aeb582d942966b144b1cc90c16bc",
+    "4c5cb6a6d6c4659d198b03d636b2b0d7f3d6402b33d9a17e199a6a77fa570a74"
+   ],
+   "key": [
+    "A",
+    "C"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-1._fase-gI-p8-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    859,
+    1145
+   ],
+   "item_sha256": [
+    "c2503cf6a1d3f253d064d6203642f14e2a36983f8153bbe31dc02949cb211da8",
+    "04044021228269205233f9d21c6ea153a9e610d17b0e67186ef87029390a7feb"
+   ],
+   "key": [
+    "A",
+    "B"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-1._fase-gI-p8-item-3-o2": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    844,
+    1108
+   ],
+   "item_sha256": [
+    "ec7bb71f88af0ee43d5ccc9552105523f11038108857e72d5ec2f6c10032f2d6",
+    "891fc4cb45c551c9dc41f03ee46c966491ca7c9f9b9293653ff5bdcb1965bb93"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-1._fase-gI-p8-item-3-o3": {
+   "changes": [
+    "statements_restored",
+    "trailing_text_removed"
+   ],
+   "characters": [
+    994,
+    1107
+   ],
+   "item_sha256": [
+    "eb3b2e68a0beb935138ad398e5514d9eeac0e1610ca1e1c08c5277a485febfe0",
+    "662633703021238e193a76e5dafd3646cc801e5bac172c83b27080d2b816ab55"
+   ],
+   "key": [
+    "A",
+    "D"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-2._fase-gI-p7-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    855,
+    1203
+   ],
+   "item_sha256": [
+    "ac3256dc843a4ab783b0cbb9068618b029b102676e8816f06fd0937d1178b739",
+    "5271bc2dddaf880f693aa47f8235f99dcd520caebfd5df5fa5af10dcff8a2126"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-2._fase-gI-p7-item-3-o2": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    845,
+    1120
+   ],
+   "item_sha256": [
+    "0bcd6404bb779bb775f6260238dfdb61513d42bcf9586f23bc600faa9f334000",
+    "3d52b0a52d5d59891502b190953ab89607d78363a0d602ee60b5c5e27f423946"
+   ],
+   "key": [
+    "C",
+    "B"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-2._fase-gI-p7-item-3-o3": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    1131,
+    1423
+   ],
+   "item_sha256": [
+    "089b4ecee3b216650d510ce9034fb80527a66f9de6c456315233b6b591ac599a",
+    "58f35eabbd4d584d10b1312c2bfb05b323628eca4855ababdaaf3f327b60f019"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-2._fase-gI-p8-item-3-o1": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    861,
+    1170
+   ],
+   "item_sha256": [
+    "6a6afa6c018afe154565a0d9566e0fd41f60dcbb0fa959f04deecb5c2a661374",
+    "cef3f3be473f00b52b14c0b07b1c611bc810e464c38dd1e666f3c0071c8459c9"
+   ],
+   "key": [
+    "C",
+    "A"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-2._fase-gI-p8-item-3-o2": {
+   "changes": [
+    "statements_restored"
+   ],
+   "characters": [
+    858,
+    1135
+   ],
+   "item_sha256": [
+    "fd775d486d2314c6f27d60decdf9d56d149b0c45a01616459ad54d88c7e44281",
+    "f646b4b5e371deab9d907b109c9efadefdfeb366eadaab2e5e633ca26f757c51"
+   ],
+   "key": [
+    "C",
+    "D"
+   ]
+  },
+  "eduqa-2007-Psicologia_140-2._fase-gI-p8-item-3-o3": {
+   "changes": [
+    "statements_restored",
+    "trailing_text_removed"
+   ],
+   "characters": [
+    1016,
+    1187
+   ],
+   "item_sha256": [
+    "0272934dbe6b7d7bf34a76d52a25845f3777c18a86fab76d504d3da4f7a89def",
+    "3cbaad48e220da55d723606950e0f376bb8dbce975666b6e5123d4cabf4b8377"
+   ],
+   "key": [
+    "C",
+    "D"
+   ]
+  },
+  "eduqa-2019-Geografia_719-1._fase-gNA-p11-item-9-o1": {
+   "changes": [
+    "trailing_text_removed"
+   ],
+   "characters": [
+    755,
+    536
+   ],
+   "item_sha256": [
+    "ae67d8314ffb7a0d8b381510826cbc34da2c02c92b42a72adb9c1d092502fe57",
+    "a90e78deb9ed2ec285e4fce4a3ba6b4fba44850111b46a9da4efc29ef76297fb"
+   ]
+  }
+ },
+ "change_counts": {
+  "trailing_text_removed": 217,
+  "statements_restored": 39,
+  "other_item_removed": 2,
+  "options_restored": 48,
+  "question_restored": 1,
+  "leading_text_removed": 10,
+  "option_label_restored": 1
+ },
+ "keys_corrected": 28
+}

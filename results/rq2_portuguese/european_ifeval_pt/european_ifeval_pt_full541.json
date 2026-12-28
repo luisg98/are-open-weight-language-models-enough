@@ -1,0 +1,487 @@
+{
+  "experiment_id": "european_ifeval_pt_full541_20261126",
+  "parent_experiment": "european_ifeval_pt_20261117",
+  "timestamp": "2026-11-26T18:28:11.135277+00:00",
+  "source_dataset": "Telefonica-Scientific-Research/european-ifeval/data/pt.jsonl",
+  "sample_n_requested": 0,
+  "note": "Full, unsampled 541-prompt European IFEval (PT) set; extends the 2026-11-17 stratified 135-prompt run with greater statistical power. The 135-prompt run's cached responses are reused verbatim for those items.",
+  "language_detector_backend": "py3langid_0.4.0_fallback",
+  "models": [
+    {
+      "model_key": "llama",
+      "model_label": "Llama 3.1 8B (Q4_K_M)",
+      "model_name": "llama3.1:8b-instruct-q4_K_M",
+      "system_prompt_override": false,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 266,
+      "strict_prompt_rate": 0.49168207024029575,
+      "loose_prompt_pass": 292,
+      "loose_prompt_rate": 0.5397412199630314,
+      "strict_instruction_pass": 520,
+      "strict_instruction_rate": 0.5591397849462365,
+      "loose_instruction_pass": 557,
+      "loose_instruction_rate": 0.5989247311827957,
+      "limit_hits": 36,
+      "median_latency_s": 3.756068699993193,
+      "elapsed_s": 1554.1493113000179,
+      "n_cached_from_135_run": 194,
+      "n_newly_generated": 347,
+      "by_family": {
+        "change_case": {
+          "pass": 25,
+          "total": 92,
+          "rate": 0.2717391304347826
+        },
+        "combination": {
+          "pass": 39,
+          "total": 65,
+          "rate": 0.6
+        },
+        "detectable_content": {
+          "pass": 36,
+          "total": 53,
+          "rate": 0.6792452830188679
+        },
+        "detectable_format": {
+          "pass": 109,
+          "total": 157,
+          "rate": 0.6942675159235668
+        },
+        "keywords": {
+          "pass": 111,
+          "total": 164,
+          "rate": 0.676829268292683
+        },
+        "language": {
+          "pass": 27,
+          "total": 122,
+          "rate": 0.22131147540983606
+        },
+        "length_constraints": {
+          "pass": 90,
+          "total": 144,
+          "rate": 0.625
+        },
+        "punctuation": {
+          "pass": 42,
+          "total": 66,
+          "rate": 0.6363636363636364
+        },
+        "startend": {
+          "pass": 41,
+          "total": 67,
+          "rate": 0.6119402985074627
+        }
+      }
+    },
+    {
+      "model_key": "qwen",
+      "model_label": "Qwen 2.5 7B (Q4_K_M)",
+      "model_name": "qwen2.5:7b-instruct",
+      "system_prompt_override": false,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 337,
+      "strict_prompt_rate": 0.6229205175600739,
+      "loose_prompt_pass": 351,
+      "loose_prompt_rate": 0.6487985212569316,
+      "strict_instruction_pass": 648,
+      "strict_instruction_rate": 0.6967741935483871,
+      "loose_instruction_pass": 670,
+      "loose_instruction_rate": 0.7204301075268817,
+      "limit_hits": 28,
+      "median_latency_s": 2.705375399964396,
+      "elapsed_s": 1532.862645199988,
+      "n_cached_from_135_run": 135,
+      "n_newly_generated": 406,
+      "by_family": {
+        "change_case": {
+          "pass": 52,
+          "total": 92,
+          "rate": 0.5652173913043478
+        },
+        "combination": {
+          "pass": 37,
+          "total": 65,
+          "rate": 0.5692307692307692
+        },
+        "detectable_content": {
+          "pass": 49,
+          "total": 53,
+          "rate": 0.9245283018867925
+        },
+        "detectable_format": {
+          "pass": 126,
+          "total": 157,
+          "rate": 0.802547770700637
+        },
+        "keywords": {
+          "pass": 116,
+          "total": 164,
+          "rate": 0.7073170731707317
+        },
+        "language": {
+          "pass": 87,
+          "total": 122,
+          "rate": 0.7131147540983607
+        },
+        "length_constraints": {
+          "pass": 82,
+          "total": 144,
+          "rate": 0.5694444444444444
+        },
+        "punctuation": {
+          "pass": 45,
+          "total": 66,
+          "rate": 0.6818181818181818
+        },
+        "startend": {
+          "pass": 54,
+          "total": 67,
+          "rate": 0.8059701492537313
+        }
+      }
+    },
+    {
+      "model_key": "eurollm",
+      "model_label": "EuroLLM 9B (Q4_K_M)",
+      "model_name": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+      "system_prompt_override": false,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 290,
+      "strict_prompt_rate": 0.5360443622920518,
+      "loose_prompt_pass": 340,
+      "loose_prompt_rate": 0.6284658040665434,
+      "strict_instruction_pass": 630,
+      "strict_instruction_rate": 0.6774193548387096,
+      "loose_instruction_pass": 697,
+      "loose_instruction_rate": 0.7494623655913979,
+      "limit_hits": 66,
+      "median_latency_s": 5.257941399991978,
+      "elapsed_s": 2521.775634999969,
+      "n_cached_from_135_run": 135,
+      "n_newly_generated": 406,
+      "by_family": {
+        "change_case": {
+          "pass": 66,
+          "total": 92,
+          "rate": 0.717391304347826
+        },
+        "combination": {
+          "pass": 28,
+          "total": 65,
+          "rate": 0.4307692307692308
+        },
+        "detectable_content": {
+          "pass": 47,
+          "total": 53,
+          "rate": 0.8867924528301887
+        },
+        "detectable_format": {
+          "pass": 115,
+          "total": 157,
+          "rate": 0.732484076433121
+        },
+        "keywords": {
+          "pass": 113,
+          "total": 164,
+          "rate": 0.6890243902439024
+        },
+        "language": {
+          "pass": 110,
+          "total": 122,
+          "rate": 0.9016393442622951
+        },
+        "length_constraints": {
+          "pass": 77,
+          "total": 144,
+          "rate": 0.5347222222222222
+        },
+        "punctuation": {
+          "pass": 45,
+          "total": 66,
+          "rate": 0.6818181818181818
+        },
+        "startend": {
+          "pass": 29,
+          "total": 67,
+          "rate": 0.43283582089552236
+        }
+      }
+    },
+    {
+      "model_key": "amalia",
+      "model_label": "AMALIA 9B DPO (Q4_K_M)",
+      "model_name": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+      "system_prompt_override": false,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 364,
+      "strict_prompt_rate": 0.6728280961182994,
+      "loose_prompt_pass": 384,
+      "loose_prompt_rate": 0.7097966728280961,
+      "strict_instruction_pass": 711,
+      "strict_instruction_rate": 0.7645161290322581,
+      "loose_instruction_pass": 741,
+      "loose_instruction_rate": 0.7967741935483871,
+      "limit_hits": 48,
+      "median_latency_s": 4.027260300004855,
+      "elapsed_s": 2115.5087209000485,
+      "n_cached_from_135_run": 135,
+      "n_newly_generated": 406,
+      "by_family": {
+        "change_case": {
+          "pass": 63,
+          "total": 92,
+          "rate": 0.6847826086956522
+        },
+        "combination": {
+          "pass": 42,
+          "total": 65,
+          "rate": 0.6461538461538462
+        },
+        "detectable_content": {
+          "pass": 44,
+          "total": 53,
+          "rate": 0.8301886792452831
+        },
+        "detectable_format": {
+          "pass": 129,
+          "total": 157,
+          "rate": 0.821656050955414
+        },
+        "keywords": {
+          "pass": 127,
+          "total": 164,
+          "rate": 0.774390243902439
+        },
+        "language": {
+          "pass": 86,
+          "total": 122,
+          "rate": 0.7049180327868853
+        },
+        "length_constraints": {
+          "pass": 101,
+          "total": 144,
+          "rate": 0.7013888888888888
+        },
+        "punctuation": {
+          "pass": 62,
+          "total": 66,
+          "rate": 0.9393939393939394
+        },
+        "startend": {
+          "pass": 57,
+          "total": 67,
+          "rate": 0.8507462686567164
+        }
+      }
+    },
+    {
+      "model_key": "amalia_dpo_hf_sys",
+      "model_label": "AMALIA 9B DPO (+HF Sys)",
+      "model_name": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+      "system_prompt_override": true,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 391,
+      "strict_prompt_rate": 0.722735674676525,
+      "loose_prompt_pass": 409,
+      "loose_prompt_rate": 0.756007393715342,
+      "strict_instruction_pass": 740,
+      "strict_instruction_rate": 0.7956989247311828,
+      "loose_instruction_pass": 762,
+      "loose_instruction_rate": 0.8193548387096774,
+      "limit_hits": 48,
+      "median_latency_s": 4.675205999985337,
+      "elapsed_s": 2253.1755810999894,
+      "n_cached_from_135_run": 135,
+      "n_newly_generated": 406,
+      "by_family": {
+        "change_case": {
+          "pass": 68,
+          "total": 92,
+          "rate": 0.7391304347826086
+        },
+        "combination": {
+          "pass": 46,
+          "total": 65,
+          "rate": 0.7076923076923077
+        },
+        "detectable_content": {
+          "pass": 48,
+          "total": 53,
+          "rate": 0.9056603773584906
+        },
+        "detectable_format": {
+          "pass": 134,
+          "total": 157,
+          "rate": 0.8535031847133758
+        },
+        "keywords": {
+          "pass": 119,
+          "total": 164,
+          "rate": 0.725609756097561
+        },
+        "language": {
+          "pass": 95,
+          "total": 122,
+          "rate": 0.7786885245901639
+        },
+        "length_constraints": {
+          "pass": 107,
+          "total": 144,
+          "rate": 0.7430555555555556
+        },
+        "punctuation": {
+          "pass": 63,
+          "total": 66,
+          "rate": 0.9545454545454546
+        },
+        "startend": {
+          "pass": 60,
+          "total": 67,
+          "rate": 0.8955223880597015
+        }
+      }
+    },
+    {
+      "model_key": "ministral3_8b",
+      "model_label": "Ministral-3 8B (Q4_K_M)",
+      "model_name": "hf.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF:Q4_K_M",
+      "system_prompt_override": false,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 278,
+      "strict_prompt_rate": 0.5138632162661737,
+      "loose_prompt_pass": 326,
+      "loose_prompt_rate": 0.6025878003696857,
+      "strict_instruction_pass": 598,
+      "strict_instruction_rate": 0.6430107526881721,
+      "loose_instruction_pass": 666,
+      "loose_instruction_rate": 0.7161290322580646,
+      "limit_hits": 143,
+      "median_latency_s": 7.454494600009639,
+      "elapsed_s": 3261.2425165000022,
+      "n_cached_from_135_run": 135,
+      "n_newly_generated": 406,
+      "by_family": {
+        "change_case": {
+          "pass": 60,
+          "total": 92,
+          "rate": 0.6521739130434783
+        },
+        "combination": {
+          "pass": 28,
+          "total": 65,
+          "rate": 0.4307692307692308
+        },
+        "detectable_content": {
+          "pass": 43,
+          "total": 53,
+          "rate": 0.8113207547169812
+        },
+        "detectable_format": {
+          "pass": 97,
+          "total": 157,
+          "rate": 0.6178343949044586
+        },
+        "keywords": {
+          "pass": 127,
+          "total": 164,
+          "rate": 0.774390243902439
+        },
+        "language": {
+          "pass": 98,
+          "total": 122,
+          "rate": 0.8032786885245902
+        },
+        "length_constraints": {
+          "pass": 75,
+          "total": 144,
+          "rate": 0.5208333333333334
+        },
+        "punctuation": {
+          "pass": 49,
+          "total": 66,
+          "rate": 0.7424242424242424
+        },
+        "startend": {
+          "pass": 21,
+          "total": 67,
+          "rate": 0.31343283582089554
+        }
+      }
+    },
+    {
+      "model_key": "qwen3_4b_inst",
+      "model_label": "Qwen3-4B-Instruct-2507 (Q4_K_M)",
+      "model_name": "hf.co/unsloth/Qwen3-4B-Instruct-2507-GGUF:Q4_K_M",
+      "system_prompt_override": false,
+      "prompt_count": 541,
+      "instruction_count": 930,
+      "strict_prompt_pass": 393,
+      "strict_prompt_rate": 0.7264325323475046,
+      "loose_prompt_pass": 418,
+      "loose_prompt_rate": 0.7726432532347505,
+      "strict_instruction_pass": 753,
+      "strict_instruction_rate": 0.8096774193548387,
+      "loose_instruction_pass": 782,
+      "loose_instruction_rate": 0.8408602150537634,
+      "limit_hits": 60,
+      "median_latency_s": 2.861303899961058,
+      "elapsed_s": 1456.220233,
+      "n_cached_from_135_run": 135,
+      "n_newly_generated": 406,
+      "by_family": {
+        "change_case": {
+          "pass": 71,
+          "total": 92,
+          "rate": 0.7717391304347826
+        },
+        "combination": {
+          "pass": 54,
+          "total": 65,
+          "rate": 0.8307692307692308
+        },
+        "detectable_content": {
+          "pass": 49,
+          "total": 53,
+          "rate": 0.9245283018867925
+        },
+        "detectable_format": {
+          "pass": 135,
+          "total": 157,
+          "rate": 0.8598726114649682
+        },
+        "keywords": {
+          "pass": 132,
+          "total": 164,
+          "rate": 0.8048780487804879
+        },
+        "language": {
+          "pass": 100,
+          "total": 122,
+          "rate": 0.819672131147541
+        },
+        "length_constraints": {
+          "pass": 98,
+          "total": 144,
+          "rate": 0.6805555555555556
+        },
+        "punctuation": {
+          "pass": 58,
+          "total": 66,
+          "rate": 0.8787878787878788
+        },
+        "startend": {
+          "pass": 56,
+          "total": 67,
+          "rate": 0.835820895522388
+        }
+      }
+    }
+  ]
+}

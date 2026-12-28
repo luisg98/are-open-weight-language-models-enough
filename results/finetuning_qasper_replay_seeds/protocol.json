@@ -1,0 +1,24 @@
+{
+  "study": "qasper_replay_training_seed_extension_20261221",
+  "created_utc": "2026-12-21T14:44:57.090737+00:00",
+  "seeds": [
+    43,
+    44
+  ],
+  "seed_42_reference": "archived run, conditional on byte-identical data",
+  "inputs": {
+    "lfm3": {
+      "work\\train.jsonl": "2dad9d320b31e83b8dbb0f3e09be675c97ae4373c2bf1a8b5d07a0e927d0f795",
+      "work\\val.jsonl": "704ad1a1b9894ba883bcd2f0df96bc262038fc85cdaa18ef675377926b3f76d7",
+      "work\\replay.jsonl": "0efb026a79ba7c03e2feece342d06678e55e5261529def4443e8b88409cf23af"
+    },
+    "ministral": {
+      "work_ministral_v2\\train_full.jsonl": "c0c8c60b757fef34b9354ca2ebd8e73721e03a715b2ac879ae53a6395a97fe0e",
+      "work_ministral_v2\\val_full.jsonl": "6dbac4029cf92e1a7e4d1b9bd3a8cb580e832ebd176ede25d4735239ef7f02d4",
+      "work_ministral\\replay.jsonl": "e88563278445114d4b7e3c4aecd16410c65fb3a46da1c953a4756e270685115a"
+    }
+  },
+  "lfm3_training": "original robustness replay protocol, cap 15.3 GiB, empty CUDA cache per example",
+  "ministral_training": "original v2 paired-batch replay protocol, cap 15.3 GiB, checkpoint at half and full epoch",
+  "evaluation": "use a common runtime and compare both new seeds with the seed-42 replay checkpoint on the original seven-task battery; select Ministral checkpoint using the archived validation procedure before test inference"
+}

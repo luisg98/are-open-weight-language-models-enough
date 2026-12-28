@@ -1,0 +1,44 @@
+{
+  "study_id": "qasper_ministral3_ft_20261213",
+  "model": "ministral3-qasper-own-base:f16",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "parallel_requests": 4,
+  "generated_beyond_quota": 26,
+  "per_source": {
+    "gsm8k_train": {
+      "tried": 1268,
+      "kept": 1147,
+      "rejected": {
+        "done_reason=length": 63,
+        "wrong_answer": 58
+      },
+      "target_tokens": {
+        "mean": 284.04882301656494,
+        "median": 256,
+        "max": 1016
+      }
+    },
+    "no_robots": {
+      "tried": 1362,
+      "kept": 1147,
+      "rejected": {
+        "done_reason=length": 215
+      },
+      "target_tokens": {
+        "mean": 385.06015693112465,
+        "median": 319,
+        "max": 1024
+      }
+    }
+  },
+  "examples": 2294,
+  "sha256": {
+    "replay.jsonl": "e88563278445114d4b7e3c4aecd16410c65fb3a46da1c953a4756e270685115a",
+    "replay_generations.jsonl": "ae0454ff2f705387d4801a48969add733a5ff74ae9477d144a05632ba02778dc"
+  }
+}

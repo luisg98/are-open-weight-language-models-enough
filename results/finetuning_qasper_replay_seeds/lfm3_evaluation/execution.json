@@ -1,0 +1,54 @@
+{
+  "seeds": [
+    43,
+    44
+  ],
+  "adapters": {
+    "43": {
+      "path": "~\\.cache\\qasper-ft\\work\\lora_replay_s43\\epoch_2",
+      "sha256": "d76b0b567d1da8fe7e091a1bfd6b778799ac3e9ee2e54dd5600277b031e2129c"
+    },
+    "44": {
+      "path": "~\\.cache\\qasper-ft\\work\\lora_replay_s44\\epoch_1",
+      "sha256": "4d7743716a3ff8b6e23235835c77f390fff0cfe266b3e0e2064e3c66efabaa85"
+    }
+  },
+  "training_input_sha256": {
+    "train.jsonl": "2dad9d320b31e83b8dbb0f3e09be675c97ae4373c2bf1a8b5d07a0e927d0f795",
+    "val.jsonl": "704ad1a1b9894ba883bcd2f0df96bc262038fc85cdaa18ef675377926b3f76d7",
+    "replay.jsonl": "0efb026a79ba7c03e2feece342d06678e55e5261529def4443e8b88409cf23af"
+  },
+  "job_sha256": {
+    "qasper200": "60dbc5844db22fe0046a68f0e623a0712a646352c8152bcc26f39bed32793623",
+    "gsm8k300": "aca138485ec6992de47f761c4920a3a5c2432b148765123b5a2656fbd019d40e",
+    "ifeval541": "5c692137495f876f092fc0524b1992747843abca08a3c288b30ec0ff470f680a",
+    "qasper_test": "f313fa3826a79307d601cab2be6eb57bb7eca1fc8193b841dc53969c3908e03d",
+    "multinews200": "4ad39179ec957b9d92fe24a276e400853e8ccebdf6fd970ed2741e98f157e846",
+    "euroifeval541": "0704eed7771fb4410624e1e86f3b1d84350eb1a2a41498edc9c19b199065ed07",
+    "eummlu527": "9f3f76606e6512445a81d61d69adb809d17a679ce724ebb2207a439964d58b32"
+  },
+  "ollama": "0.40.22",
+  "historical_ollama": "0.40.21",
+  "parallel_requests": 1,
+  "server_settings": {
+    "OLLAMA_MAX_LOADED_MODELS": "1",
+    "OLLAMA_KV_CACHE_TYPE": "q8_0",
+    "OLLAMA_FLASH_ATTENTION": "true",
+    "OLLAMA_NOPRUNE": "true"
+  },
+  "historical_scores": {
+    "qasper200:score": 47.175624046356695,
+    "gsm8k300:ai2": 83.66666666666667,
+    "gsm8k300:strict": 36.333333333333336,
+    "ifeval541:strict": 72.2735674676525,
+    "ifeval541:loose": 77.44916820702403,
+    "qasper_test:score": 57.54209149020372,
+    "multinews200:score": 21.61353987034668,
+    "euroifeval541:strict": 60.0739371534196,
+    "eummlu527:exact": 47.6280834914611,
+    "eummlu527:first_char": 47.81783681214421
+  },
+  "test_prompts_sha256": "c7d0a6bef3d35cbbbc88cb957ce911e94d3b820f722bbf81bfe3246c4137c847",
+  "test_full_count_verified": 1451,
+  "historical_seed_42": "Archived results only. Compare descriptively across runtime versions."
+}

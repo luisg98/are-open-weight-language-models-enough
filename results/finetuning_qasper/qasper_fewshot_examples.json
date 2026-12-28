@@ -1,0 +1,32 @@
+{
+  "examples": [
+    {
+      "paper_id": "1601.04012",
+      "question_id": "eac042734f76e787cb98ba3d0c13a916a49bdfb3",
+      "question": "Which datasets are used in this work?",
+      "answer": "GENIA corpus",
+      "kind": "span"
+    },
+    {
+      "paper_id": "1601.06068",
+      "question_id": "117aa7811ed60e84d40cd8f9cb3ca78781935a98",
+      "question": "Do they evaluate the quality of the paraphrasing model?",
+      "answer": "no",
+      "kind": "yes_no"
+    },
+    {
+      "paper_id": "1601.02166",
+      "question_id": "e67d2266476abd157fc8c396b3dfb70cb343471e",
+      "question": "What languages did they experiment with?",
+      "answer": "unanswerable",
+      "kind": "unanswerable"
+    }
+  ],
+  "template": "You are given a scientific article and a question. Answer the question as concisely as you can, using a single phrase or sentence if possible. If the question cannot be answered based on the information in the article, write \"unanswerable\". If the question is a yes/no question, answer \"yes\", \"no\", or \"unanswerable\". Do not provide any explanation.\n\nArticle: {context}\n\n Answer the question based on the above article as concisely as you can, using a single phrase or sentence if possible. If the question cannot be answered based on the information in the article, write \"unanswerable\". If the question is a yes/no question, answer \"yes\", \"no\", or \"unanswerable\". Do not provide any explanation.\n\nExamples of answers to questions about other articles:\n\nQuestion: Which datasets are used in this work?\nAnswer: GENIA corpus\n\nQuestion: Do they evaluate the quality of the paraphrasing model?\nAnswer: no\n\nQuestion: What languages did they experiment with?\nAnswer: unanswerable\n\nQuestion: {input}\n\nAnswer:",
+  "items": 200,
+  "full_cropped": 45,
+  "rag_cropped": 0,
+  "max_full_tokens": 6112,
+  "max_rag_tokens": 2744,
+  "budget": 6112
+}

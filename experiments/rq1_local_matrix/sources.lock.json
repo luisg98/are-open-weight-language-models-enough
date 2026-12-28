@@ -1,0 +1,387 @@
+{
+  "audit_date": "2026-11-20",
+  "sources": {
+    "mmlu_pro": {
+      "repository": "TIGER-AI-Lab/MMLU-Pro",
+      "url": "https://github.com/TIGER-AI-Lab/MMLU-Pro",
+      "revision": "f418b116db00b065c2aea046518d8fcf74d39872",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "files": {
+        "README.md": {
+          "sha256": "dfbab62320e644f3682d4697e206160bbb59baafa324c59a17e4424328e3e5a5",
+          "bytes": 5993,
+          "url": "https://raw.githubusercontent.com/TIGER-AI-Lab/MMLU-Pro/f418b116db00b065c2aea046518d8fcf74d39872/README.md"
+        },
+        "LICENSE": {
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+          "bytes": 11357,
+          "url": "https://raw.githubusercontent.com/TIGER-AI-Lab/MMLU-Pro/f418b116db00b065c2aea046518d8fcf74d39872/LICENSE"
+        },
+        "evaluate_from_local.py": {
+          "url": "https://raw.githubusercontent.com/TIGER-AI-Lab/MMLU-Pro/f418b116db00b065c2aea046518d8fcf74d39872/evaluate_from_local.py",
+          "sha256": "d0a4ae51b80efa8f99713a21253ad5542913ef2ac9915e95d40c8a62174e9401",
+          "bytes": 10809
+        },
+        "cot_prompt_lib/initial_prompt.txt": {
+          "url": "https://raw.githubusercontent.com/TIGER-AI-Lab/MMLU-Pro/f418b116db00b065c2aea046518d8fcf74d39872/cot_prompt_lib/initial_prompt.txt",
+          "bytes": 182,
+          "sha256": "d7337806b4d84eef7a86bcb20bf3d64b65e72736c1603e16d08cadebac436f0a"
+        }
+      },
+      "dataset": {
+        "id": "TIGER-Lab/MMLU-Pro",
+        "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+        "card_data": {
+          "language": [
+            "en"
+          ],
+          "license": "mit",
+          "size_categories": [
+            "10K<n<100K"
+          ],
+          "task_categories": [
+            "question-answering"
+          ],
+          "pretty_name": "MMLU-Pro",
+          "tags": [
+            "evaluation"
+          ],
+          "configs": [
+            {
+              "config_name": "default",
+              "data_files": [
+                {
+                  "split": "test",
+                  "path": "data/test-*"
+                },
+                {
+                  "split": "validation",
+                  "path": "data/validation-*"
+                }
+              ]
+            }
+          ],
+          "dataset_info": {
+            "features": [
+              {
+                "name": "question_id",
+                "dtype": "int64"
+              },
+              {
+                "name": "question",
+                "dtype": "string"
+              },
+              {
+                "name": "options",
+                "sequence": "string"
+              },
+              {
+                "name": "answer",
+                "dtype": "string"
+              },
+              {
+                "name": "answer_index",
+                "dtype": "int64"
+              },
+              {
+                "name": "cot_content",
+                "dtype": "string"
+              },
+              {
+                "name": "category",
+                "dtype": "string"
+              },
+              {
+                "name": "src",
+                "dtype": "string"
+              }
+            ],
+            "splits": [
+              {
+                "name": "validation",
+                "num_bytes": 61242,
+                "num_examples": 70
+              },
+              {
+                "name": "test",
+                "num_bytes": 8714663,
+                "num_examples": 12032
+              }
+            ],
+            "download_size": 121157475,
+            "dataset_size": 8775905
+          }
+        }
+      }
+    },
+    "ifeval": {
+      "repository": "google-research/google-research",
+      "url": "https://github.com/google-research/google-research",
+      "revision": "c878a53ec1764bcb91a6178dc5c315202a3b5fa2",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "files": {
+        "instruction_following_eval/README.md": {
+          "sha256": "fef3c44408e4b39837af345095ccce7da798853fd60ea94a1de63afa9d3d67b3",
+          "bytes": 1457,
+          "url": "https://raw.githubusercontent.com/google-research/google-research/c878a53ec1764bcb91a6178dc5c315202a3b5fa2/instruction_following_eval/README.md"
+        },
+        "LICENSE": {
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "bytes": 11358,
+          "url": "https://raw.githubusercontent.com/google-research/google-research/c878a53ec1764bcb91a6178dc5c315202a3b5fa2/LICENSE"
+        },
+        "instruction_following_eval/data/input_data.jsonl": {
+          "sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+          "bytes": 207111,
+          "url": "https://raw.githubusercontent.com/google-research/google-research/c878a53ec1764bcb91a6178dc5c315202a3b5fa2/instruction_following_eval/data/input_data.jsonl",
+          "rows": 541
+        }
+      }
+    },
+    "gsm8k": {
+      "repository": "openai/grade-school-math",
+      "url": "https://github.com/openai/grade-school-math",
+      "revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+      "license_api": null,
+      "files": {
+        "README.md": {
+          "sha256": "27e1676d572f2289210170ff6dbb8c2ef7d9f6950c0f08c978ea8ee6b39dca29",
+          "bytes": 6112,
+          "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/README.md"
+        },
+        "LICENSE": {
+          "sha256": "86bbb73e855821d7c401912fd4bf82e34313e6e3b6fd6f909f2b6cc9e209a53b",
+          "bytes": 1062,
+          "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/LICENSE"
+        },
+        "grade_school_math/data/test.jsonl": {
+          "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+          "bytes": 749738,
+          "url": "https://raw.githubusercontent.com/openai/grade-school-math/3101c7d5072418e28b9008a6636bde82a006892c/grade_school_math/data/test.jsonl",
+          "rows": 1319
+        }
+      }
+    },
+    "evalplus": {
+      "repository": "evalplus/evalplus",
+      "url": "https://github.com/evalplus/evalplus",
+      "revision": "26d6d00bb1fd0fa37f39c99d5290da67891d1c5e",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "files": {
+        "README.md": {
+          "sha256": "667f3f937cf8dfa67dd6624c24c22cb0e938c9b31179cf2e40457d2708ff2260",
+          "bytes": 15259,
+          "url": "https://raw.githubusercontent.com/evalplus/evalplus/26d6d00bb1fd0fa37f39c99d5290da67891d1c5e/README.md"
+        },
+        "LICENSE": {
+          "sha256": "fcc1f77fe5443b21bfc4dfcc3d66f7654f599b91582df771850e5e876986a103",
+          "bytes": 11558,
+          "url": "https://raw.githubusercontent.com/evalplus/evalplus/26d6d00bb1fd0fa37f39c99d5290da67891d1c5e/LICENSE"
+        },
+        "evalplus/data/humaneval.py": {
+          "url": "https://raw.githubusercontent.com/evalplus/evalplus/26d6d00bb1fd0fa37f39c99d5290da67891d1c5e/evalplus/data/humaneval.py",
+          "sha256": "105969e0c700fa77f18b1ae7dd06230e22f81540cf030ddca2cbfeb2630055b4",
+          "bytes": 3454
+        },
+        "evalplus/data/utils.py": {
+          "url": "https://raw.githubusercontent.com/evalplus/evalplus/26d6d00bb1fd0fa37f39c99d5290da67891d1c5e/evalplus/data/utils.py",
+          "sha256": "15dc36203f078cdf6c213b5ff55469e23e166e4fe898d46e7287fa4a0e100fbc",
+          "bytes": 6105
+        }
+      }
+    },
+    "longbench": {
+      "repository": "THUDM/LongBench",
+      "url": "https://github.com/THUDM/LongBench",
+      "revision": "2e00731f8d0bff23dc4325161044d0ed8af94c1e",
+      "license_api": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "files": {
+        "README.md": {
+          "sha256": "7de8f5cec86e49b9a0f3f90bf112e797903bcf93bd458d78c854fec532b08ef1",
+          "bytes": 7811,
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/README.md"
+        },
+        "LICENSE": {
+          "sha256": "bf7f05f274d65931bdf14f060b6855f1c359b8424eb74fd3091d25de89d700c3",
+          "bytes": 1075,
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LICENSE"
+        },
+        "LongBench/README.md": {
+          "sha256": "1e16429a4c8ef3da202855b9e1242943d3987b09b64fc7b8a1c7725a445ab8d5",
+          "bytes": 16674,
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/README.md"
+        },
+        "LongBench/eval.py": {
+          "sha256": "1a3acfc25d9b053e9bb75c479f7e385d0cb9989f0f7115346b7d632655967721",
+          "bytes": 3776,
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/eval.py"
+        },
+        "LongBench/config/dataset2prompt.json": {
+          "sha256": "56d22ad4f382169c2b8a11ff4c982a4a1bea096c8152b0f0b85b64686b157c30",
+          "bytes": 5437,
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/config/dataset2prompt.json"
+        },
+        "LongBench/config/dataset2maxlen.json": {
+          "sha256": "72966b3c0933e214591637fb085798c5e687ebff4ddaab5d99bbc31120532022",
+          "bytes": 459,
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/config/dataset2maxlen.json"
+        },
+        "LongBench/metrics.py": {
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/metrics.py",
+          "sha256": "e22e2a2662e0f7e683137fa3541f64edb6a801e9138d16d2f3459a6ab9941323",
+          "bytes": 5190
+        },
+        "LongBench/task.md": {
+          "url": "https://raw.githubusercontent.com/THUDM/LongBench/2e00731f8d0bff23dc4325161044d0ed8af94c1e/LongBench/task.md",
+          "sha256": "71a978674a26646f8490eb6618a88d57e4a59458fb106c7fd4a57a06663b8695",
+          "bytes": 11747
+        }
+      },
+      "dataset": {
+        "id": "zai-org/LongBench",
+        "revision": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672",
+        "card_data": {
+          "task_categories": [
+            "question-answering",
+            "text-generation",
+            "summarization",
+            "text-classification"
+          ],
+          "language": [
+            "en",
+            "zh"
+          ],
+          "tags": [
+            "Long Context"
+          ],
+          "size_categories": [
+            "1K<n<10K"
+          ]
+        }
+      }
+    },
+    "ruler": {
+      "repository": "NVIDIA/RULER",
+      "url": "https://github.com/NVIDIA/RULER",
+      "revision": "db43f92ff634bbce1c33d1fb15858aec4bba509a",
+      "license_api": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0",
+        "node_id": "MDc6TGljZW5zZTI="
+      },
+      "files": {
+        "README.md": {
+          "sha256": "f3aae5bbd58fcd7de32aab099c455dd2bbc1da23a2efee9db3071eb9fbf894a3",
+          "bytes": 18187,
+          "url": "https://raw.githubusercontent.com/NVIDIA/RULER/db43f92ff634bbce1c33d1fb15858aec4bba509a/README.md"
+        },
+        "LICENSE": {
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+          "bytes": 11356,
+          "url": "https://raw.githubusercontent.com/NVIDIA/RULER/db43f92ff634bbce1c33d1fb15858aec4bba509a/LICENSE"
+        },
+        "scripts/synthetic.yaml": {
+          "url": "https://raw.githubusercontent.com/NVIDIA/RULER/db43f92ff634bbce1c33d1fb15858aec4bba509a/scripts/synthetic.yaml",
+          "sha256": "34bc71dcacdc41a829a170f04b528fbf48d62c616338005ab4991680fbf8cb0b",
+          "bytes": 2356
+        },
+        "scripts/data/synthetic/variable_tracking.py": {
+          "url": "https://raw.githubusercontent.com/NVIDIA/RULER/db43f92ff634bbce1c33d1fb15858aec4bba509a/scripts/data/synthetic/variable_tracking.py",
+          "sha256": "9aac483420e158d116ab63fc43b9606bdb284ac0c053288c30776d5c365530e5",
+          "bytes": 14306
+        }
+      }
+    },
+    "lm_eval": {
+      "repository": "EleutherAI/lm-evaluation-harness",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "revision": "d6de81643928d653435c431bae19945d41d32520",
+      "license_api": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "files": {
+        "README.md": {
+          "sha256": "57c5cf1db6edb20393ca70851de820898bd8d10424a5a7574f9f566a6f8d70bd",
+          "bytes": 60912,
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/d6de81643928d653435c431bae19945d41d32520/README.md"
+        },
+        "LICENSE": {
+          "error": "HTTP Error 404: Not Found"
+        },
+        "LICENSE.md": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/d6de81643928d653435c431bae19945d41d32520/LICENSE.md",
+          "sha256": "a806e42547620dffbc2ec0333322c8b3523b4af11e059be14ef81aa5b1ae021f",
+          "bytes": 1067
+        },
+        "lm_eval/tasks/gsm8k/gsm8k-cot.yaml": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/d6de81643928d653435c431bae19945d41d32520/lm_eval/tasks/gsm8k/gsm8k-cot.yaml",
+          "sha256": "7c9dd2561fe334a55f62bdc6a876f045e6dc7f53714c7a9db506b89c6de6bc96",
+          "bytes": 3324
+        },
+        "lm_eval/tasks/mmlu_pro/README.md": {
+          "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/d6de81643928d653435c431bae19945d41d32520/lm_eval/tasks/mmlu_pro/README.md",
+          "sha256": "7a46bdda17a62d7ae4752a9c12e990ac43ede208e1a44a7a5a5b426bb8a1ceea",
+          "bytes": 4776
+        }
+      }
+    },
+    "qasper_origin": {
+      "url": "https://huggingface.co/datasets/allenai/qasper",
+      "revision": "fdc9d8214fbab5dd782958601db4d678e6934a54",
+      "declared_license": [
+        "cc-by-4.0"
+      ],
+      "files": {
+        "README.md": {
+          "url": "https://huggingface.co/datasets/allenai/qasper/raw/fdc9d8214fbab5dd782958601db4d678e6934a54/README.md",
+          "sha256": "da348d3f8277f8a93ca397941f6a525433e282858b1c0562aed3f667d8e55b05",
+          "bytes": 9639
+        }
+      }
+    },
+    "multinews_origin": {
+      "url": "https://huggingface.co/datasets/alexfabbri/multi_news",
+      "revision": "38cb206959a2cca3aa49858914fba76258a3dcaf",
+      "declared_license": [
+        "other"
+      ],
+      "files": {
+        "README.md": {
+          "url": "https://huggingface.co/datasets/alexfabbri/multi_news/raw/38cb206959a2cca3aa49858914fba76258a3dcaf/README.md",
+          "sha256": "60d2da3d5b811da617f3e5d9c6cbab8f474d9ec63433d4354ebd770fa2c375fc",
+          "bytes": 10624
+        }
+      }
+    }
+  }
+}

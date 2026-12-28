@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# hashed or archived files: never convert line endings
+data/** -text
+results/** -text
+published_evidence/snapshots/** -text
+*.gz binary

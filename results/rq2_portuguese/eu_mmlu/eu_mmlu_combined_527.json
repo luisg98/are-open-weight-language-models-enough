@@ -1,0 +1,150 @@
+{
+  "status": "complete_527",
+  "first_count": 300,
+  "remaining_count": 227,
+  "total_count": 527,
+  "first_report_sha256": "7c297536abe3c3f54ecac29ee8acabfd12b31e1e5f6dd885165f4563e464d46d",
+  "remaining_report_sha256": "449306d4b733518d265c8df3604cadf42e7a8d07730bb3b28eff688d1eb162d2",
+  "results": [
+    {
+      "model": "llama3.1:8b-instruct-q4_K_M",
+      "count": 527,
+      "strict_correct": 283,
+      "valid_format": 508,
+      "macro_subject_accuracy": 0.4910136758328163,
+      "backend_errors": 0,
+      "generation_limit": 0,
+      "by_subject": {
+        "college_biology": {
+          "count": 82,
+          "strict_correct": 47
+        },
+        "college_chemistry": {
+          "count": 65,
+          "strict_correct": 20
+        },
+        "college_physics": {
+          "count": 63,
+          "strict_correct": 21
+        },
+        "global_facts": {
+          "count": 65,
+          "strict_correct": 26
+        },
+        "international_law": {
+          "count": 86,
+          "strict_correct": 56
+        },
+        "sociology": {
+          "count": 166,
+          "strict_correct": 113
+        }
+      }
+    },
+    {
+      "model": "qwen2.5:7b-instruct",
+      "count": 527,
+      "strict_correct": 328,
+      "valid_format": 527,
+      "macro_subject_accuracy": 0.5772251860470874,
+      "backend_errors": 0,
+      "generation_limit": 0,
+      "by_subject": {
+        "college_biology": {
+          "count": 82,
+          "strict_correct": 57
+        },
+        "college_chemistry": {
+          "count": 65,
+          "strict_correct": 29
+        },
+        "college_physics": {
+          "count": 63,
+          "strict_correct": 27
+        },
+        "global_facts": {
+          "count": 65,
+          "strict_correct": 28
+        },
+        "international_law": {
+          "count": 86,
+          "strict_correct": 60
+        },
+        "sociology": {
+          "count": 166,
+          "strict_correct": 127
+        }
+      }
+    },
+    {
+      "model": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+      "count": 527,
+      "strict_correct": 266,
+      "valid_format": 497,
+      "macro_subject_accuracy": 0.452999941843575,
+      "backend_errors": 0,
+      "generation_limit": 1,
+      "by_subject": {
+        "college_biology": {
+          "count": 82,
+          "strict_correct": 46
+        },
+        "college_chemistry": {
+          "count": 65,
+          "strict_correct": 17
+        },
+        "college_physics": {
+          "count": 63,
+          "strict_correct": 14
+        },
+        "global_facts": {
+          "count": 65,
+          "strict_correct": 23
+        },
+        "international_law": {
+          "count": 86,
+          "strict_correct": 57
+        },
+        "sociology": {
+          "count": 166,
+          "strict_correct": 109
+        }
+      }
+    },
+    {
+      "model": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+      "count": 527,
+      "strict_correct": 301,
+      "valid_format": 527,
+      "macro_subject_accuracy": 0.5238332055374474,
+      "backend_errors": 0,
+      "generation_limit": 0,
+      "by_subject": {
+        "college_biology": {
+          "count": 82,
+          "strict_correct": 52
+        },
+        "college_chemistry": {
+          "count": 65,
+          "strict_correct": 26
+        },
+        "college_physics": {
+          "count": 63,
+          "strict_correct": 24
+        },
+        "global_facts": {
+          "count": 65,
+          "strict_correct": 23
+        },
+        "international_law": {
+          "count": 86,
+          "strict_correct": 56
+        },
+        "sociology": {
+          "count": 166,
+          "strict_correct": 120
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "questions": 200,
+ "papers": 148,
+ "pairs": 45,
+ "median_se_items": 2.3456062535928144,
+ "median_se_papers": 2.3701398301912966,
+ "design_effect_median": 1.0210281495505025,
+ "mde_80pct_items": {
+  "unadjusted": 6.571415807578967,
+  "holm_first_step_45_pairs": 9.622588640976465
+ },
+ "mde_80pct_papers": {
+  "unadjusted": 6.6401487131247166,
+  "holm_first_step_45_pairs": 9.72323490892424
+ }
+}

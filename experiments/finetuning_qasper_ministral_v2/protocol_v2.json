@@ -1,0 +1,104 @@
+{
+  "study_id": "qasper_ministral3_ft_v2_20261215",
+  "created_utc": "2026-12-15T13:50:00Z",
+  "purpose": "Corrected LoRA fine-tuning and replay protocol for Ministral 3 3B after diagnosing v1 failures exclusively on training logs and the held-out 299-item validation split (val_full.jsonl, 89 papers disjoint from all test splits).",
+  "v1_diagnosis_on_validation": {
+    "own_base_val_full": {
+      "n": 299,
+      "val_f1": 35.29,
+      "val_f1_answerable": 31.53,
+      "val_f1_unanswerable": 71.66,
+      "pred_unanswerable_pct": 24.1,
+      "false_unanswerable": 52,
+      "base_val_loss": 1.7286
+    },
+    "v1_ft_val_full": {
+      "val_f1": 39.0,
+      "val_f1_answerable": 37.87,
+      "val_f1_unanswerable": 50.0,
+      "pred_unanswerable_pct": 31.4,
+      "false_unanswerable": 80,
+      "note": "False unanswerable rate jumped to 47.7% on cropped long papers (6,112 tokens); epoch 2 overfit val_loss so epoch 1 stopped mid-cosine at LR=1e-4."
+    },
+    "v1_ft_replay_val_full": {
+      "val_f1": 36.03,
+      "val_f1_answerable": 32.38,
+      "val_f1_unanswerable": 71.43,
+      "pred_unanswerable_pct": 47.2,
+      "false_unanswerable": 121,
+      "note": "Example-mean loss gave 4-token 'unanswerable</s>' 5x-75x higher per-token gradients than extractive answers and 200-500 token replay responses, doubling step count and collapsing abstention calibration."
+    }
+  },
+  "v2_fixes": [
+    "100% full-paper training and validation inputs (train_full.jsonl, val_full.jsonl; same 799/89 paper split and 2,294/299 questions as LFM3 and v1), removing missing-evidence RAG chunk noise to match full-paper evaluation.",
+    "Exact batch token-mean cross-entropy (sum of NLL over answer tokens divided by total answer tokens in the 16-example batch), eliminating the 5x-50x per-token gradient amplification of 4-token 'unanswerable' targets.",
+    "Single full cosine-decay epoch (144 steps, 5% warmup, annealing cleanly to LR=0) with reduced effective LoRA step size (lr=1e-4, r=16, alpha=16, alpha/r=1.0 -> 4x gentler than v1's lr=2e-4 with alpha=32) and weight_decay=0.01; mid-epoch (0.5) and end-of-epoch (1.0) checkpoints validated on val_full.jsonl by generative F1 and unanswerable calibration before any test set is touched.",
+    "Paired-batch replay accumulation for ft_replay: each optimizer step accumulates 16 Qasper examples (token-mean) plus 16 self-generated replay examples (token-mean, replay_weight=1.0), preserving identical Qasper step count, batch composition, and LR schedule as Qasper-only training, with CUDA cache management preventing Windows shared-memory overflow."
+  ],
+  "base_weights": {
+    "repo": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+    "revision": "ef287ce8b4b5f858eaf679e9d6402265beb8624f"
+  },
+  "data_sha256": {
+    "train_full.jsonl": "c0c8c60b757fef34b9354ca2ebd8e73721e03a715b2ac879ae53a6395a97fe0e",
+    "val_full.jsonl": "6dbac4029cf92e1a7e4d1b9bd3a8cb580e832ebd176ede25d4735239ef7f02d4"
+  },
+  "selection_rule": "Evaluate candidate checkpoints (epoch 0.5 and epoch 1.0) strictly on val_full.jsonl (n=299) via F16 GGUF in Ollama. Select the hyperparameter/checkpoint with highest val_full F1 and calibrated pred_unanswerable rate before evaluating any item of LongBench qasper200, qasper_test, or the retention battery.",
+  "validation_selection": {
+    "selected_utc": "2026-12-15T22:00:00Z",
+    "candidates_on_val_full_n299": {
+      "own_base": {
+        "tag": "ministral3-qasper-own-base:f16",
+        "ollama_digest": "251f9418bbac6c7f1d6f99378039bd19d4afe5af693eb81e9c4b040e9aa79051",
+        "val_loss": 1.7286,
+        "val_f1": 35.29,
+        "val_f1_answerable": 31.53,
+        "pred_unanswerable_pct": 24.1,
+        "false_unanswerable": 52
+      },
+      "ft_e05": {
+        "tag": "ministral3-qasper-v2-ft-e05:f16",
+        "ollama_digest": "7c7a5384d1de04d2659c5af723a0a31cce6506c51ac97d5c16455f76d78b6b21",
+        "gguf_f16_sha256": "619c4bcd1d75fc98ab4021a554083e07ab7a670773f027d19ec844dff4300e9f",
+        "val_loss": 0.8605,
+        "val_f1": 47.62,
+        "val_f1_answerable": 48.81,
+        "pred_unanswerable_pct": 10.0,
+        "false_unanswerable": 20,
+        "selected": true
+      },
+      "ft_e1": {
+        "tag": "ministral3-qasper-v2-ft:f16",
+        "val_loss": 0.8467,
+        "val_f1": 46.33,
+        "val_f1_answerable": 46.28,
+        "pred_unanswerable_pct": 19.4,
+        "false_unanswerable": 45,
+        "selected": false
+      },
+      "ft_replay_e05": {
+        "tag": "ministral3-qasper-v2-replay-e05:f16",
+        "val_loss": 0.8632,
+        "val_f1": 46.93,
+        "val_f1_answerable": 46.94,
+        "pred_unanswerable_pct": 11.4,
+        "false_unanswerable": 21,
+        "selected": false
+      },
+      "ft_replay_e1": {
+        "tag": "ministral3-qasper-v2-replay:f16",
+        "ollama_digest": "46948df6d5d781e43fe220e5d4f8651b2a15d5332217bcc6f60ef4b37e316532",
+        "gguf_f16_sha256": "7ed9399a7b8217c7d70ddc153b23e2d0dee3776c6cf6d157c8799b9fbcd87196",
+        "val_loss": 0.8486,
+        "val_f1": 47.77,
+        "val_f1_answerable": 47.13,
+        "pred_unanswerable_pct": 18.1,
+        "false_unanswerable": 39,
+        "selected": true
+      }
+    }
+  },
+  "evaluation": {
+    "battery": "Identical 7-task battery, prompts, options, MultiNews fits, and statistical tests as v1 (protocol.json): qasper200 (primary paper-level permutation & bootstrap), qasper_test (1,451), gsm8k300 (AI2 + strict), ifeval541 (strict + loose), multinews200 (ROUGE-L), euroifeval541 (strict), eummlu527 (exact + first_char)."
+  }
+}

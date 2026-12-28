@@ -1,0 +1,125 @@
+{
+  "note": "Post-hoc XFUND diagnostic, chosen after the results were known.",
+  "models": {
+    "qwen4_35b": {
+      "group": "A",
+      "fields_total": 2781,
+      "fields_correct": 2414,
+      "string_fields_returned": 2628,
+      "string_fields_filled": 2501,
+      "fields_repeating_label": 3,
+      "capped_forms": 9,
+      "fields_in_capped_forms": 153,
+      "fields_correct_uncapped": 2414,
+      "fields_total_uncapped": 2628
+    },
+    "gemma4_26b": {
+      "group": "A",
+      "fields_total": 2781,
+      "fields_correct": 2148,
+      "string_fields_returned": 2781,
+      "string_fields_filled": 2527,
+      "fields_repeating_label": 24,
+      "capped_forms": 0,
+      "fields_in_capped_forms": 0,
+      "fields_correct_uncapped": 2148,
+      "fields_total_uncapped": 2781
+    },
+    "eurollm_22b": {
+      "group": "A",
+      "fields_total": 2781,
+      "fields_correct": 1143,
+      "string_fields_returned": 2685,
+      "string_fields_filled": 1829,
+      "fields_repeating_label": 208,
+      "capped_forms": 4,
+      "fields_in_capped_forms": 72,
+      "fields_correct_uncapped": 1143,
+      "fields_total_uncapped": 2709
+    },
+    "gptoss_20b": {
+      "group": "A",
+      "fields_total": 2781,
+      "fields_correct": 1826,
+      "string_fields_returned": 2645,
+      "string_fields_filled": 2191,
+      "fields_repeating_label": 30,
+      "capped_forms": 6,
+      "fields_in_capped_forms": 136,
+      "fields_correct_uncapped": 1826,
+      "fields_total_uncapped": 2645
+    },
+    "amalia_dpo": {
+      "group": "B",
+      "fields_total": 2781,
+      "fields_correct": 807,
+      "string_fields_returned": 2743,
+      "string_fields_filled": 2260,
+      "fields_repeating_label": 527,
+      "capped_forms": 0,
+      "fields_in_capped_forms": 0,
+      "fields_correct_uncapped": 807,
+      "fields_total_uncapped": 2781
+    },
+    "eurollm9": {
+      "group": "B",
+      "fields_total": 2781,
+      "fields_correct": 211,
+      "string_fields_returned": 2129,
+      "string_fields_filled": 2075,
+      "fields_repeating_label": 1363,
+      "capped_forms": 28,
+      "fields_in_capped_forms": 573,
+      "fields_correct_uncapped": 211,
+      "fields_total_uncapped": 2208
+    },
+    "qwen35_9b": {
+      "group": "B",
+      "fields_total": 2781,
+      "fields_correct": 1824,
+      "string_fields_returned": 2781,
+      "string_fields_filled": 2555,
+      "fields_repeating_label": 192,
+      "capped_forms": 0,
+      "fields_in_capped_forms": 0,
+      "fields_correct_uncapped": 1824,
+      "fields_total_uncapped": 2781
+    },
+    "ministral3_8b": {
+      "group": "B",
+      "fields_total": 2781,
+      "fields_correct": 1847,
+      "string_fields_returned": 2669,
+      "string_fields_filled": 2358,
+      "fields_repeating_label": 61,
+      "capped_forms": 0,
+      "fields_in_capped_forms": 0,
+      "fields_correct_uncapped": 1847,
+      "fields_total_uncapped": 2781
+    },
+    "nemotron9b": {
+      "group": "B",
+      "fields_total": 2781,
+      "fields_correct": 1144,
+      "string_fields_returned": 2452,
+      "string_fields_filled": 2210,
+      "fields_repeating_label": 301,
+      "capped_forms": 1,
+      "fields_in_capped_forms": 26,
+      "fields_correct_uncapped": 1144,
+      "fields_total_uncapped": 2755
+    },
+    "llama31_8b": {
+      "group": "B",
+      "fields_total": 2781,
+      "fields_correct": 1563,
+      "string_fields_returned": 2743,
+      "string_fields_filled": 2658,
+      "fields_repeating_label": 450,
+      "capped_forms": 1,
+      "fields_in_capped_forms": 21,
+      "fields_correct_uncapped": 1563,
+      "fields_total_uncapped": 2760
+    }
+  }
+}

@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+data/external/
+reruns/
+# reports that some scripts write next to their JSON
+results/**/*_summary.md
+# Artificial Analysis files, for those who have their own copy
+published_evidence/snapshots/aa_mobile_*
+published_evidence/snapshots/artificial_analysis_*

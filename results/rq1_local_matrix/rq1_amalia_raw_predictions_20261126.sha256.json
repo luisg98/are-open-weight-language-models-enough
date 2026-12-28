@@ -1,0 +1,74 @@
+{
+  "protocol_sha256": "3d7a407e838baac077a22516fb050b3e2d38d0898331ec6444034e6c0696e998",
+  "parent_protocol_sha256": "7c2590240d93f48e84d4bdd0d5b535c2d1ba4cb6bd7b2dc9c1f484dcffc7d92b",
+  "created_at": "2026-11-26T11:26:42.053204+00:00",
+  "status": "complete",
+  "cells": 5,
+  "items_per_model": 1405,
+  "total_item_model_outputs": 1405,
+  "archive": "rq1_amalia_raw_predictions_20261126.tar.gz",
+  "archive_bytes": 844993,
+  "archive_sha256": "f2e0b4db8bed857a5a864ed182b8ee183f8f5d980fd6e366f71196d24d814429",
+  "journal_counts": {
+    "amalia_v3": 5
+  },
+  "included_files": [
+    {
+      "path": "amalia_v3/model_config.json",
+      "bytes": 666,
+      "sha256": "66c6d4a69b4aef3ddf4c5ed2b343e8b1563524d744842cbec016a711da383ef8"
+    },
+    {
+      "path": "amalia_v3/predictions/amalia9b__gsm8k.jsonl",
+      "bytes": 720190,
+      "sha256": "362dcf7922d92d11ba1f8687437559444d266b42fbc0f05ac2295b73ada9c38c"
+    },
+    {
+      "path": "amalia_v3/predictions/amalia9b__humaneval_plus.jsonl",
+      "bytes": 345753,
+      "sha256": "5a83760a15c889a3b31d150c382f020d3ba6598c1a182df1668bd19b236f83b3"
+    },
+    {
+      "path": "amalia_v3/predictions/amalia9b__ifeval.jsonl",
+      "bytes": 1359393,
+      "sha256": "6cf8686e4f73d653ccce0c4506ee27e9cdb76a87c774180ad40b6bf8cae3c666"
+    },
+    {
+      "path": "amalia_v3/predictions/amalia9b__longbench_multinews.jsonl",
+      "bytes": 888253,
+      "sha256": "35345a1a37c92de4248fe3d79b8f93fc61b2a39bf2bf2bb9ceee40ee19e79bfb"
+    },
+    {
+      "path": "amalia_v3/predictions/amalia9b__longbench_qasper.jsonl",
+      "bytes": 398031,
+      "sha256": "dff3a7ab1cf89e556e1be2385e8837707e8762f8ddda8bc360ea32017d7c56ac"
+    },
+    {
+      "path": "amalia_v3/progress.json",
+      "bytes": 17282,
+      "sha256": "2719bc2d41595236e7fe6723b3ba87fc1bc234fca62416e5d068315df9c2794e"
+    },
+    {
+      "path": "amalia_v3/protocol.json",
+      "bytes": 304283,
+      "sha256": "1c43a82a4108e1102777de76e0f7d1bff59bbee6684f166bcfa4da793c52c44e"
+    },
+    {
+      "path": "amalia_v3/provenance/amalia_ifeval_retry_20261126.json",
+      "bytes": 16481,
+      "sha256": "2b74b097e8dbd8c7c677d85f83ef79a527afb395d39ecb1393c41af113cc2ffa"
+    }
+  ],
+  "retry_policy": "One identical-condition diagnostic retry failed again. Both attempts retained; primary journals unmodified.",
+  "parameter_provenance": {
+    "model_card": "https://huggingface.co/amalia-llm/AMALIA-9B-0626-DPO",
+    "config_url": "https://huggingface.co/amalia-llm/AMALIA-9B-0626-DPO/resolve/c4614b9b5c7b4fe303fa20902e692fc7dface640/config.json",
+    "revision": "c4614b9b5c7b4fe303fa20902e692fc7dface640",
+    "total_parameters": 9152319488,
+    "active_parameters": 9152319488,
+    "architecture": "dense LlamaForCausalLM",
+    "formula": "2*vocab*hidden + layers*(2*hidden^2 + 2*hidden*kv_width + 3*hidden*intermediate + 2*hidden) + hidden",
+    "note": "Dense total=active in the matrix parameter-count convention; includes embedding and output tables."
+  },
+  "note": "Context token ids, raw telemetry samples and request timestamps were removed; every score, response, token count, duration and memory peak is kept."
+}

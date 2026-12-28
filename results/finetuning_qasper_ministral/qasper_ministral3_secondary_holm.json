@@ -1,0 +1,221 @@
+{
+  "study": "finetuning_qasper_ministral",
+  "analysis": "post hoc Holm adjustment of the secondary tests",
+  "primary_test_not_in_family": {
+    "contrast": "ft - own_base",
+    "task": "qasper200:score",
+    "difference": 1.353423383922527,
+    "ci95": [
+      -2.8433022355290514,
+      5.888722007307784
+    ],
+    "p": 0.5432456754324567
+  },
+  "alpha": 0.05,
+  "multinews_draws": 10000,
+  "multinews_seed": 42,
+  "tests": [
+    {
+      "contrast": "ft - own_base",
+      "task": "qasper_test:score",
+      "difference": 8.081382445544099,
+      "p": 9.999000099990002e-05,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.0015998400159984002,
+      "p_holm_within_contrast": 0.00039996000399960006
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "gsm8k300:ai2",
+      "difference": -5.999999999999995,
+      "p": 0.030015864349067292,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.21011105044347106,
+      "p_holm_within_contrast": 0.030015864349067292
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "ifeval541:strict",
+      "difference": -18.29944547134935,
+      "p": 1.0465141488792959e-13,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.988376882870662e-12,
+      "p_holm_within_contrast": 6.279084893275775e-13
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "multinews200:score",
+      "difference": 6.192562022106408,
+      "p": 9.999000099990002e-05,
+      "p_source": "item-level sign-flip permutation, computed here",
+      "p_holm_all20": 0.0015998400159984002,
+      "p_holm_within_contrast": 0.00039996000399960006
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "euroifeval541:strict",
+      "difference": -9.242144177449168,
+      "p": 0.00043624167524210894,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.004399560043995601,
+      "p_holm_within_contrast": 0.0008724833504842179
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "eummlu527:exact",
+      "difference": -11.38519924098672,
+      "p": 2.0883550312393545e-08,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 3.550203553106903e-07,
+      "p_holm_within_contrast": 1.0441775156196773e-07
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "qasper200:score",
+      "difference": -0.5386009813965535,
+      "p": 0.8461153884611539,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.0,
+      "p_holm_within_contrast": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "qasper_test:score",
+      "difference": 4.489648688995085,
+      "p": 9.999000099990002e-05,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.0015998400159984002,
+      "p_holm_within_contrast": 0.0006999300069993001
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "gsm8k300:ai2",
+      "difference": 0.666666666666671,
+      "p": 0.8679394004284404,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.0,
+      "p_holm_within_contrast": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "ifeval541:strict",
+      "difference": 0.3696857670979714,
+      "p": 0.9226851594412759,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.0,
+      "p_holm_within_contrast": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "multinews200:score",
+      "difference": 2.2784141002303175,
+      "p": 9.999000099990002e-05,
+      "p_source": "item-level sign-flip permutation, computed here",
+      "p_holm_all20": 0.0015998400159984002,
+      "p_holm_within_contrast": 0.0006999300069993001
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "euroifeval541:strict",
+      "difference": -2.218114602587801,
+      "p": 0.24079312453900145,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.0,
+      "p_holm_within_contrast": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "eummlu527:exact",
+      "difference": 1.1385199240986688,
+      "p": 0.5559977177609708,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.0,
+      "p_holm_within_contrast": 1.0
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "qasper200:score",
+      "difference": -1.892024365319081,
+      "p": 0.39766023397660233,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 1.0,
+      "p_holm_within_contrast": 0.39766023397660233
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "qasper_test:score",
+      "difference": -3.5917337565490146,
+      "p": 0.00039996000399960006,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.004399560043995601,
+      "p_holm_within_contrast": 0.0015998400159984002
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "gsm8k300:ai2",
+      "difference": 6.666666666666665,
+      "p": 0.015134080997447081,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.12107264797957665,
+      "p_holm_within_contrast": 0.030268161994894162
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "ifeval541:strict",
+      "difference": 18.669131238447324,
+      "p": 2.122871879223634e-14,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 4.245743758447268e-13,
+      "p_holm_within_contrast": 1.4860103154565437e-13
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "multinews200:score",
+      "difference": -3.91414792187609,
+      "p": 9.999000099990002e-05,
+      "p_source": "item-level sign-flip permutation, computed here",
+      "p_holm_all20": 0.0015998400159984002,
+      "p_holm_within_contrast": 0.0004999500049995
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "euroifeval541:strict",
+      "difference": 7.024029574861368,
+      "p": 0.006512203250161631,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 0.05860982925145468,
+      "p_holm_within_contrast": 0.019536609750484893
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "eummlu527:exact",
+      "difference": 12.523719165085389,
+      "p": 5.202430003083186e-13,
+      "p_source": "qasper_ministral3_summary.json",
+      "p_holm_all20": 9.364374005549734e-12,
+      "p_holm_within_contrast": 3.1214580018499115e-12
+    }
+  ],
+  "significant_unadjusted": [
+    "ft - own_base | qasper_test:score",
+    "ft - own_base | gsm8k300:ai2",
+    "ft - own_base | ifeval541:strict",
+    "ft - own_base | multinews200:score",
+    "ft - own_base | euroifeval541:strict",
+    "ft - own_base | eummlu527:exact",
+    "ft_replay - own_base | qasper_test:score",
+    "ft_replay - own_base | multinews200:score",
+    "ft_replay - ft | qasper_test:score",
+    "ft_replay - ft | gsm8k300:ai2",
+    "ft_replay - ft | ifeval541:strict",
+    "ft_replay - ft | multinews200:score",
+    "ft_replay - ft | euroifeval541:strict",
+    "ft_replay - ft | eummlu527:exact"
+  ],
+  "not_significant_after_holm_within_contrast": [],
+  "not_significant_after_holm_all20": [
+    "ft - own_base | gsm8k300:ai2",
+    "ft_replay - ft | gsm8k300:ai2",
+    "ft_replay - ft | euroifeval541:strict"
+  ]
+}

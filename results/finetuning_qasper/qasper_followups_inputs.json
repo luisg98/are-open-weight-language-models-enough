@@ -1,0 +1,35 @@
+{
+  "test_json_sha256": "6e29ad410e6e39aa1936017fb965b30a20eb2e7751997f55b97c9d281aa884e5",
+  "test_questions": 1451,
+  "test_papers": 416,
+  "references_per_question": {
+    "n": 1451,
+    "mean": 2.0737422467263955,
+    "median": 2,
+    "max": 6
+  },
+  "test_full_tokens": {
+    "n": 1451,
+    "mean": 4623.957270847692,
+    "median": 4864,
+    "max": 6112
+  },
+  "test_rag_tokens": {
+    "n": 1451,
+    "mean": 2035.2701585113714,
+    "median": 2037,
+    "max": 2855
+  },
+  "test_full_cropped": 353,
+  "cropped_tokens": {
+    "n": 200,
+    "mean": 2081.575,
+    "median": 2066.0,
+    "max": 2686
+  },
+  "cropped_over_rag": 0,
+  "sha256": {
+    "test_prompts.jsonl": "5482db2526817d0768ec29924fbee04d52b4aebe6a2a443a61703435963ed49e",
+    "eval_prompts_cropped.jsonl": "8aae26af13bc9f68d6fe8f81db9c09c1f0342f52e3126f0de8cb1cbf457f8cfd"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "study_id": "qasper_ministral3_ft_v2_20261215",
+  "finished_utc": "2026-12-15T17:33:31.973011+00:00",
+  "args": {
+    "seed": 42,
+    "lr": 0.0001,
+    "lora_r": 16,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "epochs": 1,
+    "accum": 16,
+    "loss_mode": "token_mean",
+    "replay": false,
+    "replay_weight": 1.0,
+    "save_mid_epoch": true,
+    "skip_base_val": true,
+    "vram_cap_gib": 15.3,
+    "empty_cache": false,
+    "max_steps": 0,
+    "out": "lora_ft_lr1e4"
+  },
+  "steps": 144,
+  "train_qasper_examples": 2294,
+  "train_replay_examples": 0,
+  "val_examples": 299,
+  "trainable_params": 24707072,
+  "total_params": 3873797120,
+  "tokens_processed": 11274209,
+  "train_time_s": 13369.502270900004,
+  "tokens_per_s": 843.2781394217936,
+  "peak_allocated_vram_gib": 10.61046028137207,
+  "peak_reserved_vram_gib": 13.20703125,
+  "idle_gpu_power_w": 14.1,
+  "power_samples": 100528,
+  "mean_gpu_power_w": 130.18264125417795,
+  "gross_gpu_energy_j": 1740424.1648005478,
+  "net_gpu_energy_j": 1551914.1827808577,
+  "base_val_loss": null,
+  "history": [
+    {
+      "checkpoint": "epoch_0_5",
+      "epoch": 0.5,
+      "step": 72,
+      "val_loss": 0.8604752993332251,
+      "elapsed_s": 6667.653428099991,
+      "adapter": "~\\.cache\\qasper-ft\\work_ministral_v2\\lora_ft_lr1e4\\epoch_0_5"
+    },
+    {
+      "checkpoint": "epoch_1",
+      "epoch": 1.0,
+      "step": 144,
+      "val_loss": 0.8467351723693012,
+      "elapsed_s": 13369.502250399993,
+      "adapter": "~\\.cache\\qasper-ft\\work_ministral_v2\\lora_ft_lr1e4\\epoch_1"
+    }
+  ],
+  "selected_by_val_loss": {
+    "checkpoint": "epoch_1",
+    "epoch": 1.0,
+    "step": 144,
+    "val_loss": 0.8467351723693012,
+    "elapsed_s": 13369.502250399993,
+    "adapter": "~\\.cache\\qasper-ft\\work_ministral_v2\\lora_ft_lr1e4\\epoch_1"
+  },
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "sdpa_kernel": "memory-efficient"
+}

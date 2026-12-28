@@ -1,0 +1,34 @@
+{
+  "candidates": [
+    {
+      "tag": "ministral3-qasper-v2-rebuilt-20261222-s43-epoch-0-5:f16",
+      "digest": "b60aa8b86e1dd24fe9bd5837e4b7339b0d8adc8187ec179c8d73feef9e743709",
+      "step": 72,
+      "n": 299,
+      "val_f1": 47.71436421222617,
+      "gold_unanswerable": 28,
+      "pred_unanswerable": 36,
+      "false_unanswerable": 26
+    },
+    {
+      "tag": "ministral3-qasper-v2-rebuilt-20261222-s43-epoch-1:f16",
+      "digest": "7e37345b09a3b8bbe079f6538cb7e44f7a75c2fd8dc6d81227cd6b3a7ac60a57",
+      "step": 144,
+      "n": 299,
+      "val_f1": 47.765776639156954,
+      "gold_unanswerable": 28,
+      "pred_unanswerable": 45,
+      "false_unanswerable": 32
+    }
+  ],
+  "selected": {
+    "tag": "ministral3-qasper-v2-rebuilt-20261222-s43-epoch-1:f16",
+    "digest": "7e37345b09a3b8bbe079f6538cb7e44f7a75c2fd8dc6d81227cd6b3a7ac60a57",
+    "step": 144,
+    "n": 299,
+    "val_f1": 47.765776639156954,
+    "gold_unanswerable": 28,
+    "pred_unanswerable": 45,
+    "false_unanswerable": 32
+  }
+}

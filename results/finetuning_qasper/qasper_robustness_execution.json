@@ -1,0 +1,58 @@
+{
+  "signature": {
+    "plan": "qasper_parallel_pilot_v1",
+    "model_digests": {
+      "lfm3-qasper-own-base:f16": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743",
+      "lfm3-qasper-ft:f16": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42",
+      "lfm3-qasper-ft-s43:f16": "c9b656297da3a1549d6bfa77fb2c815427764bc357db6aa743575fb655867861",
+      "lfm3-qasper-ft-s44:f16": "4228bf9f5663f8158a9043ea5c10ed8c40e4d86012a3bf68d3fe22ba7d8dc76b",
+      "lfm3-qasper-ft-replay:f16": "9df2c02bdcc3cd2e15848e5096a2e55dfb6e56bff1424cf16d7724e3d9df7667"
+    },
+    "ollama": "0.40.21",
+    "server_settings": {
+      "OLLAMA_MAX_LOADED_MODELS": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0",
+      "OLLAMA_FLASH_ATTENTION": "true",
+      "OLLAMA_NOPRUNE": "true"
+    },
+    "protocol_sha256": "f426571e5d90687f879a957bb3159c6e2e1601f598f2cfc1c05ee8b694060826",
+    "source_sha256": {
+      "14_run_robustness.py": "ad0cb455d14ad96bc70dee61fbd1618b56ad64bb891e1f373dd2f9901a019111",
+      "parallel_runtime.py": "c6ccd79ea0a3a199e5dba55f17585ed14babbf3fa864f760fe9605ea0d039f4f",
+      "common.py": "81305bd17b3b9f40998ba3271a0eaa4ed8e29c20a8279ffd74c7cbb88fbf1738",
+      "09_run_controls.py": "7d1263a655df3be5bd5b68e2bbda496651e62c6b37744e8d47855289d46f0bed",
+      "12_run_followups.py": "955b3aff552edb44ad78d7dccb0ad49ec744c39f5a031ec4cb4ce75b697275d1"
+    }
+  },
+  "parallel_requests": 1,
+  "server_parallel": 1,
+  "trials": [
+    {
+      "parallel": 1,
+      "seconds": 7.082365399997798,
+      "ok": true,
+      "identical": true
+    },
+    {
+      "parallel": 2,
+      "seconds": 5.260055200007628,
+      "ok": true,
+      "identical": false
+    },
+    {
+      "parallel": 4,
+      "seconds": 5.635048800002551,
+      "ok": true,
+      "identical": false
+    }
+  ],
+  "pilot_options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 256
+  },
+  "pilot_prompts_sha256": "3ee97412b608d731c3182ff2330b4365e8feb969217d918f31e9e12bbb71c0d3",
+  "decision": ">=15% gain, exact pilot response/token-count agreement and full GPU residency; otherwise serial",
+  "created_utc": "2026-12-11T14:10:02.490923+00:00"
+}

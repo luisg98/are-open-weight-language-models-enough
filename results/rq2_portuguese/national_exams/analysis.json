@@ -1,0 +1,775 @@
+{
+  "items": 6643,
+  "groups": 793,
+  "campaign": {
+    "items": 6643,
+    "groups": 793,
+    "models": {
+      "amalia_dpo": {
+        "items": 6643,
+        "correct": 3213,
+        "accuracy": 0.48366701791359323,
+        "interval_95": [
+          0.4687740828073854,
+          0.49852115852125956
+        ],
+        "errors": 122,
+        "unidentified": 570,
+        "capped": 202,
+        "latency_mean_seconds": 0.7195530211199753,
+        "latency_median_seconds": 0.27524080011062324,
+        "latency_p95_seconds": 4.561609130073333,
+        "areas": {
+          "humanities_social": {
+            "items": 3250,
+            "correct": 2012,
+            "accuracy": 0.6190769230769231
+          },
+          "maths": {
+            "items": 843,
+            "correct": 139,
+            "accuracy": 0.16488730723606168
+          },
+          "pt": {
+            "items": 664,
+            "correct": 336,
+            "accuracy": 0.5060240963855421
+          },
+          "science": {
+            "items": 1886,
+            "correct": 726,
+            "accuracy": 0.38494167550371156
+          }
+        }
+      },
+      "eurollm9": {
+        "items": 6643,
+        "correct": 3104,
+        "accuracy": 0.46725876862863164,
+        "interval_95": [
+          0.4532378818998405,
+          0.4806939371961907
+        ],
+        "errors": 5,
+        "unidentified": 527,
+        "capped": 273,
+        "latency_mean_seconds": 1.0123719998042522,
+        "latency_median_seconds": 0.3334486000239849,
+        "latency_p95_seconds": 6.434890910051755,
+        "areas": {
+          "humanities_social": {
+            "items": 3250,
+            "correct": 1956,
+            "accuracy": 0.6018461538461538
+          },
+          "maths": {
+            "items": 843,
+            "correct": 134,
+            "accuracy": 0.15895610913404506
+          },
+          "pt": {
+            "items": 664,
+            "correct": 313,
+            "accuracy": 0.4713855421686747
+          },
+          "science": {
+            "items": 1886,
+            "correct": 701,
+            "accuracy": 0.37168610816542946
+          }
+        }
+      },
+      "qwen35_9b": {
+        "items": 6643,
+        "correct": 4600,
+        "accuracy": 0.6924582267048021,
+        "interval_95": [
+          0.6788622507790282,
+          0.7058467354842266
+        ],
+        "errors": 1,
+        "unidentified": 66,
+        "capped": 62,
+        "latency_mean_seconds": 0.3310762585438344,
+        "latency_median_seconds": 0.18554460001178086,
+        "latency_p95_seconds": 0.4771647499874233,
+        "areas": {
+          "humanities_social": {
+            "items": 3250,
+            "correct": 2644,
+            "accuracy": 0.8135384615384615
+          },
+          "maths": {
+            "items": 843,
+            "correct": 261,
+            "accuracy": 0.3096085409252669
+          },
+          "pt": {
+            "items": 664,
+            "correct": 445,
+            "accuracy": 0.6701807228915663
+          },
+          "science": {
+            "items": 1886,
+            "correct": 1250,
+            "accuracy": 0.662778366914104
+          }
+        }
+      },
+      "ministral3_8b": {
+        "items": 6643,
+        "correct": 4009,
+        "accuracy": 0.603492398012946,
+        "interval_95": [
+          0.5878346893294706,
+          0.618948637802788
+        ],
+        "errors": 0,
+        "unidentified": 767,
+        "capped": 63,
+        "latency_mean_seconds": 0.359998451137014,
+        "latency_median_seconds": 0.18699119985103607,
+        "latency_p95_seconds": 0.6376375599764258,
+        "areas": {
+          "humanities_social": {
+            "items": 3250,
+            "correct": 2413,
+            "accuracy": 0.7424615384615385
+          },
+          "maths": {
+            "items": 843,
+            "correct": 183,
+            "accuracy": 0.21708185053380782
+          },
+          "pt": {
+            "items": 664,
+            "correct": 367,
+            "accuracy": 0.552710843373494
+          },
+          "science": {
+            "items": 1886,
+            "correct": 1046,
+            "accuracy": 0.5546129374337222
+          }
+        }
+      },
+      "nemotron9b": {
+        "items": 6643,
+        "correct": 3803,
+        "accuracy": 0.5724823122083396,
+        "interval_95": [
+          0.5551281294528506,
+          0.5903457952858263
+        ],
+        "errors": 0,
+        "unidentified": 498,
+        "capped": 69,
+        "latency_mean_seconds": 0.8055051544785942,
+        "latency_median_seconds": 0.445421899901703,
+        "latency_p95_seconds": 3.5604651800589595,
+        "areas": {
+          "humanities_social": {
+            "items": 3250,
+            "correct": 2204,
+            "accuracy": 0.6781538461538461
+          },
+          "maths": {
+            "items": 843,
+            "correct": 345,
+            "accuracy": 0.4092526690391459
+          },
+          "pt": {
+            "items": 664,
+            "correct": 341,
+            "accuracy": 0.5135542168674698
+          },
+          "science": {
+            "items": 1886,
+            "correct": 913,
+            "accuracy": 0.4840933191940615
+          }
+        }
+      },
+      "llama31_8b": {
+        "items": 6643,
+        "correct": 2008,
+        "accuracy": 0.30227306939635706,
+        "interval_95": [
+          0.28955645900956084,
+          0.3148743702100157
+        ],
+        "errors": 0,
+        "unidentified": 1241,
+        "capped": 37,
+        "latency_mean_seconds": 0.236792426931381,
+        "latency_median_seconds": 0.11817330005578697,
+        "latency_p95_seconds": 0.44075368007179344,
+        "areas": {
+          "humanities_social": {
+            "items": 3250,
+            "correct": 1221,
+            "accuracy": 0.3756923076923077
+          },
+          "maths": {
+            "items": 843,
+            "correct": 134,
+            "accuracy": 0.15895610913404506
+          },
+          "pt": {
+            "items": 664,
+            "correct": 216,
+            "accuracy": 0.3253012048192771
+          },
+          "science": {
+            "items": 1886,
+            "correct": 437,
+            "accuracy": 0.23170731707317074
+          }
+        }
+      }
+    },
+    "contrasts": {
+      "eurollm9": {
+        "first": "amalia_dpo",
+        "second": "eurollm9",
+        "difference_pp": 1.6408249284961596,
+        "paired_group_interval_95_pp": [
+          0.3936864301941647,
+          2.8597079906393454
+        ]
+      },
+      "qwen35_9b": {
+        "first": "amalia_dpo",
+        "second": "qwen35_9b",
+        "difference_pp": -20.879120879120883,
+        "paired_group_interval_95_pp": [
+          -22.290295213597638,
+          -19.499012772454762
+        ]
+      },
+      "ministral3_8b": {
+        "first": "amalia_dpo",
+        "second": "ministral3_8b",
+        "difference_pp": -11.982538009935272,
+        "paired_group_interval_95_pp": [
+          -13.384687195258168,
+          -10.61013626293156
+        ]
+      },
+      "nemotron9b": {
+        "first": "amalia_dpo",
+        "second": "nemotron9b",
+        "difference_pp": -8.881529429474632,
+        "paired_group_interval_95_pp": [
+          -10.442102094347442,
+          -7.344106895908753
+        ]
+      },
+      "llama31_8b": {
+        "first": "amalia_dpo",
+        "second": "llama31_8b",
+        "difference_pp": 18.139394851723615,
+        "paired_group_interval_95_pp": [
+          16.412721331039997,
+          19.85455213886178
+        ]
+      }
+    }
+  },
+  "contrasts_bonferroni_5": {
+    "eurollm9": {
+      "difference_pp": 1.6408249284961596,
+      "interval_bonferroni_5_pp": [
+        -0.04389348136661392,
+        3.2403243128488013
+      ]
+    },
+    "qwen35_9b": {
+      "difference_pp": -20.879120879120883,
+      "interval_bonferroni_5_pp": [
+        -22.719633458967124,
+        -19.035667647764672
+      ]
+    },
+    "ministral3_8b": {
+      "difference_pp": -11.982538009935272,
+      "interval_bonferroni_5_pp": [
+        -13.820495683114101,
+        -10.200023567462903
+      ]
+    },
+    "nemotron9b": {
+      "difference_pp": -8.881529429474632,
+      "interval_bonferroni_5_pp": [
+        -10.945733387300256,
+        -6.886201150515319
+      ]
+    },
+    "llama31_8b": {
+      "difference_pp": 18.139394851723615,
+      "interval_bonferroni_5_pp": [
+        15.889610341521957,
+        20.39505670029525
+      ]
+    }
+  },
+  "sensitivity": {
+    "all_items": {
+      "items": 6643,
+      "groups": 793,
+      "accuracy": {
+        "amalia_dpo": 48.37,
+        "eurollm9": 46.73,
+        "qwen35_9b": 69.25,
+        "ministral3_8b": 60.35,
+        "nemotron9b": 57.25,
+        "llama31_8b": 30.23
+      },
+      "order": [
+        "qwen35_9b",
+        "ministral3_8b",
+        "nemotron9b",
+        "amalia_dpo",
+        "eurollm9",
+        "llama31_8b"
+      ],
+      "contrasts_vs_amalia": {
+        "eurollm9": {
+          "difference_pp": -1.64,
+          "ci95": [
+            -2.86,
+            -0.39
+          ]
+        },
+        "qwen35_9b": {
+          "difference_pp": 20.88,
+          "ci95": [
+            19.5,
+            22.29
+          ]
+        },
+        "ministral3_8b": {
+          "difference_pp": 11.98,
+          "ci95": [
+            10.61,
+            13.38
+          ]
+        },
+        "nemotron9b": {
+          "difference_pp": 8.88,
+          "ci95": [
+            7.34,
+            10.44
+          ]
+        },
+        "llama31_8b": {
+          "difference_pp": -18.14,
+          "ci95": [
+            -19.85,
+            -16.41
+          ]
+        }
+      }
+    },
+    "equal_area": {
+      "items": 6643,
+      "groups": 793,
+      "accuracy": {
+        "amalia_dpo": 41.87,
+        "eurollm9": 40.1,
+        "qwen35_9b": 61.4,
+        "ministral3_8b": 51.67,
+        "nemotron9b": 52.13,
+        "llama31_8b": 27.29
+      },
+      "order": [
+        "qwen35_9b",
+        "nemotron9b",
+        "ministral3_8b",
+        "amalia_dpo",
+        "eurollm9",
+        "llama31_8b"
+      ],
+      "contrasts_vs_amalia": {
+        "eurollm9": {
+          "difference_pp": -1.78,
+          "ci95": [
+            -3.1,
+            -0.41
+          ]
+        },
+        "qwen35_9b": {
+          "difference_pp": 19.53,
+          "ci95": [
+            17.99,
+            21.13
+          ]
+        },
+        "ministral3_8b": {
+          "difference_pp": 9.8,
+          "ci95": [
+            8.07,
+            11.48
+          ]
+        },
+        "nemotron9b": {
+          "difference_pp": 10.25,
+          "ci95": [
+            8.53,
+            11.98
+          ]
+        },
+        "llama31_8b": {
+          "difference_pp": -14.58,
+          "ci95": [
+            -16.3,
+            -12.86
+          ]
+        }
+      }
+    },
+    "pdftotext_only": {
+      "items": 5438,
+      "groups": 673,
+      "accuracy": {
+        "amalia_dpo": 45.9,
+        "eurollm9": 44.69,
+        "qwen35_9b": 67.64,
+        "ministral3_8b": 58.02,
+        "nemotron9b": 54.65,
+        "llama31_8b": 30.27
+      },
+      "order": [
+        "qwen35_9b",
+        "ministral3_8b",
+        "nemotron9b",
+        "amalia_dpo",
+        "eurollm9",
+        "llama31_8b"
+      ],
+      "contrasts_vs_amalia": {
+        "eurollm9": {
+          "difference_pp": -1.21,
+          "ci95": [
+            -2.5,
+            0.07
+          ]
+        },
+        "qwen35_9b": {
+          "difference_pp": 21.74,
+          "ci95": [
+            20.25,
+            23.24
+          ]
+        },
+        "ministral3_8b": {
+          "difference_pp": 12.12,
+          "ci95": [
+            10.58,
+            13.62
+          ]
+        },
+        "nemotron9b": {
+          "difference_pp": 8.75,
+          "ci95": [
+            6.96,
+            10.56
+          ]
+        },
+        "llama31_8b": {
+          "difference_pp": -15.63,
+          "ci95": [
+            -17.33,
+            -13.89
+          ]
+        }
+      }
+    },
+    "identified_by_all_six": {
+      "items": 4078,
+      "groups": 696,
+      "accuracy": {
+        "amalia_dpo": 57.75,
+        "eurollm9": 54.02,
+        "qwen35_9b": 76.78,
+        "ministral3_8b": 72.49,
+        "nemotron9b": 67.02,
+        "llama31_8b": 40.04
+      },
+      "order": [
+        "qwen35_9b",
+        "ministral3_8b",
+        "nemotron9b",
+        "amalia_dpo",
+        "eurollm9",
+        "llama31_8b"
+      ],
+      "contrasts_vs_amalia": {
+        "eurollm9": {
+          "difference_pp": -3.73,
+          "ci95": [
+            -5.15,
+            -2.25
+          ]
+        },
+        "qwen35_9b": {
+          "difference_pp": 19.03,
+          "ci95": [
+            17.47,
+            20.59
+          ]
+        },
+        "ministral3_8b": {
+          "difference_pp": 14.74,
+          "ci95": [
+            13.17,
+            16.31
+          ]
+        },
+        "nemotron9b": {
+          "difference_pp": 9.27,
+          "ci95": [
+            7.73,
+            10.84
+          ]
+        },
+        "llama31_8b": {
+          "difference_pp": -17.7,
+          "ci95": [
+            -19.65,
+            -15.71
+          ]
+        }
+      }
+    },
+    "identified_own_accuracy": {
+      "amalia_dpo": 52.91,
+      "eurollm9": 50.75,
+      "qwen35_9b": 69.94,
+      "ministral3_8b": 68.23,
+      "nemotron9b": 61.89,
+      "llama31_8b": 37.17
+    }
+  },
+  "recent_items": {
+    "amalia_dpo": {
+      "items_2026": 243,
+      "groups_2026": 39,
+      "items_earlier": 6400,
+      "groups_earlier": 754,
+      "accuracy_2026": 39.50617283950617,
+      "accuracy_earlier": 48.703125,
+      "difference": -9.19695216049383,
+      "ci95": [
+        -16.307171346638448,
+        -2.1091764036138394
+      ],
+      "detectable_drop_80pct_power": 10.028884306531838
+    },
+    "eurollm9": {
+      "items_2026": 243,
+      "groups_2026": 39,
+      "items_earlier": 6400,
+      "groups_earlier": 754,
+      "accuracy_2026": 44.44444444444444,
+      "accuracy_earlier": 46.8125,
+      "difference": -2.368055555555557,
+      "ci95": [
+        -9.210097678150627,
+        4.583661851092843
+      ],
+      "detectable_drop_80pct_power": 9.904135671573368
+    },
+    "qwen35_9b": {
+      "items_2026": 243,
+      "groups_2026": 39,
+      "items_earlier": 6400,
+      "groups_earlier": 754,
+      "accuracy_2026": 59.67078189300412,
+      "accuracy_earlier": 69.609375,
+      "difference": -9.938593106995881,
+      "ci95": [
+        -18.813742336409046,
+        -1.628778874877662
+      ],
+      "detectable_drop_80pct_power": 12.174642454971242
+    },
+    "ministral3_8b": {
+      "items_2026": 243,
+      "groups_2026": 39,
+      "items_earlier": 6400,
+      "groups_earlier": 754,
+      "accuracy_2026": 53.08641975308642,
+      "accuracy_earlier": 60.625,
+      "difference": -7.5385802469135825,
+      "ci95": [
+        -16.216746781388494,
+        0.7654190969908238
+      ],
+      "detectable_drop_80pct_power": 12.093699823530063
+    },
+    "nemotron9b": {
+      "items_2026": 243,
+      "groups_2026": 39,
+      "items_earlier": 6400,
+      "groups_earlier": 754,
+      "accuracy_2026": 52.26337448559671,
+      "accuracy_earlier": 57.4375,
+      "difference": -5.174125514403293,
+      "ci95": [
+        -12.647048896521023,
+        2.6849317645852726
+      ],
+      "detectable_drop_80pct_power": 11.056074444206722
+    },
+    "llama31_8b": {
+      "items_2026": 243,
+      "groups_2026": 39,
+      "items_earlier": 6400,
+      "groups_earlier": 754,
+      "accuracy_2026": 26.337448559670783,
+      "accuracy_earlier": 30.375,
+      "difference": -4.037551440329217,
+      "ci95": [
+        -11.304081764457077,
+        3.419628463465856
+      ],
+      "detectable_drop_80pct_power": 10.527454718170159
+    }
+  },
+  "recent_contrasts": {
+    "drop_bonferroni_6": {
+      "amalia_dpo": [
+        -18.67110109434273,
+        0.42052113744575575
+      ],
+      "eurollm9": [
+        -11.680873508775331,
+        7.117915912931974
+      ],
+      "qwen35_9b": [
+        -21.680547242861362,
+        0.7898375673908339
+      ],
+      "ministral3_8b": [
+        -19.212400087546367,
+        3.5759670962496743
+      ],
+      "nemotron9b": [
+        -15.1651249061639,
+        5.401980510550946
+      ],
+      "llama31_8b": [
+        -13.443421369595013,
+        6.087061469122758
+      ]
+    },
+    "amalia_drop_minus_other_drop": {
+      "eurollm9": {
+        "difference": -6.828896604938272,
+        "ci95": [
+          -13.166766953491909,
+          -0.7404652815182174
+        ],
+        "ci_bonferroni_5": [
+          -15.11602956832525,
+          1.1027210281812285
+        ]
+      },
+      "qwen35_9b": {
+        "difference": 0.7416409465020521,
+        "ci95": [
+          -6.708119634323671,
+          8.078487334732143
+        ],
+        "ci_bonferroni_5": [
+          -9.428383713576812,
+          10.43187676717593
+        ]
+      },
+      "ministral3_8b": {
+        "difference": -1.6583719135802468,
+        "ci95": [
+          -8.476421388025306,
+          5.055867068098389
+        ],
+        "ci_bonferroni_5": [
+          -11.038475716511604,
+          7.057823534017885
+        ]
+      },
+      "nemotron9b": {
+        "difference": -4.022826646090536,
+        "ci95": [
+          -11.513403529814774,
+          2.8532132034416984
+        ],
+        "ci_bonferroni_5": [
+          -13.768663586729616,
+          4.658353396819868
+        ]
+      },
+      "llama31_8b": {
+        "difference": -5.159400720164612,
+        "ci95": [
+          -13.938488080775773,
+          3.853102351623585
+        ],
+        "ci_bonferroni_5": [
+          -17.18273436816282,
+          6.842899013421657
+        ]
+      }
+    },
+    "amalia_minus_eurollm_2026": {
+      "difference": -4.938271604938272,
+      "ci95": [
+        -11.155378486055774,
+        0.888888888888886
+      ]
+    },
+    "amalia_minus_eurollm_earlier": {
+      "difference": 1.890625,
+      "ci95": [
+        0.6078905891681397,
+        3.120075957313242
+      ]
+    }
+  },
+  "explicit_label_rule": {
+    "amalia_dpo": {
+      "main_rule": 48.366701791359326,
+      "explicit_label": 48.411862110492244
+    },
+    "eurollm9": {
+      "main_rule": 46.72587686286317,
+      "explicit_label": 46.72587686286317
+    },
+    "qwen35_9b": {
+      "main_rule": 69.24582267048021,
+      "explicit_label": 69.24582267048021
+    },
+    "ministral3_8b": {
+      "main_rule": 60.349239801294594,
+      "explicit_label": 60.620201716092126
+    },
+    "nemotron9b": {
+      "main_rule": 57.24823122083396,
+      "explicit_label": 57.24823122083396
+    },
+    "llama31_8b": {
+      "main_rule": 30.227306939635707,
+      "explicit_label": 39.0185157308445
+    }
+  },
+  "area_share": {
+    "2026": {
+      "maths": 12.345679012345679,
+      "science": 31.275720164609055
+    },
+    "earlier": {
+      "maths": 12.703125,
+      "science": 28.28125
+    }
+  }
+}

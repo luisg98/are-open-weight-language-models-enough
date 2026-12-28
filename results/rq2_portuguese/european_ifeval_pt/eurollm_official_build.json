@@ -1,0 +1,21 @@
+{
+  "hf_repo": "utter-project/EuroLLM-9B-Instruct-2512",
+  "hf_revision": "def82454026b0353f12e48a0de081a9ed380d91e",
+  "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+  "quantizer": "llama-bin-b12870",
+  "template_from": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+  "f16_sha256": "41a2af810f935e274db869197cbb54fca3b41e1c3f6c3e39315ae424f06d60d4",
+  "builds": {
+    "Q4_K_M": {
+      "tag": "eurollm-official:q4_K_M",
+      "gguf_sha256": "7905f112c7c9f3c04cda666d658315aac0a9fbfdc9c8b36d2d62827bd7efa73c",
+      "ollama_digest": "e7e4961e6b2b22e6fa88892666038ca812e8113a487a37529ab1e8ab58f8f685"
+    },
+    "Q8_0": {
+      "tag": "eurollm-official:q8_0",
+      "gguf_sha256": "e0b3ce758ca4b5513330b1167365233174fbe120d288db8c177000ce0ee00db5",
+      "ollama_digest": "b557af46ef497aff9bb3d7ab79fb58987f997cf6ed254701d7570c25a68f4b59"
+    }
+  },
+  "created_utc": "2026-12-04T01:37:55.074927+00:00"
+}

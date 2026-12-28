@@ -1,0 +1,578 @@
+{
+ "date": "2026-12-16",
+ "method": "AI-assisted: language-model agents read the official proof and criteria (text layer, or page images for the 19 questions read from scans) and compared them with the frozen key; completeness was judged on the frozen prompt that the models received. The author had checked the keys separately.",
+ "sample": "simple random sample of 80 (seed 20261216) from the 400 questions drawn over 84 strata of period, area, answer type and extraction method",
+ "questions": 80,
+ "keys_that_disagree": 0,
+ "prompts_without_needed_material": 2,
+ "damaged_transcriptions": 4,
+ "ocr_questions_in_sample": 18,
+ "items": [
+  {
+   "candidate_id": "eduqa-2013-Economia_A_712-Fase_especial-gI-p3-item-4-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2014-Filosofia_714-1._fase-gI-p2-item-4-o2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-bas-2018-Portugu_s_91-Fase_especial-gII-p5-item-2-sub-2.2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2003-Psicossociologia_241-1._fase_1._chamada-gNA-p4-item-6-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2021-Economia_A_712-2._fase-gII-p12-item-4-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2026-Biologia_e_Geologia_702-Fase_especial-gIII-p15-item-3-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2006-F_sica_115-1._fase-gNA-p6-item-6-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "manual-eduqa-2024-Fisica_Quimica_A_715-2_fase-item-1.4.2",
+   "extraction": "manual_visual_transcription",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p7-item-10-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2018-Economia_A_712-2._fase-gI-p8-item-13-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2011-Biologia_e_Geologia_702-Fase_especial-gIV-p12-item-7-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2013-Biologia_e_Geologia_702-1._fase-gIII-p12-item-7-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2005-Psicologia_140-1._fase-gNA-p5-item-9-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2016-Biologia_e_Geologia_702-2._fase-gI-p4-item-7-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2026-Hist_ria_A_623-2._fase-gIV-p12-item-2-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2019-Economia_A_712-1._fase-gI-p4-item-6-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "manual-eduqa-2018-Economia_A_712-1._fase-gI-item-12.2",
+   "extraction": "manual_visual_transcription",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2012-Economia_A_712-Fase_especial-gIII-p12-item-2-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2008-Geografia_A_719-2._fase-gNA-p11-item-5-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2000-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-8-o1",
+   "extraction": "rapidocr_onnxruntime",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": false,
+   "fault": "exponents lost in the options"
+  },
+  {
+   "candidate_id": "eduqa-2016-Filosofia_714-Fase_especial-gI-p2-item-3-o2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-3-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2024-Biologia_e_Geologia_702-1._fase-gI-p7-item-9-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-5-o1",
+   "extraction": "rapidocr_onnxruntime",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2005-Psicossociologia_141-2._fase-gNA-p7-item-19-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2009-Economia_A_712-2._fase-gI-p6-item-15-o1",
+   "extraction": "rapidocr_onnxruntime",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2026-Economia_A_712-Fase_especial-gNA-p1-item-1-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2011-Biologia_e_Geologia_702-Fase_especial-gII-p6-item-3-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2010-Portugu_s_639-1._fase-gII-p4-item-1-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2006-F_sica_615-2._fase-gNA-p12-item-4-sub-4.2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2010-Matem_tica_A_635-2._fase-gI-p6-item-5-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2020-Matem_tica_B_735-1._fase-gNA-p5-item-5-sub-5.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-5-sub-5.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2006-Qu_mica_142-1._fase-gNA-p7-item-6-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": false,
+   "fault": "option C truncated"
+  },
+  {
+   "candidate_id": "eduqa-2006-Matem_tica_B_735-2._fase-gNA-p6-item-3-sub-3.2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2007-Biologia_e_Geologia_702-1._fase-gNA-p13-item-5-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "manual-eduqa-2023-Fisica_Quimica_A_715-1_fase-item-6.3",
+   "extraction": "manual_visual_transcription",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2013-Matem_tica_B_735-Fase_especial-gIV-p10-item-1-sub-1.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2018-Biologia_e_Geologia_702-2._fase-gIII-p11-item-4-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2012-Portugu_s_639-Fase_especial-gII-p6-item-2-sub-2.2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2009-Economia_A_712-2._fase-gI-p5-item-6-o1",
+   "extraction": "rapidocr_onnxruntime",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2025-Hist_ria_da_Cultura_e_das_Artes_724-1._fase-gII-p6-item-3-sub-3.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2016-Portugu_s_639-2._fase-gII-p4-item-1-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2000-F_sica_115-1._fase_1._chamada-gNA-p4-item-4-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": false,
+   "fault": "indices of the two radii garbled"
+  },
+  {
+   "candidate_id": "eduqa-2006-Biologia_e_Geologia_702-2._fase-gNA-p9-item-5-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p2-item-9-o1-cad2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2019-Portugu_s_639-1._fase-gII-p6-item-2-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2021-F_sica_e_Qu_mica_A_715-1._fase-gNA-p5-item-3-sub-3.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2022-Hist_ria_A_623-1._fase-gI-p4-item-1-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2023-Biologia_e_Geologia_702-Fase_especial-gI-p3-item-2-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-1997-Ci_ncias_do_Ambiente_103-1._fase_1._chamada-gNA-p2-item-4-sub-4.3",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": false,
+   "fault": "OCR noise in the stem and in two options"
+  },
+  {
+   "candidate_id": "eduqa-2020-Geografia_A_719-2._fase-gNA-p16-item-11-sub-11.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2006-Psicologia_140-1._fase-gNA-p5-item-9-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p5-item-3-sub-3.3",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": false,
+   "transcription_intact": true,
+   "fault": "second text missing"
+  },
+  {
+   "candidate_id": "eduqa-2025-Hist_ria_da_Cultura_e_das_Artes_724-1._fase-gI-p3-item-1-sub-1.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-1997-Qu_mica_142-1._fase_1._chamada-gNA-p3-item-3-sub-3.3",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2023-Biologia_e_Geologia_702-1._fase-gI-p7-item-10-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2012-Matem_tica_A_635-2._fase-gII-p6-item-2-sub-2.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2003-Psicossociologia_241-1._fase_2._chamada-gNA-p8-item-23-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-3-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2014-Geografia_A_719-Fase_especial-gIII-p9-item-5-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2022-Geografia_A_719-1._fase-gNA-p9-item-5-sub-5.3",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": false,
+   "transcription_intact": true,
+   "fault": "maps missing"
+  },
+  {
+   "candidate_id": "eduqa-2020-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p11-item-1-sub-1.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-5-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2006-Literatura_Portuguesa_734-1._fase-gII-p5-item-1-sub-1.2",
+   "extraction": "manual_visual_transcription",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2017-Hist_ria_A_623-Fase_especial-gIII-p9-item-1-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2024-Biologia_e_Geologia_702-2._fase-gI-p4-item-8-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2003-Qu_mica_142-1._fase_1._chamada-gNA-p7-item-3-sub-3.3.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2014-Biologia_e_Geologia_702-2._fase-gII-p8-item-6-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2004-Psicossociologia_241-1._fase-gNA-p3-item-2-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2010-Economia_A_712-2._fase-gI-p5-item-7-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2000-Matem_tica_435-1._fase_1._chamada-gNA-p7-item-3-sub-3.2",
+   "extraction": "rapidocr_onnxruntime",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2016-F_sica_e_Qu_mica_A_715-Fase_especial-gVI-p13-item-3-sub-3.2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2016-Hist_ria_B_723-2._fase-gIV-p12-item-2-o1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2005-Psicossociologia_141-2._fase-gNA-p6-item-13-o1",
+   "extraction": "windows_media_ocr_pt_pt",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2007-Qu_mica_642-2._fase-gNA-p12-item-5-sub-5.1.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p11-item-5-sub-5.2",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2003-Matem_tica_435-2._fase-gI-p6-item-2-sub-3.1",
+   "extraction": "rapidocr_onnxruntime",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  },
+  {
+   "candidate_id": "eduqa-2021-F_sica_e_Qu_mica_A_715-2._fase-gNA-p4-item-2-sub-2.1",
+   "extraction": "pdftotext",
+   "key_agrees": true,
+   "prompt_complete": true,
+   "transcription_intact": true
+  }
+ ]
+}

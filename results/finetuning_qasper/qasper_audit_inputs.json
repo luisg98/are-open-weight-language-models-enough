@@ -1,0 +1,3258 @@
+{
+  "tokenizer_sha256": "7e226e34bface23ccf6e495d157bf77186c1c30a7659880e1a8994db528c3701",
+  "prediction_sha256": "c8c227190756540977c6cac42436a206425a63bc25557d44c4a9a8c07ab6161d",
+  "items": {
+    "3ac3eef636db11635a21a61804cb28e92c546a5686dd1e12": {
+      "document": "4ba1808cd160ee0d9def7a11cf1cb6199e40f64d53e815309d6651fd952beb94",
+      "answers": [
+        "Ground truth is not established in the paper"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 46,
+        "lib_base_rag": 42,
+        "own_base_full": 50,
+        "own_base_rag": 26,
+        "ft_full": 6,
+        "ft_rag": 6
+      }
+    },
+    "db6c4d611b78c840972b57ee0b245003566b982feaff1084": {
+      "document": "1704f1d50b2554aebd4feef979b444ef2634aca15e51d3608364aaf7b146ae43",
+      "answers": [
+        "extension of the NetVLAD, adds Ghost clusters along with the NetVLAD clusters",
+        "An extension of NetVLAD which replaces hard assignment-based clustering with soft assignment-based clustering with the additon o fusing Ghost clusters to deal with noisy content."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 72,
+        "lib_base_rag": 38,
+        "own_base_full": 38,
+        "own_base_rag": 32,
+        "ft_full": 16,
+        "ft_rag": 16
+      }
+    },
+    "e419f2bff9d2ab7c3b60b3250caccd2d9ae1285ec3e8e818": {
+      "document": "26f13986c049c772e91731349bf8b554c0074e633bec40f9fc595d3561fb9b60",
+      "answers": [
+        "the attention model, MDREA, also outperforms the best existing research results (WAP 0.690 to 0.688)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 34,
+        "lib_base_rag": 31,
+        "own_base_full": 36,
+        "own_base_rag": 32,
+        "ft_full": 9,
+        "ft_rag": 9
+      }
+    },
+    "9fb085a1f47673d1907f2378c90843b4b6e8622a14fe1fa9": {
+      "document": "b7b78956bd74385ea5c7b89220ae45d5db662c610cfe755456bd7be204e79422",
+      "answers": [
+        "using tweets that one has replied or quoted to as contextual information",
+        "text sequences of context tweets"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 40,
+        "lib_base_rag": 50,
+        "own_base_full": 40,
+        "own_base_rag": 50,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "14e88916523197e066dbb743339685621db47c4beb503abb": {
+      "document": "5bd4f773836dc599be000ef2fdee880c32c7351828a8f7bf5c55b01d4bdbdd4a",
+      "answers": [
+        "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney",
+        "FoxNews, CNN, ESPN, New York Times, Time magazine, Huffington Post Weird News, The Guardian, Cartoon Network, Cooking Light, Home Cooking Adventure, Justin Bieber, Nickelodeon, Spongebob, Disney."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 79,
+        "lib_base_rag": 79,
+        "own_base_full": 61,
+        "own_base_rag": 80,
+        "ft_full": 53,
+        "ft_rag": 53
+      }
+    },
+    "c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d": {
+      "document": "0c1be0a4bce3ab32e3fc2c6ff239397d82513bfaa0b4f68d2e123765ac907401",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 90,
+        "lib_base_rag": 0,
+        "own_base_full": 93,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "072d3de1a7122730a13a31db3eede4113af2d920814f0aaa": {
+      "document": "b6d13ce2ff92a117325925993a3ee03472884b91f42dd91fe6d69b8fd5b9c2c5",
+      "answers": [
+        "Answer with content missing: (Evaluation Metrics section) Precision, Recall, F1-scores, Strict match, METEOR, ROUGE-2"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 46,
+        "lib_base_rag": 35,
+        "own_base_full": 53,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 13
+      }
+    },
+    "8fa5af6a36dd0b6b73900b2ec6f6e43a652a3e7d2b827a58": {
+      "document": "8bd512af0c4c3757e43fbef60070ed3c2d2bba018fa9c9b2313bc12c15f526ed",
+      "answers": [
+        "CNN/DailyMail news highlights, New York Times Annotated Corpus, XSum",
+        "the CNN/DailyMail news highlights dataset BIBREF24, the New York Times Annotated Corpus (NYT; BIBREF25), XSum BIBREF22"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 47,
+        "lib_base_rag": 39,
+        "own_base_full": 45,
+        "own_base_rag": 53,
+        "ft_full": 11,
+        "ft_rag": 11
+      }
+    },
+    "5f00d4f6e62f4b99484eb78491f803f8143cc1b13ad33816": {
+      "document": "92bd83eaef8ba1d87331b4a4ffb559a76d3b5c4db13bbffaaca8a688546db7f4",
+      "answers": [
+        "GM$\\_$KL achieves better correlation than existing approaches for various metrics on SCWS dataset."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 93,
+        "lib_base_rag": 66,
+        "own_base_full": 71,
+        "own_base_rag": 69,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "91dd7b7a6ead4025763812d70dc51c6674b0acf31bd5a5f0": {
+      "document": "b23483a85d1045d83042f4fd46484782c4906dddee1a87d36277a5b8c9958b0b",
+      "answers": [
+        "simply averaging the predictions from the constituent single models"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 32,
+        "lib_base_rag": 46,
+        "own_base_full": 29,
+        "own_base_rag": 40,
+        "ft_full": 3,
+        "ft_rag": 48
+      }
+    },
+    "fe6e5087f91071369646d9d868d784a290d0d13013292b61": {
+      "document": "48d9750a9bc0d65f84c016f5fec361632a6cf3302505fc1079bcc6a9811ad387",
+      "answers": [
+        "Friends TV sitcom, Facebook messenger chats"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 52,
+        "lib_base_rag": 0,
+        "own_base_full": 35,
+        "own_base_rag": 45,
+        "ft_full": 10,
+        "ft_rag": 10
+      }
+    },
+    "51b9066a5f2845e2fdf0d1dcde6833f70ae49ed01aa306db": {
+      "document": "1499a1624a4f52a3ba09cc0d27d857c0254b49316cb332fa18a46e022b0ed127",
+      "answers": [
+        "English",
+        "Simple English"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 2,
+        "lib_base_rag": 8,
+        "own_base_full": 14,
+        "own_base_rag": 2,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "bae15e10e0f414a92fb0e943871ed25c3fc16183a3028012": {
+      "document": "25532784d3418830868332b058b338392e1de90d406d497d8773aecfde6bfd67",
+      "answers": [
+        "IMDb dataset of movie reviews",
+        "IMDb"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 37,
+        "lib_base_rag": 66,
+        "own_base_full": 14,
+        "own_base_rag": 47,
+        "ft_full": 6,
+        "ft_rag": 3
+      }
+    },
+    "d022dfe02fb2a55b4baa40fe436f616aecd3f3ced1a58d7c": {
+      "document": "cf098618276fcfb7d7da589b03987ce82a25361fbc197aa325b7541b645fd66a",
+      "answers": [
+        "F1 scores of 85.99 on the DL-PS data,  75.15 on the EC-MT data and 71.53 on the EC-UQ data ",
+        "F1 of 85.99 on the DL-PS dataset (dialog domain); 75.15 on EC-MT and 71.53 on EC-UQ (e-commerce domain)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 3,
+        "own_base_full": 4,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "43279ddf85ada1b163aa1b316a4df1418957058206501c26": {
+      "document": "38a634c68d4fa25e4896acf1e85a9f0f8870d65f95e5784cc4892f58bc920977",
+      "answers": [
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 1,
+        "lib_base_rag": 1,
+        "own_base_full": 16,
+        "own_base_rag": 1,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "f27a64d129091a6c8973c001ff789b8f68955b8ff0ae70af": {
+      "document": "8a64cdd4f1864840f0d98272c08d60f192157c57d211c276d6c3b109d8afafcc",
+      "answers": [
+        "Custom dataset with user questions; set of documents, twitter posts and news articles, all related to finance.",
+        "a self-collected financial intents dataset in Portuguese"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 7,
+        "ft_rag": 9
+      }
+    },
+    "c47ca982b6c4681c4741d4708801fa79a3e1cab17d0a2c4a": {
+      "document": "d5be6d06d11c72b5d965633bb1238b6b0399f6a5cbd399f25cf6428989705346",
+      "answers": [
+        "Energy with accuracy of 0.538",
+        "Energy"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "1614ea21f8d039debfc655015f8133d0ef220837804ddf62": {
+      "document": "e3748a88e6d3225d3b95c1e0f46a1f4f810eceedb99a69ff8d692b3912a82527",
+      "answers": [
+        "RNN-based NMT model, Transformer-NMT"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 17,
+        "lib_base_rag": 37,
+        "own_base_full": 29,
+        "own_base_rag": 32,
+        "ft_full": 13,
+        "ft_rag": 13
+      }
+    },
+    "159a474e0a7155a2d0b984cbb5215cdc853d721605b90154": {
+      "document": "6429ddeb179844beb0b16c42a963103f82d33d798d8e8b1220627967f57eb4bf",
+      "answers": [
+        "a regularization term associated with neutral features, the maximum entropy of class distribution regularization term, the KL divergence between reference and predicted class distribution",
+        "a regularization term associated with neutral features,  the maximum entropy of class distribution, KL divergence between reference and predicted class distribution"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 99,
+        "lib_base_rag": 60,
+        "own_base_full": 46,
+        "own_base_rag": 43,
+        "ft_full": 22,
+        "ft_rag": 27
+      }
+    },
+    "d426a2d42f3dffc8771498ba64ed0e383b91939398e83dce": {
+      "document": "3e814f3a2a59201d78e2ad9ccde959839ae8a837c272cec8fd59ccb4e90c9e7d",
+      "answers": [
+        "SVM with unigram, bigram, and trigram features, SVM with average word embedding, SVM with average transformed word embeddings, CNN, ecurrent Convolutional Neural Networks, SVM and deep learning models with comment information",
+        "SVM with unigram, bigram, trigram features, with average word embedding, with average transformed word embeddings, CNN and RCNN, SVM, CNN, RCNN with comment information"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 71,
+        "lib_base_rag": 55,
+        "own_base_full": 60,
+        "own_base_rag": 86,
+        "ft_full": 83,
+        "ft_rag": 54
+      }
+    },
+    "680ef767fe2a990615d0bc1cb1bf5f7d23c8766209138826": {
+      "document": "e4e7543717ac090aec090a04fc8c2c183032731eda55024642b37669cf78df4a",
+      "answers": [
+        "They decrease MAE in 0.34"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 3,
+        "own_base_full": 4,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "8b6bf313950a892cbda035f2c7b3d8b01472ff34749f028d": {
+      "document": "67631a9f6fd1ea44c64cb611f6f31a9dd6e7f1f7f36d6ce53dfb272880db88ff",
+      "answers": [
+        "the attention heads in the proposed adaptively sparse Transformer can specialize more and with higher confidence",
+        "We introduce sparse attention into the Transformer architecture"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 49,
+        "lib_base_rag": 44,
+        "own_base_full": 47,
+        "own_base_rag": 45,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "04af9dc96013a1bc7faecbc589f7ea5c207e92c7d9a3495e": {
+      "document": "0effeaabad15bb87c82b76a47899b99ccd0bc0230b3d8013478b7731277b97b7",
+      "answers": [
+        " MT system on the data released by BIBREF11",
+        "Transformer base, two-pass CADec model"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 35,
+        "own_base_rag": 77,
+        "ft_full": 14,
+        "ft_rag": 3
+      }
+    },
+    "3b069a546d5417be546f57d02981cf5ac68b4d3d6c55624a": {
+      "document": "3174413df42bbc843e293b8951ecd7e7a961e4dc6c0e44ba8519001ac21c37f0",
+      "answers": [
+        "translation probabilities, Labeled Attachment Scores (LAS)",
+        "accuracy, Labeled Attachment Scores (LAS)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 22,
+        "lib_base_rag": 34,
+        "own_base_full": 35,
+        "own_base_rag": 46,
+        "ft_full": 8,
+        "ft_rag": 8
+      }
+    },
+    "ebd4ae480fe1596841b2132e96f40eac8437c800db8ef59e": {
+      "document": "2cd25be0de1c6268c2e08ffc349de744fd71e8df7bfe0cb433507a31d65b8556",
+      "answers": [
+        "the model is pre-trained on CTC-based ASR task and MT task in the pre-training stage."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 19,
+        "lib_base_rag": 31,
+        "own_base_full": 34,
+        "own_base_rag": 19,
+        "ft_full": 2,
+        "ft_rag": 2
+      }
+    },
+    "036bfbdbfff8294f59afd5860663bbb4349924c9853b2151": {
+      "document": "0106eba4f14548e71df572553a394ca9dc713135e0fcf47b70dccacc73d2e479",
+      "answers": [
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 4,
+        "ft_rag": 15
+      }
+    },
+    "8595332098adaabcfd8ae199f754a9b06cdde08cdd4cc64a": {
+      "document": "e47bea5ef936998e64f0160ac45a8d30d471ed1a54e05d6ff72a90b96f4f2e0a",
+      "answers": [
+        "LSTM",
+        "LSTM"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 51,
+        "own_base_full": 42,
+        "own_base_rag": 32,
+        "ft_full": 2,
+        "ft_rag": 4
+      }
+    },
+    "3ca65b23b3cb316653709b469b4a9b42b790e0350c76ae1a": {
+      "document": "21371768afd52107ed81a3fb1dc52ea59e9afae72dc23082f88ccf54c350386d",
+      "answers": [
+        "Unanswerable",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 45,
+        "lib_base_rag": 32,
+        "own_base_full": 38,
+        "own_base_rag": 2,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "39352d304bd452de69fcc492ad458b72614e329b4509eb48": {
+      "document": "7b23cfa70e8aa15b5ea319035b569cdaa2df4b5564a7b1b9d4f44fd0e2e1761b",
+      "answers": [
+        "Unanswerable",
+        "LF-MMI Attention\nSeq2Seq \nRNN-T \nChar E2E LF-MMI \nPhone E2E LF-MMI \nCTC + Gram-CTC"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 25
+      }
+    },
+    "18576b9ee9994a46dc0c7d916a009ff6d0964991541010ee": {
+      "document": "2cc2b77f9f35b5b5df20f25b625932404afbcf932e498e05c5ada9c588a6f30d",
+      "answers": [
+        "22,880 users",
+        "20,000"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 9,
+        "lib_base_rag": 9,
+        "own_base_full": 21,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "86c75d2a9157cb601a49f8424fa1e6e90fcd724132490bbd": {
+      "document": "8f673b48b0058e265bda13f9c98850a581b541a1e33ab67f6dc42bdddf9c135d",
+      "answers": [
+        "Byte-Pair Encoding perplexity  (BPE PPL),\nBLEU-1,\nBLEU-4,\nROUGE-L,\npercentage of distinct unigram (D-1),\npercentage of distinct bigrams(D-2),\nuser matching accuracy(UMA),\nMean Reciprocal Rank(MRR)\nPairwise preference over baseline(PP)",
+        "BLEU-1/4 and ROUGE-L, likelihood of generated recipes using identical input specifications but conditioned on ten different user profiles, user matching accuracy (UMA), Mean Reciprocal Rank (MRR), neural scoring model from BIBREF33 to measure recipe-level coherence",
+        " Distinct-1/2, UMA = User Matching Accuracy, MRR\n= Mean Reciprocal Rank, PP = Pairwise preference over baseline (evaluated for 310 recipe pairs per model)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 64,
+        "own_base_rag": 64,
+        "ft_full": 24,
+        "ft_rag": 31
+      }
+    },
+    "b72f9154e71c03d0403e06e50063325961ea2ad27c245763": {
+      "document": "65e627b65613fcfeb217311fcc8d7c6590955feeafe4bc60fbe983e2d50c0d94",
+      "answers": [
+        "(1) the time the patient has been experiencing the symptom, (2) activities that trigger the symptom (to occur or worsen), (3) the extent of seriousness, (4) the frequency occurrence of the symptom, and (5) the location of symptom, No Answer",
+        "the time the patient has been experiencing the symptom, activities that trigger the symptom, the extent of seriousness, the frequency occurrence of the symptom, the location of symptom, 9 symptoms"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 61,
+        "own_base_full": 63,
+        "own_base_rag": 0,
+        "ft_full": 54,
+        "ft_rag": 29
+      }
+    },
+    "2ecd2808617740f222a4e2f3b2df546da046d876b1580952": {
+      "document": "2578f282dddc548e7c10b8469c508874912a2cfe0dd88b7295f05289147208b8",
+      "answers": [
+        "57,505 sentences",
+        "57,505 sentences"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 4,
+        "own_base_full": 0,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "11be2f14f540e957e9797cc962203b8186ca10561228f81f": {
+      "document": "67631a9f6fd1ea44c64cb611f6f31a9dd6e7f1f7f36d6ce53dfb272880db88ff",
+      "answers": [
+        "four machine translation tasks: German -> English, Japanese -> English, Romanian -> English, English -> German",
+        " four machine translation tasks, IWSLT 2017 German $\\rightarrow $ English BIBREF27, KFTT Japanese $\\rightarrow $ English BIBREF28, WMT 2016 Romanian $\\rightarrow $ English BIBREF29, WMT 2014 English $\\rightarrow $ German BIBREF30"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 52,
+        "lib_base_rag": 34,
+        "own_base_full": 52,
+        "own_base_rag": 55,
+        "ft_full": 4,
+        "ft_rag": 2
+      }
+    },
+    "bfc5d4d72997fdcc0107cd5cab9b9718777c43b86be45eb2": {
+      "document": "dc8134f13db23dcebed48e4bf814bc190f050a2a2bc2f6ef2c710afb13b077c5",
+      "answers": [
+        "5 percent points.",
+        "0.05 F1"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 11,
+        "ft_rag": 2
+      }
+    },
+    "65f7bdb541fd6f01fe866dcf694891f92533186085fcba20": {
+      "document": "41d322673a0acb7d55d86dc9ca5689eb80ce55ea4dd4e53ae3b47e934b293619",
+      "answers": [
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 26,
+        "lib_base_rag": 40,
+        "own_base_full": 26,
+        "own_base_rag": 0,
+        "ft_full": 11,
+        "ft_rag": 3
+      }
+    },
+    "091b4028a3b5e9d8248c58f17a62fd16c878da69693cfbfb": {
+      "document": "1d2699adbcc941fc6fd3d27246e6c2818d60ec53c12224ac2427fb15fee44682",
+      "answers": [
+        "No",
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 25,
+        "lib_base_rag": 1,
+        "own_base_full": 2,
+        "own_base_rag": 1,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "93004cdb0e6d24f5de0568ed952fd50655e42900dc9dbfdb": {
+      "document": "1200dfbaf212cc5b9f2feabc2e0f4d857b6cca56cbc761e5f0d2467fa3c67e5f",
+      "answers": [
+        "Nguni languages (zul, xho, nbl, ssw), Sotho languages (nso, sot, tsn)",
+        "The Nguni languages are similar to each other, The same is true of the Sotho languages"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 49,
+        "lib_base_rag": 49,
+        "own_base_full": 36,
+        "own_base_rag": 107,
+        "ft_full": 8,
+        "ft_rag": 8
+      }
+    },
+    "3598040772b4950e6241b50125f7ab7038a8149060e3c381": {
+      "document": "df748158dc995568c1f3ae46a3f5d041140346ee8b195cde83dceda049f126bd",
+      "answers": [
+        "Unidirectional LSTM networks with 2, 6, 7, 8, and  9 layers."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 5,
+        "ft_rag": 3
+      }
+    },
+    "ecf37304ab84334d46491b0bd3d8bdc7cda33d54a15870f0": {
+      "document": "9ac12bea5535cf82ead6d0777f15a9be1ed6db0caa48fb1abee00a0a48af5b0f",
+      "answers": [
+        "a sample of  29,794 wikipedia articles and 2,794 arXiv papers "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 9,
+        "own_base_full": 0,
+        "own_base_rag": 10,
+        "ft_full": 4,
+        "ft_rag": 4
+      }
+    },
+    "1a1daeb5809cde7c7131d972f42ee43654a378c78d5182c8": {
+      "document": "46654aec1f5d57ff65bb557b088e6b4a4d33cfd2aa0331bc9b68688ad1e5b769",
+      "answers": [
+        "50 human annotators ranked a random sample of 100 translations by Adequacy, Fluency and overall ranking on a 5-point scale.",
+        "adequacy, precision and ranking values"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 47,
+        "lib_base_rag": 34,
+        "own_base_full": 43,
+        "own_base_rag": 32,
+        "ft_full": 26,
+        "ft_rag": 27
+      }
+    },
+    "d1d93cefe6e2c643ecf128643f9362e3fa137ff54253a3ec": {
+      "document": "2772fa21db4322e80479b69c75b04a3ea00bcbde6851b7b72e90016dfae8f187",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 24,
+        "lib_base_rag": 11,
+        "own_base_full": 23,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "92da01e7242f30f5266e431b4269fee1b0ca5fcc23aee095": {
+      "document": "9d5b2acc8346d6e1f64cc3c76c1c46b2edad499c17909fa18f8c1a4c20b844d7",
+      "answers": [
+        "by training an autocomplete system on 500K randomly sampled sentences from Yelp reviews",
+        "efficiency of a communication scheme $(q_{\\alpha },p_{\\beta })$ by the retention rate of tokens, which is measured as the fraction of tokens that are kept in the keywords, accuracy of a scheme is measured as the fraction of sentences generated by greedily decoding the model that exactly matches the target sentence"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 46,
+        "lib_base_rag": 51,
+        "own_base_full": 41,
+        "own_base_rag": 0,
+        "ft_full": 26,
+        "ft_rag": 26
+      }
+    },
+    "b5f62b7acf975c5454df077adf727c1bcc62985be5e5a660": {
+      "document": "299b8384aae2a46b8d7fade601c281b58bd47fb1f75ce20bd04f4319b30a2690",
+      "answers": [
+        "Precision, Recall, F-measure, accuracy",
+        "Precision, Recall and F-measure"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 41,
+        "lib_base_rag": 31,
+        "own_base_full": 26,
+        "own_base_rag": 34,
+        "ft_full": 1,
+        "ft_rag": 9
+      }
+    },
+    "c92d96ed55bc5dcd92f963d3c5d26e52661b74e71090f24a": {
+      "document": "1a1ac0aba08ac80f31ff063766cd1b7b9f43563ae53f956f8c4c9d3f730d7664",
+      "answers": [
+        "Book, electronics, beauty, music, IMDB, Yelp, cell phone, baby, DVDs, kitchen",
+        "we use set 1 of the source domain as the only source with sentiment label information during training, and we evaluate the trained model on set 1 of the target domain, Book (BK), Electronics (E), Beauty (BT), and Music (M)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 44,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 27,
+        "ft_full": 6,
+        "ft_rag": 8
+      }
+    },
+    "eeab2b9167f294f68d3058752acc01e1145eb7d89437d5c4": {
+      "document": "49d0688adeda5c1aae7769b5fc8e13892285e93ff77472c926fdf9023f3d7cee",
+      "answers": [
+        "Variational LSTM, CharCNN, Pointer Sentinel-LSTM, RHN, NAS Cell, SRU, QRNN, RAN, 4-layer skip-connection LSTM, AWD-LSTM, Quantized LSTM"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 34,
+        "own_base_full": 0,
+        "own_base_rag": 32,
+        "ft_full": 2,
+        "ft_rag": 86
+      }
+    },
+    "d5280384a4496ef3358dc45dc0199b9198bd0d927be302ef": {
+      "document": "35f7937c146ca1b5467451ee49743d7dbb8b851ad152272fb4dce300c808c68e",
+      "answers": [
+        "Embedding Layer, Neural Network Layers, Loss Function, Metrics",
+        "Embedding Layer, Neural Network Layers, Loss Function, Metrics"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 66,
+        "lib_base_rag": 74,
+        "own_base_full": 73,
+        "own_base_rag": 68,
+        "ft_full": 14,
+        "ft_rag": 17
+      }
+    },
+    "0b90a0a4b2cdceda62a9e2b165f0cfa1a34d34d800a46086": {
+      "document": "9e6c641a6f617b6f5870971ef6b8a6feea12efde701ab97219d37c032c514fc4",
+      "answers": [
+        "the Carnegie Mellon Pronouncing Dictionary BIBREF12, the multilingual pronunciation corpus collected by deri2016grapheme , ranscriptions extracted from Wiktionary",
+        "multilingual pronunciation corpus collected by deri2016grapheme"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 60,
+        "lib_base_rag": 0,
+        "own_base_full": 48,
+        "own_base_rag": 52,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "c9d48df129798d2aed0161fa805a289e5f75306af3e22336": {
+      "document": "59fe5ecfd22e3284e2ba761601f14181cb7ce13896b113f2f865a3c84d96a4f8",
+      "answers": [
+        "varied from Maximum Entropy Classifiers (BIBREF4) to Support Vector Machines (BIBREF5,BIBREF6,BIBREF7,BIBREF8), Recursive Neural Networks (BIBREF9,BIBREF10), Convolutional Neural Networks (BIBREF11) and most recently transfer learning-based architectures like Bidirectional Encoder Representation from Transformers (BERT) (BIBREF12)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 4,
+        "ft_full": 23,
+        "ft_rag": 3
+      }
+    },
+    "443d051a54d96c296d9135dad3794d09f89ff91d6433d092": {
+      "document": "00f62da9de975807c7965df166252e9379e43758efa75ce21d62d3659e4e0e26",
+      "answers": [
+        "English\nFrench\nSpanish\nGerman\nGreek\nBulgarian\nRussian\nTurkish\nArabic\nVietnamese\nThai\nChinese\nHindi\nSwahili\nUrdu\nFinnish",
+        "English, Spanish, Finnish"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 14,
+        "lib_base_rag": 0,
+        "own_base_full": 52,
+        "own_base_rag": 0,
+        "ft_full": 5,
+        "ft_rag": 5
+      }
+    },
+    "c2df5ec4b6b7dd1c56e05d6b3c0e244d0c44d68f117caf0e": {
+      "document": "ba9d6840b42daf2af916944c1f8b6abcbe92c04b005dbcacf47ddd8817b49bf1",
+      "answers": [
+        "None"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 128,
+        "own_base_full": 0,
+        "own_base_rag": 25,
+        "ft_full": 14,
+        "ft_rag": 14
+      }
+    },
+    "e0a92574e7c31adb9146851dcc95729b585305d15cf491d4": {
+      "document": "ffd78bef3fabc7f5dd18831db20a54f416fcf86dc1c216ecb995e841d5d07640",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 23,
+        "lib_base_rag": 25,
+        "own_base_full": 23,
+        "own_base_rag": 23,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "f545e80cf01375e891406755e35019032cb4b7621338b707": {
+      "document": "d9719c78ae54c9ed0a4aa7f2a99f2857db807e8bdb8f6a30e25b8e8d4bfa2628",
+      "answers": [
+        "No",
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 46,
+        "own_base_full": 4,
+        "own_base_rag": 197,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "43ffd7775c3b4a541e227c120bffcc7c7b31fb184ba94d69": {
+      "document": "561459edd7a994bac55eacc14384f795fb416fc11c6c9cf65bfea2fda4518b78",
+      "answers": [
+        "using the Meaning Extraction Method",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 345,
+        "lib_base_rag": 50,
+        "own_base_full": 306,
+        "own_base_rag": 50,
+        "ft_full": 21,
+        "ft_rag": 14
+      }
+    },
+    "90b2dc5aba0e95b2f541da4efa36c414b93bb33d56f2c31e": {
+      "document": "f3033a0bc264a5d480e9787aa2e2dd32aca6384eba9a6e5bf4836f156cf2976b",
+      "answers": [
+        "claim, premise, backing, rebuttal, and refutation",
+        "claim, premise, backing, rebuttal, refutation"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 29,
+        "lib_base_rag": 0,
+        "own_base_full": 29,
+        "own_base_rag": 0,
+        "ft_full": 12,
+        "ft_rag": 13
+      }
+    },
+    "7e339da53449dbd58a1e815d55e440e712af6a1950f342b7": {
+      "document": "ae5c8ada4d5c1a1049ddae67b0874d79c2135f8109a11935a41c6f6b85c5aa39",
+      "answers": [
+        "Unanswerable",
+        "Answer with content missing: (Parent subsections) combine precisions for n-gram orders 1-4"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 696,
+        "lib_base_rag": 0,
+        "own_base_full": 123,
+        "own_base_rag": 3,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "a3aadf47eb153a70559416ba375c57883aec1538a2b17fb5": {
+      "document": "065acc445ab57c83f3c70a0ec363bd94add68f7f5aa6ec1b961289bc32b79a80",
+      "answers": [
+        "1,873 Twitter conversation threads, roughly 14k tweets",
+        "1,873 Twitter conversation threads, roughly 14k tweets"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 22,
+        "lib_base_rag": 21,
+        "own_base_full": 23,
+        "own_base_rag": 20,
+        "ft_full": 6,
+        "ft_rag": 6
+      }
+    },
+    "388c857ed1b4175e114a0ce9f3489766797a32cd183f10ff": {
+      "document": "d3ac91b457a20b96c61409bb192d21f4c5346bf726b0d24b3b0a4f237c3bb3b4",
+      "answers": [
+        "Chinese Mandarin, Welsh, English, Estonian, Finnish, French, Hebrew, Polish, Russian, Spanish, Kiswahili, Yue Chinese",
+        "Chinese Mandarin, Welsh, English, Estonian, Finnish, French, Hebrew, Polish, Russian, Spanish, Kiswahili, Yue Chinese"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 710,
+        "lib_base_rag": 203,
+        "own_base_full": 80,
+        "own_base_rag": 58,
+        "ft_full": 30,
+        "ft_rag": 39
+      }
+    },
+    "2589b46ee58a7600e17fa89a0d4fffd9a0faf1df49b3c035": {
+      "document": "3ed492ea59dd088504c027da5b531fbdc199bc789e7da6edf38f5d744374b365",
+      "answers": [
+        " `Conversations Gone Awry' dataset, subreddit ChangeMyView",
+        "An expanded version of the existing 'Conversations Gone Awry' dataset and the ChangeMyView dataset, a subreddit whose only annotation is whether the conversation required action by the Reddit moderators. "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 67,
+        "lib_base_rag": 36,
+        "own_base_full": 38,
+        "own_base_rag": 36,
+        "ft_full": 17,
+        "ft_rag": 22
+      }
+    },
+    "4c9552eec5c238657f8ed5237bf66067d3fdda2409a903b6": {
+      "document": "7ff6e3e4886e4448806ed3936af8134256c33cce78512cecb890c2502159622d",
+      "answers": [
+        "No",
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 4,
+        "own_base_full": 4,
+        "own_base_rag": 4,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "bee3efb92996570d990ab04bfdf054835ef720b9dd1c6f5a": {
+      "document": "b41a0ed6ba75547c8fc1949f5cc9a23387b3c67230d0c0754a0b00315c0d9741",
+      "answers": [
+        "Validated transcripts were sent to professional translators., various sanity checks to the translations,  sanity check the overlaps of train, development and test sets",
+        "computed sentence-level BLEU, We manually inspected examples where the source transcript was identical to the translation, measured the perplexity of the translations, computed the ratio of English characters in the translations, calculate similarity scores between transcripts and translations"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 60,
+        "lib_base_rag": 167,
+        "own_base_full": 41,
+        "own_base_rag": 130,
+        "ft_full": 40,
+        "ft_rag": 35
+      }
+    },
+    "7e2663bb13493e18205f6aab469fee8b2a9df281a0ba0e2a": {
+      "document": "26f13986c049c772e91731349bf8b554c0074e633bec40f9fc595d3561fb9b60",
+      "answers": [
+        "combines the information from these sources using a feed-forward neural model",
+        "encodes the information from audio and text sequences using dual RNNs and then combines the information from these sources using a feed-forward neural model"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 105,
+        "own_base_rag": 0,
+        "ft_full": 9,
+        "ft_rag": 9
+      }
+    },
+    "6b9d0c1e63714067fc0b54c024dc065e63f64cbaf44ab4d0": {
+      "document": "1499a1624a4f52a3ba09cc0d27d857c0254b49316cb332fa18a46e022b0ed127",
+      "answers": [
+        "For the WikiLarge dataset, the improvement over baseline NMT is 2.11 BLEU, 1.7 FKGL and 1.07 SARI.\nFor the WikiSmall dataset, the improvement over baseline NMT is  8.37 BLEU.",
+        "6.37 BLEU"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 20,
+        "ft_rag": 7
+      }
+    },
+    "ea58638e132307bb3f2c24abeb0e2d07eaf162e3e1d12b57": {
+      "document": "0effeaabad15bb87c82b76a47899b99ccd0bc0230b3d8013478b7731277b97b7",
+      "answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 3,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "51cd01004f7bc29798a9671b991c5223ada1d40ccb8141e0": {
+      "document": "4ba1808cd160ee0d9def7a11cf1cb6199e40f64d53e815309d6651fd952beb94",
+      "answers": [
+        "Viral tweets are the ones that are retweeted more than 1000 times",
+        "those that contain a high number of retweets"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 25,
+        "lib_base_rag": 21,
+        "own_base_full": 20,
+        "own_base_rag": 21,
+        "ft_full": 16,
+        "ft_rag": 16
+      }
+    },
+    "3dd2d62c046f3b559c34003f570ed35211000500b8f0145f": {
+      "document": "484d15c0b885089b898a174afd7f45bb76b54ea5b003d671d35e0f762875e0e4",
+      "answers": [
+        "BERT"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "d230ce079b2e4ecf5d9a987fb750dcbc319a537bdcfcc3d4": {
+      "document": "973d0855c09618996a634868d50f417ccffec9552598415ff1e7f74cd14a8135",
+      "answers": [
+        "Android application"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 22,
+        "lib_base_rag": 28,
+        "own_base_full": 26,
+        "own_base_rag": 20,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "89a4fd3fce6114c3401790c6f9b5243fda094597657f348a": {
+      "document": "37b469fecf371cfcee61d7a24fdaca46dbcc80859fdfc55d8d85cada008690d2",
+      "answers": [
+        "Logistic Regression, neural networks"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 43,
+        "own_base_rag": 0,
+        "ft_full": 33,
+        "ft_rag": 33
+      }
+    },
+    "9c46084d667b60a92a3cebfb8fa56436fa1497668ce2af56": {
+      "document": "1d2699adbcc941fc6fd3d27246e6c2818d60ec53c12224ac2427fb15fee44682",
+      "answers": [
+        "Social Honeypot dataset (public) and Weibo dataset (self-collected); yes",
+        "Social Honeypot, which is not of high quality"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 43,
+        "own_base_rag": 54,
+        "ft_full": 6,
+        "ft_rag": 3
+      }
+    },
+    "f755dcbd288905ec07a63f18ddee7ed22103c45e887a091e": {
+      "document": "e47bea5ef936998e64f0160ac45a8d30d471ed1a54e05d6ff72a90b96f4f2e0a",
+      "answers": [
+        "LSTM",
+        "LSTM"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 29,
+        "lib_base_rag": 31,
+        "own_base_full": 22,
+        "own_base_rag": 22,
+        "ft_full": 4,
+        "ft_rag": 4
+      }
+    },
+    "db4afd55783aaf6d069c5228152492cf0804e9cf310cb238": {
+      "document": "c21b83bb359fc7dfed8eb94716974d6b6c0ab6f746221ee35714838688c2eca5",
+      "answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 3,
+        "lib_base_rag": 3,
+        "own_base_full": 3,
+        "own_base_rag": 4,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "d25cf05e9fda9bdadb01c26a57122079766a565269fac749": {
+      "document": "484d15c0b885089b898a174afd7f45bb76b54ea5b003d671d35e0f762875e0e4",
+      "answers": [
+        "For SLC task, the \"ltuorp\" team  has the best performing  model (0.6323/0.6028/0.6649 for F1/P/R  respectively) and for FLC task the \"newspeak\" team  has the best performing  model (0.2488/0.2863/0.2201 for F1/P/R respectively)."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "f55efaaee938369fc4be8a430e531c164168be643b3cfe57": {
+      "document": "7683714da7a1bc48d6f6ec306dc65e5b31dad6ce24f8026867f24a0e5978d1e1",
+      "answers": [
+        "pivot-based translation relying on a helping language BIBREF10, nduction of phrase tables from monolingual data BIBREF14 , attentional RNN-based model (RNMT) BIBREF2, Transformer model BIBREF18, bi-directional model BIBREF11, multi-to-multi (M2M) model BIBREF8, back-translation BIBREF17",
+        "M2M Transformer"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 17,
+        "own_base_rag": 0,
+        "ft_full": 73,
+        "ft_rag": 15
+      }
+    },
+    "6ceab4edd1d0e37d217958e7e962697124ccb6a4f449f4af": {
+      "document": "c87fcae9f22ef7a1cd5b4acf598f1cbe0b8887fcd8e6aeb63c31c06845601ee6",
+      "answers": [
+        "0.7033",
+        "0.7033"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 4
+      }
+    },
+    "710f7452388fe5d22e2329697dbc4fa17d2c9a53daedafa6": {
+      "document": "828e1927cf0926ce11a4876540892f7ca381fc67aaa228aaff0baa47e1b34644",
+      "answers": [
+        "Skip–gram, CBOW",
+        "integrated vector-res, vector-faith, Skip–gram, CBOW"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 30,
+        "own_base_rag": 40,
+        "ft_full": 3,
+        "ft_rag": 4
+      }
+    },
+    "d7fcca67f5487a55282f8217e4f05bc54ee67e2ddb578e73": {
+      "document": "b1a7f83050f7b33dedccbbc2875d6413f0c64d7ed832ee7f5b0cf2f7cd10286e",
+      "answers": [
+        "Unanswerable",
+        "CFILT-preorder system"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 37,
+        "lib_base_rag": 0,
+        "own_base_full": 52,
+        "own_base_rag": 29,
+        "ft_full": 4,
+        "ft_rag": 46
+      }
+    },
+    "901f735b1582acacb606002ab77c6c7a3fe6017d38349aa2": {
+      "document": "af9cda93774cc07d6f9d89a60d900eca52091753ff23af05ae25248fb504b05f",
+      "answers": [
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 27,
+        "lib_base_rag": 12,
+        "own_base_full": 31,
+        "own_base_rag": 1,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "17a2b96e126ab914e1179b4794d18513627ade82d5c35554": {
+      "document": "f7798d92261fd62104b13b4009ab76b23cff2e7bb87869c0554bf7a2748c20b8",
+      "answers": [
+        "Individuals with legal training",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 12,
+        "lib_base_rag": 4,
+        "own_base_full": 13,
+        "own_base_rag": 11,
+        "ft_full": 6,
+        "ft_rag": 6
+      }
+    },
+    "6eec5b0ef38f64f6a545677f730b4ea1c980db6d380de966": {
+      "document": "9fec1055f0d87e8dc0874e48afdf8d7f2e9b0078dc63df80b28b20c31637e573",
+      "answers": [
+        "generating a poem from images we use an existing actor-critic architecture, various types of sequence to sequence models"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 16,
+        "ft_rag": 3
+      }
+    },
+    "d696cd0b146419d53d72071d8b8949fc562ea4addb87eb96": {
+      "document": "89376fc48caf741a72bd103e4bc51d59ebe200284b743475e0c5c9c0a39b52b5",
+      "answers": [
+        "Transformer over BERT (ToBERT)",
+        "The transformer layer"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 44,
+        "lib_base_rag": 29,
+        "own_base_full": 72,
+        "own_base_rag": 121,
+        "ft_full": 3,
+        "ft_rag": 5
+      }
+    },
+    "04174ea6c9849bfa946452cdbc20fc0c4ff9d27596099dcc": {
+      "document": "59f84d4deb6ff55369d05faf708df33ad73b2881dd3a7ba137ee9162ac196bb9",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 2,
+        "lib_base_rag": 1,
+        "own_base_full": 2,
+        "own_base_rag": 1,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "b805e336d2e8cce895100cfde3a536e632ddd5296ddece21": {
+      "document": "b1a5c5c0156828adebab84fdb4cce924e2901fa77e655bcc83f6f17885497e2c",
+      "answers": [
+        "personal attack, racism, and sexism",
+        "racism, sexism, personal attack, not specifically about any single topic"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 20,
+        "lib_base_rag": 11,
+        "own_base_full": 14,
+        "own_base_rag": 11,
+        "ft_full": 8,
+        "ft_rag": 8
+      }
+    },
+    "06baf6c4ae0f97a3131aa06bfa2b4878bd99ef96659cbf9c": {
+      "document": "4d51770225494e026272c6f075cb5f28df54fad4621ba0e051805815e1defe51",
+      "answers": [
+        "They use two independent convolutional and max-pooling layers on (1) a combination of the left context, the left entity and the middle context; and (2) a combination of the middle context, the right entity and the right context. They concatenated the two results after pooling to get the new context representation."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 46,
+        "lib_base_rag": 51,
+        "own_base_full": 48,
+        "own_base_rag": 70,
+        "ft_full": 44,
+        "ft_rag": 39
+      }
+    },
+    "ac6538e9c173ba7b453d6bf62480d56eb3761b5f6f73c328": {
+      "document": "e482d0865ba305eaed1a73db2d79d972df65a76e30976386cf720ff2190ea7bf",
+      "answers": [
+        "OurNepali contains 3 different types of entities, ILPRL contains 4 different types of entities",
+        "three"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 33,
+        "lib_base_rag": 17,
+        "own_base_full": 29,
+        "own_base_rag": 17,
+        "ft_full": 18,
+        "ft_rag": 14
+      }
+    },
+    "8f650cd8021e553a4106d292af9908f29595f88fc39385b2": {
+      "document": "2578f282dddc548e7c10b8469c508874912a2cfe0dd88b7295f05289147208b8",
+      "answers": [
+        "improvement when the difficult subset with expert annotations is mixed with the remaining crowd annotation is 3.5 F1 score, much larger than when a random set of expert annotations are added"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 4,
+        "own_base_full": 319,
+        "own_base_rag": 29,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "07484380079dcec47eb573ab62eaff39a1a44b32006ec74e": {
+      "document": "17da848299284ab17e20a86e3c4e5e5933cdc0f11545427fdb2b156140b1bdb5",
+      "answers": [
+        "Women represent 33.16% of the speakers"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 73,
+        "lib_base_rag": 64,
+        "own_base_full": 0,
+        "own_base_rag": 54,
+        "ft_full": 61,
+        "ft_rag": 61
+      }
+    },
+    "65e11f98300887fc3b0d3912db406f8d8825d3f61c7a12a2": {
+      "document": "edf1c55a412cc30cbbde1c636bdac8679f0dc250adb12fe9153faeb4a5545f80",
+      "answers": [
+        "the English-German dataset"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 23,
+        "lib_base_rag": 15,
+        "own_base_full": 31,
+        "own_base_rag": 26,
+        "ft_full": 4,
+        "ft_rag": 4
+      }
+    },
+    "4f6f6dfa672ed697a94d1d1ee528e50645f01f568707b0b5": {
+      "document": "964d476624da8b128caa47d71c9c02eb14daae7f3eded545935312e44377ae12",
+      "answers": [
+        "Baseline models are:\n- Chen et al., 2015a\n- Chen et al., 2015b\n- Liu et al., 2016\n- Cai and Zhao, 2016\n- Cai et al., 2017\n- Zhou et al., 2017\n- Ma et al., 2018\n- Wang et al., 2019"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 0,
+        "ft_full": 4,
+        "ft_rag": 2048
+      }
+    },
+    "4a244628cbffa02d2240d412aeeed45c53fec95e66595a00": {
+      "document": "cad6176f1f386c66cb1e7fa892b088d89ecd9030bbcdb2c54b18015487c70061",
+      "answers": [
+        "probabilistic model",
+        "Logistic Regression, Multilayer Perceptron"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 41,
+        "lib_base_rag": 0,
+        "own_base_full": 36,
+        "own_base_rag": 0,
+        "ft_full": 16,
+        "ft_rag": 3
+      }
+    },
+    "4f1d5a7b6c42269c845959f8a8d7ef95cb7e0c122c9a721c": {
+      "document": "aabe69dda92df079be41d104d814b4427ef788f48dcf402769aa051a3734af25",
+      "answers": [
+        "BIBREF17, BIBREF18, TensiStrength BIBREF13, TwitterNLP BIBREF6, BIBREF19, CogComp-NLP BIBREF20, Stanford NLP NER BIBREF21",
+        "BIBREF23, BIBREF17, BIBREF18, BIBREF19, BIBREF24, BIBREF25, BIBREF26"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 72,
+        "own_base_rag": 0,
+        "ft_full": 26,
+        "ft_rag": 21
+      }
+    },
+    "5f7af98db66df4388108e26cde4781423ca2580bb48de4fa": {
+      "document": "82f3470f946719279d846f1a408bffb7f4166ee27131441b8542717e9e51b992",
+      "answers": [
+        "SQuAD",
+        "SQuAD"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 28,
+        "lib_base_rag": 29,
+        "own_base_full": 32,
+        "own_base_rag": 32,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "a80067307d72e349f14a1f6765d914acf0b43764afe77ab7": {
+      "document": "7e6f6262aadebe84b178a789f7a967723a626d6729dd1e8e2206c89fda2276c1",
+      "answers": [
+        "BOW-Tags, BOW-KL(Tags), BOW-All, GloVe"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 56,
+        "lib_base_rag": 82,
+        "own_base_full": 65,
+        "own_base_rag": 82,
+        "ft_full": 54,
+        "ft_rag": 38
+      }
+    },
+    "f3aba3579b9e3373ce708f10b33510d6a198c3bae58c5ad7": {
+      "document": "08d3554e91409632a7c128b2540e742a0334ee61f5281cc699acd05fa7d4e9f3",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 2,
+        "lib_base_rag": 1,
+        "own_base_full": 27,
+        "own_base_rag": 6,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "466bd29bcab1cdfdef327777808236bd2677e2a54414a32a": {
+      "document": "89376fc48caf741a72bd103e4bc51d59ebe200284b743475e0c5c9c0a39b52b5",
+      "answers": [
+        "CSAT dataset, 20 newsgroups, Fisher Phase 1 corpus",
+        "CSAT dataset , 20 newsgroups, Fisher Phase 1 corpus"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 33,
+        "lib_base_rag": 27,
+        "own_base_full": 20,
+        "own_base_rag": 45,
+        "ft_full": 14,
+        "ft_rag": 14
+      }
+    },
+    "e7efd3969adf95459805233e580d6e0c7539a4de09b4441e": {
+      "document": "9a6b2c2de390650090a01c03c01434d1e35cf87c0ded1cba14557e84ff4b85e4",
+      "answers": [
+        "the IMDb movie review dataset BIBREF17",
+        "IMDb movie review"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 25,
+        "lib_base_rag": 29,
+        "own_base_full": 8,
+        "own_base_rag": 45,
+        "ft_full": 5,
+        "ft_rag": 5
+      }
+    },
+    "6a78dbe4f8e30d35c13ea1f80e52df286f9e1f664f9c3d98": {
+      "document": "54fd39740fc505069bc130a173c40f13b8a09cf29b9e1680b5b28b7e76a0b8fc",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 42,
+        "lib_base_rag": 45,
+        "own_base_full": 92,
+        "own_base_rag": 46,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "188fe9331293312465b4564e11ab36dfbcb37191e62a969c": {
+      "document": "aabe69dda92df079be41d104d814b4427ef788f48dcf402769aa051a3734af25",
+      "answers": [
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 24,
+        "lib_base_rag": 8,
+        "own_base_full": 2,
+        "own_base_rag": 2,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "0e83a6f7ee840931e1851402cc87bd34f52fe8bfa4dc1cab": {
+      "document": "5fe8bb792448b7c8122d43fb8930c02a219e290691b41202d50458789916d7be",
+      "answers": [
+        "The neural projector must be invertible.",
+        "we constrain our neural projector with two requirements: (1) INLINEFORM0 and (2) INLINEFORM1 exists"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 32,
+        "lib_base_rag": 0,
+        "own_base_full": 39,
+        "own_base_rag": 0,
+        "ft_full": 16,
+        "ft_rag": 12
+      }
+    },
+    "894a0e08b526f2093c854d91c680190c898ae6acbc1ba131": {
+      "document": "1b3ecc85293454ed3b8e1d98977820282d31940306b20a816030d376eaf02955",
+      "answers": [
+        "The resulting taxonomy of the framework is shown in Figure FIGREF10",
+        "FIGREF10"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 133,
+        "lib_base_rag": 185,
+        "own_base_full": 170,
+        "own_base_rag": 126,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "0ce1ee7ab0f1557704a9d7f937e6f5182c665687a3e2b0d9": {
+      "document": "1499a1624a4f52a3ba09cc0d27d857c0254b49316cb332fa18a46e022b0ed127",
+      "answers": [
+        "training set has 89,042 sentence pairs, and the test set has 100 pairs, training set contains 296,402, 2,000 for development and 359 for testing",
+        "WikiSmall  89 142 sentence pair and  WikiLarge 298 761 sentence pairs. "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 44,
+        "lib_base_rag": 0,
+        "own_base_full": 38,
+        "own_base_rag": 0,
+        "ft_full": 20,
+        "ft_rag": 12
+      }
+    },
+    "ecb62b0ffa918a2faef02edcbcab0090da78c2c6e92612d1": {
+      "document": "2cd25be0de1c6268c2e08ffc349de744fd71e8df7bfe0cb433507a31d65b8556",
+      "answers": [
+        "Vanilla ST baseline, encoder pre-training, in which the ST encoder is initialized from an ASR model, decoder pre-training, in which the ST decoder is initialized from an MT model, encoder-decoder pre-training, where both the encoder and decoder are pre-trained, many-to-many multi-task model where the encoders and decoders are derived from pre-trained ASR and MT models, Triangle+pre-train: BIBREF18 DBLP:conf/naacl/AnastasopoulosC18 proposed a triangle multi-task strategy for speech translation",
+        "Vanilla ST baseline, Pre-training baselines, Multi-task baselines, Many-to-many+pre-training, Triangle+pre-train",
+        "Vanilla ST baseline: The vanilla ST BIBREF9 has only a speech encoder and a decoder. It is trained from scratch on the ST-TED corpus.\n\nPre-training baselines: We conduct three pre-training baseline experiments: 1) encoder pre-training, in which the ST encoder is initialized from an ASR model; 2) decoder pre-training, in which the ST decoder is initialized from an MT model; and 3) encoder-decoder pre-training, where both the encoder and decoder are pre-trained. The ASR model has the same architecture with vanilla ST model, trained on the mixture of ST-TED and TED-LIUM2 corpus. The MT model has a text encoder and decoder with the same architecture of which in TCEN. It is first trained on WMT data (out-of-domain) and then fine-tuned on in-domain data.\n\nMulti-task baselines: We also conduct three multi-task baseline experiments including one-to-many setting, many-to-one setting, and many-to-many setting. In the first two settings, we train the model with $\\alpha _{st}=0.75$ while $\\alpha _{asr}=0.25$ or $\\alpha _{mt}=0.25$. For many-to-many setting, we use $\\alpha _{st}=0.6, \\alpha _{asr}=0.2$ and $\\alpha _{mt}=0.2$.. For MT task, we use only in-domain data.\n\nMany-to-many+pre-training: We train a many-to-many multi-task model where the encoders and decoders are derived from pre-trained ASR and MT models. "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 75,
+        "lib_base_rag": 83,
+        "own_base_full": 95,
+        "own_base_rag": 91,
+        "ft_full": 41,
+        "ft_rag": 27
+      }
+    },
+    "03ac54754b9162f6632212ca481920db17fc953e73af3a1f": {
+      "document": "85e36e0d15512984c03ccadc15ac60e5da3284a2a811e985f1faafc0900cf165",
+      "answers": [
+        "Unanswerable",
+        "English"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 54,
+        "lib_base_rag": 0,
+        "own_base_full": 375,
+        "own_base_rag": 9,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "32e71ab83380bf828bc42ff6e76f4e8ae42d356a6988a79c": {
+      "document": "8ffb1640814f38fd28643f678c452577a3e3577fd8ed01bc8e81bd6930f1d5ab",
+      "answers": [
+        "linear SVM, bidirectional Long Short-Term-Memory (BiLSTM), Convolutional Neural Network (CNN)",
+        "linear SVM, bidirectional Long Short-Term-Memory (BiLSTM), Convolutional Neural Network (CNN)",
+        "linear SVM trained on word unigrams,  bidirectional Long Short-Term-Memory (BiLSTM),  Convolutional Neural Network (CNN) "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 30,
+        "lib_base_rag": 30,
+        "own_base_full": 39,
+        "own_base_rag": 25,
+        "ft_full": 9,
+        "ft_rag": 9
+      }
+    },
+    "37f06d3a413beef1661730ae1049e7adccd6308032ae1fc5": {
+      "document": "c80e6ea2a8791382763603e4bebf2f505c20c72902dfe037d5594021bc540bcc",
+      "answers": [
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 3,
+        "lib_base_rag": 3,
+        "own_base_full": 4,
+        "own_base_rag": 3,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "d17f6335089f3dd922f3d5400e3fc2ad1ca15202f4ac6467": {
+      "document": "65e68a19e9e6fdea15d7a7b83f5ebf88cf25d58b1e2c55483669fa0806d104d1",
+      "answers": [
+        "Pretrained word embeddings  were not used",
+        "GloVe, Edinburgh embeddings BIBREF14, Emoji embeddings BIBREF16"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 28,
+        "lib_base_rag": 29,
+        "own_base_full": 29,
+        "own_base_rag": 27,
+        "ft_full": 9,
+        "ft_rag": 9
+      }
+    },
+    "d3dac3676da5685f20bae39814f760368752f5bd8db93500": {
+      "document": "8f673b48b0058e265bda13f9c98850a581b541a1e33ab67f6dc42bdddf9c135d",
+      "answers": [
+        "average recipe-level coherence scores of 1.78-1.82, human evaluators preferred personalized model outputs to baseline 63% of the time"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 55,
+        "lib_base_rag": 67,
+        "own_base_full": 81,
+        "own_base_rag": 52,
+        "ft_full": 24,
+        "ft_rag": 3
+      }
+    },
+    "4eb3ad14a5fbb16b03f54ef42febd2f167f8b2a9f5a26343": {
+      "document": "9bbabd24a8439aaea69e00c1a9d6d68e70a4a4dc90d8c63e69bcd733d3664777",
+      "answers": [
+        "irony accuracy, sentiment preservation",
+        " irony accuracy and sentiment preservation"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 22,
+        "own_base_full": 33,
+        "own_base_rag": 21,
+        "ft_full": 9,
+        "ft_rag": 9
+      }
+    },
+    "3b83a9c5c4dc7fa170724ce8378a276b8cbef90a62b13603": {
+      "document": "9fec1055f0d87e8dc0874e48afdf8d7f2e9b0078dc63df80b28b20c31637e573",
+      "answers": [
+        "Since we do not have an end-to-end dataset, the generated English poem may not work well with Shakespeare style transfer",
+        "we do not have an end-to-end dataset, the generated English poem may not work well with Shakespeare style transfer as shown in Figure FIGREF12 for \"Starry Night\" with a low average content score"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 48,
+        "lib_base_rag": 53,
+        "own_base_full": 50,
+        "own_base_rag": 54,
+        "ft_full": 3,
+        "ft_rag": 62
+      }
+    },
+    "88d89e5b02c860bd1fdac17796e2b6048a6d2b86950c4c12": {
+      "document": "5bd4f773836dc599be000ef2fdee880c32c7351828a8f7bf5c55b01d4bdbdd4a",
+      "answers": [
+        "Affective Text, Fairy Tales, ISEAR",
+        " Affective Text dataset, Fairy Tales dataset, ISEAR dataset"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 27,
+        "lib_base_rag": 30,
+        "own_base_full": 19,
+        "own_base_rag": 30,
+        "ft_full": 13,
+        "ft_rag": 10
+      }
+    },
+    "5663b4bd81cbb6b052e49e8df64f91f4fa3146f4067b2f94": {
+      "document": "4ba1808cd160ee0d9def7a11cf1cb6199e40f64d53e815309d6651fd952beb94",
+      "answers": [
+        "Distributions of Followers, Friends and URLs are significantly different between the set of tweets containing fake news and those non containing them, but for Favourites, Mentions, Media, Retweets and Hashtags they are not significantly different"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 49,
+        "lib_base_rag": 0,
+        "own_base_full": 61,
+        "own_base_rag": 0,
+        "ft_full": 5,
+        "ft_rag": 3
+      }
+    },
+    "3278efeb1fb7f569dfd6ef8627cdefb5955b93b612fe2902": {
+      "document": "0c1be0a4bce3ab32e3fc2c6ff239397d82513bfaa0b4f68d2e123765ac907401",
+      "answers": [
+        "1,268 randomly selected tweets in the Stanford Sentiment Analysis Dataset BIBREF36, all 12,594 unique English hashtags and their associated tweets from the same Stanford dataset",
+        "Stanford Sentiment Analysis Dataset BIBREF36"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 530,
+        "lib_base_rag": 117,
+        "own_base_full": 46,
+        "own_base_rag": 57,
+        "ft_full": 4,
+        "ft_rag": 4
+      }
+    },
+    "06feabc1e5ca23dbfd79cbb2ea42b436c85bf6ac6a8d4b14": {
+      "document": "973d0855c09618996a634868d50f417ccffec9552598415ff1e7f74cd14a8135",
+      "answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 3,
+        "own_base_full": 4,
+        "own_base_rag": 17,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "26eccf323630722b689e91abd27fbbae0da4097e74865c33": {
+      "document": "a1b11d6e5ae7345ca77cd55f7cb019809d553708775f1f4adf8c2fe8394a222b",
+      "answers": [
+        "Word vectors, usually in the context of others within the same class"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 37,
+        "lib_base_rag": 33,
+        "own_base_full": 39,
+        "own_base_rag": 36,
+        "ft_full": 5,
+        "ft_rag": 5
+      }
+    },
+    "8861331a4438449d0fd62132eff72f24413fab1daf990780": {
+      "document": "7fd854666c9cb5da39607f85cd14bc2858476b05f03f93737d5e1c32978d6f09",
+      "answers": [
+        "For Article-Entity placement, they consider two baselines: the first one using only salience-based features, and the second baseline checks if the entity appears in the title of the article. \n\nFor Article-Section Placement, they consider two baselines: the first picks the section with the highest lexical similarity to the article, and the second one picks the most frequent section.",
+        "B1. The first baseline uses only the salience-based features by Dunietz and Gillick BIBREF11 ., B2. The second baseline assigns the value relevant to a pair INLINEFORM0 , if and only if INLINEFORM1 appears in the title of INLINEFORM2 .\n\n, S1: Pick the section from template INLINEFORM0 with the highest lexical similarity to INLINEFORM1 : S1 INLINEFORM2, S2: Place the news into the most frequent section in INLINEFORM0"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 12,
+        "ft_rag": 2
+      }
+    },
+    "3bb91d7f22ae15ff9fc6475233052ad0981ad7e812f7eaa7": {
+      "document": "0cc8f73bdbf9b91d943f36b3c59551c0a194bcfe10bb303e11356a4e8d7969c3",
+      "answers": [
+        "Yes",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 3,
+        "lib_base_rag": 3,
+        "own_base_full": 4,
+        "own_base_rag": 3,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "e73ea6012e4dfc66d353142915ef35e7ea2c315e1566adfe": {
+      "document": "b41a0ed6ba75547c8fc1949f5cc9a23387b3c67230d0c0754a0b00315c0d9741",
+      "answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "981e544c9c90888f266707622e41e2c06b1b9b8ce6af525f": {
+      "document": "e4e7543717ac090aec090a04fc8c2c183032731eda55024642b37669cf78df4a",
+      "answers": [
+        " high-quality datasets  from SemEval-2016 “Sentiment Analysis in Twitter” task",
+        " SemEval-2016 “Sentiment Analysis in Twitter”"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 23,
+        "lib_base_rag": 36,
+        "own_base_full": 23,
+        "own_base_rag": 36,
+        "ft_full": 8,
+        "ft_rag": 8
+      }
+    },
+    "168484fbdc83fc2e0c374e1d92ed08edca0c33669cd88a33": {
+      "document": "0cc8f73bdbf9b91d943f36b3c59551c0a194bcfe10bb303e11356a4e8d7969c3",
+      "answers": [
+        "small BERT",
+        "small BERT"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 29,
+        "lib_base_rag": 23,
+        "own_base_full": 23,
+        "own_base_rag": 21,
+        "ft_full": 3,
+        "ft_rag": 1
+      }
+    },
+    "a65a814bec0bd2085660d75fc5eeb39935a7cea44abab2b1": {
+      "document": "21371768afd52107ed81a3fb1dc52ea59e9afae72dc23082f88ccf54c350386d",
+      "answers": [
+        "No",
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 1,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "df3b5e07ec132472a8fc5b7f30b6ce3d942c8488a3d8ff7c": {
+      "document": "3a7703dd4995bf7cb30f6f426dadd5b0f2cbb0e153dfab559382c98694c77277",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 2,
+        "lib_base_rag": 0,
+        "own_base_full": 3,
+        "own_base_rag": 4,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "f4aa62dcbb2bac20bc9ef1361ad811d6822f66df83f0930d": {
+      "document": "5bd4f773836dc599be000ef2fdee880c32c7351828a8f7bf5c55b01d4bdbdd4a",
+      "answers": [
+        "Answer with content missing: (Table 3) Best author's model B-M average micro f-score is 0.409, 0.459, 0.411 on Affective, Fairy Tales and ISEAR datasets respectively. "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 40,
+        "lib_base_rag": 0,
+        "own_base_full": 40,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "c276162e5903240b254238163922fb0ef59df8b8c706790f": {
+      "document": "4a189ff9c9480a6aefe4ab36e2bfe7009cb2e2b1a6d938f640002e9e3c587ec4",
+      "answers": [
+        "A new tagging scheme that tags the words before and after the pun as well as the pun words.",
+        "a new tagging scheme consisting of three tags, namely { INLINEFORM0 }"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 99,
+        "lib_base_rag": 40,
+        "own_base_full": 100,
+        "own_base_rag": 137,
+        "ft_full": 22,
+        "ft_rag": 2
+      }
+    },
+    "b69e327bf637183397c7d975df8e1c45fa1ad9866b71e6d1": {
+      "document": "b41a0ed6ba75547c8fc1949f5cc9a23387b3c67230d0c0754a0b00315c0d9741",
+      "answers": [
+        "No",
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 59,
+        "lib_base_rag": 16,
+        "own_base_full": 609,
+        "own_base_rag": 277,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "6f949074854fa472b5be66cc1c3cf9d2c3dfe301bd437515": {
+      "document": "6429ddeb179844beb0b16c42a963103f82d33d798d8e8b1220627967f57eb4bf",
+      "answers": [
+        "ability to accurately classify texts even when the amount of prior knowledge for different classes is unbalanced, and when the class distribution of the dataset is unbalanced",
+        "Low sensitivity to bias in prior knowledge"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 39,
+        "lib_base_rag": 34,
+        "own_base_full": 41,
+        "own_base_rag": 54,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "c509e3bda123ac08967781ad78a55a157b876e9d0aa97adc": {
+      "document": "f5b05f655f3cfb57c8f0bc071aca8bd9bdbd48f54e299d4a7610cd321a6b60f6",
+      "answers": [
+        "GloVe, BERT, Universal Sentence Encoder, TF-IDF, InferSent",
+        "Avg. GloVe embeddings, Avg. fast-text embeddings, Avg. BERT embeddings, BERT CLS-vector, InferSent - GloVe and Universal Sentence Encoder."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 60,
+        "own_base_full": 51,
+        "own_base_rag": 123,
+        "ft_full": 22,
+        "ft_rag": 18
+      }
+    },
+    "76f663a13234c9da9f1d78c72b52d73ab37da0977e0001d8": {
+      "document": "5724368043143d51f10254b9efc23d824840c3605c32f9c85bacfa4c4ca5faa4",
+      "answers": [
+        "English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively, Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively",
+        "For English datasets including CoNLL2003 and OntoNotes5.0, our proposed method outperforms BERT-MRCBIBREF38 by +0.29 and +0.96 respectively., huge performance boosts on Chinese datasets, achieving F1 improvements by +0.97 and +2.36 on MSRA and OntoNotes4.0, respectively"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 65,
+        "lib_base_rag": 0,
+        "own_base_full": 62,
+        "own_base_rag": 66,
+        "ft_full": 41,
+        "ft_rag": 9
+      }
+    },
+    "e57ea6390f796b88ab34da666c6576609db900eb9d0d9b24": {
+      "document": "c51c7ae22cf7ea67f1fcdc7a0c5a41299702b7a000150fb1f2cae04a6a8ab860",
+      "answers": [
+        "Task 1: Quora Duplicate Question Pair Detection, Task 2: Ranking questions",
+        "Quora Duplicate Question Pair Detection, Ranking questions in Bing's People Also Ask"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 31,
+        "lib_base_rag": 0,
+        "own_base_full": 24,
+        "own_base_rag": 0,
+        "ft_full": 17,
+        "ft_rag": 7
+      }
+    },
+    "debdd11c3c5802df0fbef5055ef8d57888c833e2a230e0b9": {
+      "document": "62fe8b1697f5057984c699b943cea7d84838bde0085c91ba556c1267c9c493b6",
+      "answers": [
+        "Various tree structured neural networks including variants of Tree-LSTM, Tree-based CNN, RNTN, and non-tree models including variants of LSTMs, CNNs, residual, and self-attention based networks",
+        "Sentence classification baselines: RNTN (Socher et al. 2013), AdaMC-RNTN (Dong et al. 2014), TE-RNTN (Qian et al. 2015), TBCNN (Mou et al. 2015), Tree-LSTM (Tai, Socher, and Manning 2015), AdaHT-LSTM-CM (Liu, Qiu, and Huang 2017), DC-TreeLSTM (Liu, Qiu, and Huang 2017), TE-LSTM (Huang, Qian, and Zhu 2017), BiConTree (Teng and Zhang 2017), Gumbel Tree-LSTM (Choi, Yoo, and Lee 2018), TreeNet (Cheng et al. 2018), CNN (Kim 2014), AdaSent (Zhao, Lu, and Poupart 2015), LSTM-CNN (Zhou et al. 2016), byte-mLSTM (Radford, Jozefowicz, and Sutskever 2017), BCN + Char + CoVe (McCann et al. 2017), BCN + Char + ELMo (Peters et al. 2018). \nStanford Natural Language Inference baselines: Latent Syntax Tree-LSTM (Yogatama et al. 2017), Tree-based CNN (Mou et al. 2016), Gumbel Tree-LSTM (Choi, Yoo, and Lee 2018), NSE (Munkhdalai and Yu 2017), Reinforced Self- Attention Network (Shen et al. 2018), Residual stacked encoders: (Nie and Bansal 2017), BiLSTM with generalized pooling (Chen, Ling, and Zhu 2018)."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 107,
+        "own_base_full": 0,
+        "own_base_rag": 82,
+        "ft_full": 41,
+        "ft_rag": 2048
+      }
+    },
+    "f028740d1aa46f5337578cc37bb55f6c8ac0864856b26096": {
+      "document": "abe843b44110370996435937c7d765aa7462fa0387d7716e47acdccedd9fe462",
+      "answers": [
+        "answer questions by obtaining information from KB tuples ",
+        "hierarchical matching between questions and relations with residual learning"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 44,
+        "lib_base_rag": 36,
+        "own_base_full": 38,
+        "own_base_rag": 45,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "78ec3790de7582388e6f9f2e428ddd2f6cccef851a8fcd57": {
+      "document": "8f673b48b0058e265bda13f9c98850a581b541a1e33ab67f6dc42bdddf9c135d",
+      "answers": [
+        "name-based Nearest-Neighbor model (NN), Encoder-Decoder baseline with ingredient attention (Enc-Dec)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 82,
+        "lib_base_rag": 60,
+        "own_base_full": 149,
+        "own_base_rag": 168,
+        "ft_full": 23,
+        "ft_rag": 23
+      }
+    },
+    "c6464e3b2dbf1c8412496fdef56cafcccd0ccb9dd1937886": {
+      "document": "490449da0cf082eb96b1fb530a40ad73843fe7fe5e66c3dce158b076ce48f849",
+      "answers": [
+        "spot patterns by just looking at a collection of images, tag all descriptions with part-of-speech information, I applied Louvain clustering",
+        "Looking for adjectives marking the noun \"baby\" and also looking for most-common adjectives related to certain nouns using POS-tagging"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 368,
+        "lib_base_rag": 0,
+        "own_base_full": 55,
+        "own_base_rag": 652,
+        "ft_full": 20,
+        "ft_rag": 10
+      }
+    },
+    "aaaf5a6e22afc0f84ee63ab9e8dfe9484462ef105aa44ec6": {
+      "document": "8b40e7f0ad3ae7a05119ee57439239aec971ce6a1b3d3d90439c2ae20a77b4a6",
+      "answers": [
+        "English, French, German ",
+        "French, English, Spanish, Italian, Portuguese, Hebrew, Arabic"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 28,
+        "own_base_rag": 0,
+        "ft_full": 15,
+        "ft_rag": 1
+      }
+    },
+    "1b96562949f4722fed7766bb0be032ca10cb98c89192068f": {
+      "document": "abf8d069e619adf6f6b10447978eada81004b5fbfb8e4ff170496c4ac5f156ec",
+      "answers": [
+        "Stacked LSTMs, Cell-aware Stacked LSTMs, Sentence Encoders, Top-layer Classifiers"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 135,
+        "lib_base_rag": 0,
+        "own_base_full": 60,
+        "own_base_rag": 52,
+        "ft_full": 31,
+        "ft_rag": 31
+      }
+    },
+    "08034d93200eb0b2207fc07921f81e95f4a801c0961f3724": {
+      "document": "05b9074ec3beff2cf74cb2699def2d0172e684c0d2d991bac51f50d5211cef53",
+      "answers": [
+        "Yes",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 73,
+        "lib_base_rag": 12,
+        "own_base_full": 124,
+        "own_base_rag": 21,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "36dd6c4714fb80bd70d4dc3805324eb2055fe272b85fa5c0": {
+      "document": "299b8384aae2a46b8d7fade601c281b58bd47fb1f75ce20bd04f4319b30a2690",
+      "answers": [
+        "LSA, TextRank, LexRank and ILP-based summary.",
+        "LSA, TextRank, LexRank"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 28,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "37555b3a43b9c65a02a522310fe737913a5863a33bf81c32": {
+      "document": "b2117dfa3600b31ac8eca9b7e046308ea648de83b31392e165925f761b52465c",
+      "answers": [
+        "hLSTM",
+        "hLSTM"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 56,
+        "own_base_rag": 36,
+        "ft_full": 38,
+        "ft_rag": 9
+      }
+    },
+    "c6bf18dbbe6ad2c777f3b2db9f35a1b23c9e3ec2d138b186": {
+      "document": "2ea2e50d721680e315e68067bdf811430ff5dbad089f75a20ec5572c36abd87c",
+      "answers": [
+        "Based on table results provided changing directed to undirected edges had least impact - max abs difference of 0.33 points on all three datasets."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 6
+      }
+    },
+    "d0c52dceef7d3b347e2f4543e601576d4d68324e7c543a6d": {
+      "document": "1f01f14721af5adaa49a460559532faa8594a2bc529c145a2617fc19ea6551d8",
+      "answers": [
+        "DTA18, DTA19",
+        "Diachronic Usage Relatedness (DURel) gold standard data set"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 35,
+        "lib_base_rag": 36,
+        "own_base_full": 42,
+        "own_base_rag": 39,
+        "ft_full": 7,
+        "ft_rag": 7
+      }
+    },
+    "5acdda9ea1342cee04400bab5f4e3d23f394c14fa42f784d": {
+      "document": "1704f1d50b2554aebd4feef979b444ef2634aca15e51d3608364aaf7b146ae43",
+      "answers": [
+        "Hindi, English, Kannada, Telugu, Assamese, Bengali and Malayalam",
+        "Kannada, Hindi, Telugu, Malayalam, Bengali,  English and Assamese (in table, missing in text)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 0,
+        "ft_full": 17,
+        "ft_rag": 17
+      }
+    },
+    "7fc2e4d78ed71fd9cb767560f9f8f69124754bf212e2e3dc": {
+      "document": "1b7fd29071b653050a4d56931f4458fc5aa0d7e98ba4a085202a1a6aaa8a3a31",
+      "answers": [
+        "Table TABREF6, Table TABREF8",
+        "when testing on English, the F1 score of the model training on Chinese (Zh) is 53.8,  F1 score is only 44.1 for the model training on Zh-En"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "c3dc6e575eeee19145547b339ae1c7af914dfde59a652000": {
+      "document": "7b872ba2d0d0fc9cb33bb399cbc48cea11a23cd9f306254f576c66e876d1ed8e",
+      "answers": [
+        "Metric difference between Aloha and best baseline score:\nHits@1/20: +0.061 (0.3642 vs 0.3032)\nMRR: +0.0572(0.5114 vs 0.4542)\nF1: -0.0484 (0.3901 vs 0.4385)\nBLEU: +0.0474 (0.2867 vs 0.2393)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "a8f155f6d0b86040e21fdb913b07c5fa675b82dbacc0674e": {
+      "document": "a8d3111f6fcf690198f2a5583b971a40f98811906d21a4651a641d840a3d37cc",
+      "answers": [
+        "ARAM has achieved improvement over all baseline methods using reverese perplexity and  slef-BLEU metric.  The maximum reverse perplexity improvement 936,16 is gained for EMNLP2017  WMT  dataset and  48,44 for COCO dataset.",
+        "Compared to the baselines, ARAML does not do better in terms of perplexity on COCO and EMNLP 2017 WMT datasets, but it does by up to 0.27 Self-BLEU points on COCO and 0.35 Self-BLEU on EMNLP 2017 WMT. In terms of Grammaticality and Relevance, it scores better than the baselines on up to 75.5% and 73% of the cases respectively."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 139,
+        "lib_base_rag": 4,
+        "own_base_full": 4,
+        "own_base_rag": 3,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "f7c52845824592155b90b879209bfaf82e6a8598c9cb9db0": {
+      "document": "918c227c129f2cb4fd7970299371ca4b7241d5a9d85c95f88283a9723ec0f434",
+      "answers": [
+        "The authors showed few tweets where neither and implicit hatred content exist but the model was able to discriminate"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 63,
+        "lib_base_rag": 66,
+        "own_base_full": 60,
+        "own_base_rag": 105,
+        "ft_full": 25,
+        "ft_rag": 24
+      }
+    },
+    "e48405471fa8e3af3ddf67e7e9deb109523dfab05dc9d659": {
+      "document": "f7798d92261fd62104b13b4009ab76b23cff2e7bb87869c0554bf7a2748c20b8",
+      "answers": [
+        "SVM, No-Answer Baseline (NA) , Word Count Baseline, Human Performance",
+        "No-Answer Baseline (NA), Word Count Baseline, Human Performance"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 1,
+        "lib_base_rag": 1,
+        "own_base_full": 30,
+        "own_base_rag": 2,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "9c060535b14310dff1d863489d6ecd52f7ecffda0dcc9fcb": {
+      "document": "e482d0865ba305eaed1a73db2d79d972df65a76e30976386cf720ff2190ea7bf",
+      "answers": [
+        "Dataset contains 3606 total sentences and 79087 total entities.",
+        "ILPRL contains 548 sentences, OurNepali contains 3606 sentences"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 35,
+        "own_base_rag": 3,
+        "ft_full": 3,
+        "ft_rag": 9
+      }
+    },
+    "c624b6d8a5c2cbf6ad3c24de6e42d7b1b6504fe608ee3733": {
+      "document": "5724368043143d51f10254b9efc23d824840c3605c32f9c85bacfa4c4ca5faa4",
+      "answers": [
+        "Using DSC loss improves the F1 score by +0.58 for MRPC and +0.73 for QQP",
+        "+0.58"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 31,
+        "lib_base_rag": 30,
+        "own_base_full": 33,
+        "own_base_rag": 31,
+        "ft_full": 16,
+        "ft_rag": 16
+      }
+    },
+    "7fb2af0c4759875dc623bdfa5024e13f06a9288f1930470a": {
+      "document": "7c5d0624b70140835ae67963f5f9784e9c9fe3669ce3be88ca96258ee96d4f7a",
+      "answers": [
+        "Answer with content missing: (Whole Method and Results sections) The primary dataset we use is the ERP data collected and computed by Frank et al. (2015), and we also use behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013) which were collected on the same set of 205 sentences.\nSelect:\n- ERP data collected and computed by Frank et al. (2015)\n- behavioral data (eye-tracking data and self-paced reading times) from Frank et al. (2013)",
+        "the ERP data: BIBREF0"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 43,
+        "lib_base_rag": 0,
+        "own_base_full": 66,
+        "own_base_rag": 0,
+        "ft_full": 4,
+        "ft_rag": 6
+      }
+    },
+    "ec83bdfec205fe7374404faa05fe5420a2a7922e251c573d": {
+      "document": "c93365de1df309e8404175a22a458914ce37a5bbce829673fa998c5ccefbca76",
+      "answers": [
+        "7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)",
+        "KARA ONE BIBREF17 , composed of multimodal data for stimulus-based, imagined and articulated speech state corresponding to 7 phonemic/syllabic ( /iy/, /piy/, /tiy/, /diy/, /uw/, /m/, /n/ ) as well as 4 words(pat, pot, knew and gnaw)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 76,
+        "own_base_full": 77,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "57de270868df43af983000c70076588676aaf9bfb5fbfca5": {
+      "document": "09a8bd3684c0edf68c736659576022a5bace0c893bc0705384a039a0cf7f53b4",
+      "answers": [
+        "Pointer-Gen, Pointer-Gen+Pos, Pointer-Gen+Same-FT, Pointer-Gen+Pos-FT, Pointer-Gen+RL-ROUGE, Pointer-Gen+RL-SEN"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 82,
+        "own_base_full": 62,
+        "own_base_rag": 0,
+        "ft_full": 33,
+        "ft_rag": 49
+      }
+    },
+    "bd9de91e4f20f4d0e8cbd1d442c97022e5410cc9a814aa0e": {
+      "document": "b7b78956bd74385ea5c7b89220ae45d5db662c610cfe755456bd7be204e79422",
+      "answers": [
+        "Naïve Bayes (NB), Logistic Regression (LR), Support Vector Machine (SVM), Random Forests (RF), Gradient Boosted Trees (GBT),  Convolutional Neural Networks (CNN), Recurrent Neural Networks (RNN)",
+        "Naïve Bayes (NB), Logistic Regression (LR), Support Vector Machine (SVM), Random Forests (RF), Gradient Boosted Trees (GBT), CNN, RNN"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 74,
+        "lib_base_rag": 61,
+        "own_base_full": 81,
+        "own_base_rag": 60,
+        "ft_full": 55,
+        "ft_rag": 52
+      }
+    },
+    "0d39f8e4a71796ad340444ae3e5fe23b51beb9f47247d8a1": {
+      "document": "f50d5473a1686f75a6689888307e06156fdc61d31b1dddd923a038c5331db528",
+      "answers": [
+        "uni-directional model to augment the decoder",
+        "bi-directional language model to augment the sequence to sequence encoder ,  uni-directional model to augment the decoder"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 39,
+        "lib_base_rag": 46,
+        "own_base_full": 39,
+        "own_base_rag": 31,
+        "ft_full": 10,
+        "ft_rag": 10
+      }
+    },
+    "677dad703988e8f26b322211803fad38ffe9e58d1725f51a": {
+      "document": "5724368043143d51f10254b9efc23d824840c3605c32f9c85bacfa4c4ca5faa4",
+      "answers": [
+        "One can think $(1-p_{i1})$ as a weight associated with each example, which changes as training proceeds. The intuition of changing $p_{i1}$ to $(1-p_{i1}) p_{i1}$ is to push down the weight of easy examples. For easy examples whose probability are approaching 0 or 1, $(1-p_{i1}) p_{i1}$ makes the model attach significantly less focus to them. Figure FIGREF23 gives gives an explanation from the perspective in derivative: the derivative of $\\frac{(1-p)p}{1+(1-p)p}$ with respect to $p$ approaches 0 immediately after $p$ approaches 0, which means the model attends less to examples once they are correctly classified.",
+        "associates each training example with a weight in proportion to $(1-p)$, and this weight dynamically changes as training proceeds"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 76,
+        "lib_base_rag": 61,
+        "own_base_full": 85,
+        "own_base_rag": 62,
+        "ft_full": 17,
+        "ft_rag": 6
+      }
+    },
+    "3c1ef39c9ae5336afa8c7d3501bd8d24dc655c17ebf6c75f": {
+      "document": "59187f3bb6c53194d6165731b4d5b4914f8e8061f709eadfba97269953a20421",
+      "answers": [
+        "Reward of 11.8 for the A2C-chained model, 41.8 for the KG-A2C-chained model, 40 for A2C-Explore and 44 for KG-A2C-Explore.",
+        "KG-A2C-chained and KG-A2C-Explore both pass the bottleneck of a score of 40"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 83,
+        "lib_base_rag": 66,
+        "own_base_full": 82,
+        "own_base_rag": 78,
+        "ft_full": 54,
+        "ft_rag": 43
+      }
+    },
+    "aad6558e94d7056e2b8acd03fbdac6448c16b0bf28d1f033": {
+      "document": "0f34db0247f6ec60167a0243d6c68b45819075dd0edbe76680d5eb118f107af5",
+      "answers": [
+        "Bayesian model of garg2012unsupervised as our base monolingual model"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 22,
+        "own_base_rag": 0,
+        "ft_full": 10,
+        "ft_rag": 17
+      }
+    },
+    "4b9e15e7e39589f3a953e9e6637e00c28269be034f93c00b": {
+      "document": "c81ecc30be5ff5ee83a16047b76f0a998a6723a5cac2f7d46c87d2e9a2d35180",
+      "answers": [
+        "Unanswerable",
+        "Original transcription was labeled with additional labels in [] brackets with nonstandard pronunciation."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 29,
+        "lib_base_rag": 0,
+        "own_base_full": 39,
+        "own_base_rag": 4,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "715229da03cdd7077f0ea02c5b4f67489abe24d42e4ece22": {
+      "document": "075a03802d56f7f796407c8b4b0ed9f9c87cb784dda50811db0eb79ffec16e91",
+      "answers": [
+        "A semi-character based RNN (ScRNN) treats the first and last characters individually, and is agnostic to the ordering of the internal characters",
+        "processes a sentence of words with misspelled characters, predicting the correct words at each step"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 68,
+        "lib_base_rag": 52,
+        "own_base_full": 56,
+        "own_base_rag": 45,
+        "ft_full": 3,
+        "ft_rag": 21
+      }
+    },
+    "b96a5e2e8d4b32aff5401e97c66942bf33f6c3c62a43609d": {
+      "document": "a762168655372cfce8aa9037a7b2c115f1ccc59fde0b2f2e6062c6e81e036307",
+      "answers": [
+        "Bulgarian, Croatian, Czech, Danish, English, French, German, Indonesian, Italian, Norwegian, Persian, Polish, Portuguese, Slovenian, Spanish and Swedish",
+        "Bulgarian, Croatian, Czech, Danish, English, French, German, Indonesian, Italian, Norwegian, Persian, Polish, Portuguese, Slovenian, Spanish , Swedish"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 41,
+        "lib_base_rag": 41,
+        "own_base_full": 41,
+        "own_base_rag": 40,
+        "ft_full": 34,
+        "ft_rag": 34
+      }
+    },
+    "914ecea04fa73d3a61afe04a4dabd1dc5b80a0aa66784a9b": {
+      "document": "af26c34ca92de03f497de3ef5387c88b63188192cac14d595f1d1b39cf056e03",
+      "answers": [
+        "NCEL consistently outperforms various baselines with a favorable generalization ability"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 36,
+        "lib_base_rag": 32,
+        "own_base_full": 48,
+        "own_base_rag": 20,
+        "ft_full": 3,
+        "ft_rag": 18
+      }
+    },
+    "757c3e92861be1ad45a06d157bb10fe162bd2163bc3baa6c": {
+      "document": "f9e1d0de90a81f86222642367d28770f3be176e3bd61431013e375581d1b5f39",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 1,
+        "lib_base_rag": 9,
+        "own_base_full": 9,
+        "own_base_rag": 1,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "1fc62062641bf85a160d7465aefb91870235e6c815b392cf": {
+      "document": "440590ce4115b510dea847a2149a2e810bd4cd0bd901ff002e89a7c6bddcfe9e",
+      "answers": [
+        "error detection system by Rei2016",
+        "error detection system by Rei2016"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 26,
+        "own_base_rag": 4,
+        "ft_full": 6,
+        "ft_rag": 4
+      }
+    },
+    "e7860b94e9aedb1f9b1e5a8839cb1424486c3f2dd69ee124": {
+      "document": "7fbb00ea3a7893cdaddff2133676b68a112427a99b49dedab8f6c7d2e2b1f23f",
+      "answers": [
+        "clinical notes from the CE task in 2010 i2b2/VA",
+        "clinical notes from the CE task in 2010 i2b2/VA "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 30,
+        "lib_base_rag": 31,
+        "own_base_full": 32,
+        "own_base_rag": 31,
+        "ft_full": 16,
+        "ft_rag": 16
+      }
+    },
+    "ea4db579b5224fe0fa413ee436a5f4f56777dfa3e25d99d7": {
+      "document": "b48e5e16fc3434cba3c31f9de361a71ab4c9c77daa643031d1e0d5de0e6a69e8",
+      "answers": [
+        "ecause this process is similar to the cloze task in BERT's pre-train process, therefore by using the ability of the contextual language model the decoder can generate more fluent and natural sequences."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 40,
+        "lib_base_rag": 48,
+        "own_base_full": 36,
+        "own_base_rag": 40,
+        "ft_full": 17,
+        "ft_rag": 14
+      }
+    },
+    "f3b5a2a6642523c5347d7612ee64a3378c6592ea58a0857e": {
+      "document": "5fe0f0e8a7749da11e01e8a1d77ccb37b976bae42c77caadaf95b6e71c2416ae",
+      "answers": [
+        "Unanswerable",
+        " Paraphrase Database (PPDB) ,  book corpus",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "10f50fd914b227d12f503b3ef4ac5fe772e70f44557c17b5": {
+      "document": "52c6cee9b9c6445ce6f46dc921ced7c8cc205d9ef129381f060162ede8edd8b0",
+      "answers": [
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 34,
+        "lib_base_rag": 32,
+        "own_base_full": 65,
+        "own_base_rag": 35,
+        "ft_full": 5,
+        "ft_rag": 5
+      }
+    },
+    "a49d38fea6e6ffd631d227f17753ce20624d17bd8a04ee03": {
+      "document": "b376542a4988b3de5f3b8b66cf11b6eb0ba8d4f57ce4a4a639c71b8da2bdca26",
+      "answers": [
+        "no evidence of depression, depressed mood, disturbed sleep, fatigue or loss of energy",
+        "The annotations are based on evidence of depression and further annotated by the depressive symptom if there is evidence of depression"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 60,
+        "lib_base_rag": 51,
+        "own_base_full": 70,
+        "own_base_rag": 54,
+        "ft_full": 16,
+        "ft_rag": 16
+      }
+    },
+    "591249c5522d87dcf4eeb6e1fc35bbf56a2290d23c83544d": {
+      "document": "dc89f3ad4924c4df558874c62a75e28ec15adb4a7737433ca12e1b2aee4708b0",
+      "answers": [
+        "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800",
+        "BC5CDR-disease, NCBI-disease, BC5CDR-chem, BC4CHEMD, BC2GM, JNLPBA, LINNAEUS, Species-800"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 17,
+        "lib_base_rag": 4,
+        "own_base_full": 17,
+        "own_base_rag": 4,
+        "ft_full": 33,
+        "ft_rag": 28
+      }
+    },
+    "c09598fc924dab440fb92fcd82dff116759ed11f5947b3c0": {
+      "document": "816a258d92f6450aaed44f634cc15e61f1e799cd16da4f450dcc1a7a3a5c8cf7",
+      "answers": [
+        "using the machine translation platform Apertium ",
+        "machine translation platform Apertium BIBREF5"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 26,
+        "lib_base_rag": 27,
+        "own_base_full": 32,
+        "own_base_rag": 32,
+        "ft_full": 6,
+        "ft_rag": 6
+      }
+    },
+    "679cbfcf05ceb304bfbc0f4ea24597aeff90611a76a374a2": {
+      "document": "2cc2b77f9f35b5b5df20f25b625932404afbcf932e498e05c5ada9c588a6f30d",
+      "answers": [
+        "AllWords model by counting the frequencies of all the remaining words and training a multinomial Naive Bayes classifier"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 37,
+        "lib_base_rag": 0,
+        "own_base_full": 9,
+        "own_base_rag": 0,
+        "ft_full": 7,
+        "ft_rag": 7
+      }
+    },
+    "03e03cd498cae30eb47667209de54bfe6545647ddfe4457d": {
+      "document": "40b556039ee3ae3da7c8d0161b04470c0db7771c6e1f325973b23de09b766df2",
+      "answers": [
+        "The baseline system for the SLC task is a very simple logistic regression classifier with default parameters. The baseline for the FLC task generates spans and selects one of the 18 techniques randomly.",
+        "SLC task is a very simple logistic regression classifier, FLC task generates spans and selects one of the 18 techniques randomly"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 40,
+        "lib_base_rag": 0,
+        "own_base_full": 48,
+        "own_base_rag": 45,
+        "ft_full": 25,
+        "ft_rag": 7
+      }
+    },
+    "2561836b391d69be52ba4d97583238407f2fa80afef9a15b": {
+      "document": "4a189ff9c9480a6aefe4ab36e2bfe7009cb2e2b1a6d938f640002e9e3c587ec4",
+      "answers": [
+        "They compare with the following models: by Pedersen (2017), by Pramanick and Das (2017), by Mikhalkova and Karyakin (2017),  by Vadehra (2017), Indurthi and Oota (2017), by Vechtomova (2017), by (Cai et al., 2018), and CRF."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 2047,
+        "lib_base_rag": 0,
+        "own_base_full": 75,
+        "own_base_rag": 37,
+        "ft_full": 7,
+        "ft_rag": 7
+      }
+    },
+    "acb71edfecd0645219cfd258956141fe666557f8debad399": {
+      "document": "700d0b98f22b5cef89e45118600cc262bbe5dd9626c05cf5425de82ef03f4839",
+      "answers": [
+        "By assigning a political bias label to each news article and training only on left-biased or right-biased outlets of both disinformation and mainstream domains",
+        "we also account for political biases inherent to different news sources, referring to the procedure proposed in BIBREF2 to label different outlets. Overall we show that we are able to classify credible vs non-credible diffusion networks (and consequently news articles) with high accuracy (AUROC up to 94%), even when accounting for the political bias of sources (and training only on left-biased or right-biased articles). We observe that the layer of mentions alone conveys useful information for the classification, denoting a different usage of this functionality when sharing news belonging to the two news domains. We also show that most discriminative features, which are relative to the breadth and depth of largest cascades in different layers, are the same across the two countries."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 178,
+        "lib_base_rag": 133,
+        "own_base_full": 127,
+        "own_base_rag": 95,
+        "ft_full": 19,
+        "ft_rag": 13
+      }
+    },
+    "72bf7a9599ea8ea1cf309f0dfe07f16f2e05d59ff82f4a37": {
+      "document": "e3748a88e6d3225d3b95c1e0f46a1f4f810eceedb99a69ff8d692b3912a82527",
+      "answers": [
+        "ancient Chinese history records in several dynasties (about 1000BC-200BC) and articles written by celebrities of that era",
+        "Ancient Chinese history records in several dynasties and articles written by celebrities during 1000BC-200BC collected from the internet "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 40,
+        "lib_base_rag": 45,
+        "own_base_full": 55,
+        "own_base_rag": 35,
+        "ft_full": 28,
+        "ft_rag": 27
+      }
+    },
+    "85a7083bae278e83df0fea37003937a9294638f488a18a83": {
+      "document": "8ffb1640814f38fd28643f678c452577a3e3577fd8ed01bc8e81bd6930f1d5ab",
+      "answers": [
+        "English",
+        "English ",
+        "English"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 2,
+        "lib_base_rag": 7,
+        "own_base_full": 8,
+        "own_base_rag": 48,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "6ab7a0f094ebc681c85b0bdbf251970c5fc6bc638da5e3b5": {
+      "document": "82d4d92a861b2357f020fab0d66798401a769c5dcebb2929ac4994365ff55b17",
+      "answers": [
+        "Answer with content missing: (Data section) Chinese with version 5.1 of the Chinese Penn Treebank (CTB)"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 34,
+        "lib_base_rag": 42,
+        "own_base_full": 38,
+        "own_base_rag": 59,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "c8ddf1d2e1192893ee5bf9e0ffdeb6762a7a2f719d299c28": {
+      "document": "3e814f3a2a59201d78e2ad9ccde959839ae8a837c272cec8fd59ccb4e90c9e7d",
+      "answers": [
+        "eight layers"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 4,
+        "ft_full": 4,
+        "ft_rag": 3
+      }
+    },
+    "3f3d64d45cd4761fa7a9da94fbc4c41b27f3a7b856117638": {
+      "document": "7e6f6262aadebe84b178a789f7a967723a626d6729dd1e8e2206c89fda2276c1",
+      "answers": [
+        " the same datasets as BIBREF7",
+        "same datasets as BIBREF7"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 335,
+        "lib_base_rag": 26,
+        "own_base_full": 218,
+        "own_base_rag": 66,
+        "ft_full": 28,
+        "ft_rag": 7
+      }
+    },
+    "806667777a33e5aede1bd3a62cbb5562f99b2223f68b98fe": {
+      "document": "32dff8070cbe36c5fd727c1c660230c9c70cb1e90b78fc963e1d3b97fceb55e6",
+      "answers": [
+        "MEDDOCAN, NUBes-PHI",
+        "MEDDOCAN, NUBes "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 54,
+        "lib_base_rag": 44,
+        "own_base_full": 57,
+        "own_base_rag": 35,
+        "ft_full": 10,
+        "ft_rag": 9
+      }
+    },
+    "ed98266f89745750cb92ebc16c941888f1b0291d405d14e2": {
+      "document": "0106eba4f14548e71df572553a394ca9dc713135e0fcf47b70dccacc73d2e479",
+      "answers": [
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 37,
+        "lib_base_rag": 31,
+        "own_base_full": 31,
+        "own_base_rag": 38,
+        "ft_full": 15,
+        "ft_rag": 15
+      }
+    },
+    "ede810c7fa069014dc1b6fe66c54079ce1fe81903c684600": {
+      "document": "e725dd0f96582326cbbe78dae55375aad78ea6ee46c465a1fedd328bc14b3423",
+      "answers": [
+        "Coverage, Avg. MCC and avg. +ve F1 score",
+        "strategy formulation ability, we introduce a measure called Coverage( INLINEFORM0 ), To evaluate the predictive performance, we use Avg. MCC and avg. +ve F1 score"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 53,
+        "lib_base_rag": 69,
+        "own_base_full": 61,
+        "own_base_rag": 69,
+        "ft_full": 12,
+        "ft_rag": 3
+      }
+    },
+    "be6e56c9310a931e883d529da75b125058563bcf4d8d16d0": {
+      "document": "384b5551652b01b9551aeb63c345874b04ee88a359d8d00df2d057d87b373d3c",
+      "answers": [
+        "Yes",
+        "No"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 26,
+        "own_base_rag": 31,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "9694f6b846301d401e87c4d0456a400913361db16c05503c": {
+      "document": "4c1aa4b582fbaae137f507c1fa2d467ad8525402e57019602ed488a8a1b5d950",
+      "answers": [
+        "Galatasaray, Fenerbahçe",
+        "Galatasaray , Fenerbahçe "
+      ],
+      "visible_tokens": {
+        "lib_base_full": 16,
+        "lib_base_rag": 16,
+        "own_base_full": 10,
+        "own_base_rag": 19,
+        "ft_full": 9,
+        "ft_rag": 9
+      }
+    },
+    "78224546bfb859e5412a0d5ef1b030ea0b3844c9987c79ff": {
+      "document": "9bbabd24a8439aaea69e00c1a9d6d68e70a4a4dc90d8c63e69bcd733d3664777",
+      "answers": [
+        "Irony Classifier, Sentiment Classifier for Irony, Sentiment Classifier for Non-irony, transformation from ironic sentences to non-ironic sentences"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 78,
+        "lib_base_rag": 91,
+        "own_base_full": 83,
+        "own_base_rag": 62,
+        "ft_full": 6,
+        "ft_rag": 24
+      }
+    },
+    "34e4bb298d4e2c19c2fce8670a00196cddd9f361eeb09a9a": {
+      "document": "964d476624da8b128caa47d71c9c02eb14daae7f3eded545935312e44377ae12",
+      "answers": [
+        "pays attentions to adjacent characters and casts a localness relationship between the characters as a fixed Gaussian weight assuming the weight relies on the distance between characters",
+        "Gaussian-masked directional attention can be described as a function to map queries and key-value pairs to the representation of input, Gaussian-masked directional attention expects to pay attention to the adjacent characters of each positions and cast the localness relationship between characters as a fix Gaussian weight for attention, Gaussian weight only relys on the distance between characters"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 72,
+        "lib_base_rag": 76,
+        "own_base_full": 85,
+        "own_base_rag": 85,
+        "ft_full": 32,
+        "ft_rag": 32
+      }
+    },
+    "b80ef6cf65d0728f2a3a6c812d50121f97dc555c71d8871d": {
+      "document": "b069eabfd46d9f4041c142c451e8721cca4a7d88140cca670804df1f9447260c",
+      "answers": [
+        "Facebook status update messages",
+        "Facebook status update messages"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 21,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "c6aff9577f2b48117cc4b4d11e8acfc1ffb55ec48717b69b": {
+      "document": "b62b1db0586c8e19fb3f9a9e93e69eb755526f5cb598666dd3f60dd499f12347",
+      "answers": [
+        " The features extracted from CNN."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 27,
+        "lib_base_rag": 28,
+        "own_base_full": 35,
+        "own_base_rag": 34,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "9c415874c0c9fba5d1111bf3d9cb379fcbeff17fcccb560a": {
+      "document": "f5fff885e21d55fcbf3bb17d4248bfd99fca4db51af564cd75435ad79b853d6f",
+      "answers": [
+        "number of clusters, seed value in clustering, selection of word vectors, window size and dimension of embedding",
+        "different number of clusters, different embeddings"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 3,
+        "ft_rag": 3
+      }
+    },
+    "021d8b537118d33026257c7aa79d0405d126e2d35962d221": {
+      "document": "816a258d92f6450aaed44f634cc15e61f1e799cd16da4f450dcc1a7a3a5c8cf7",
+      "answers": [
+        "column Ens Test in Table TABREF19"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 44,
+        "lib_base_rag": 40,
+        "own_base_full": 64,
+        "own_base_rag": 42,
+        "ft_full": 25,
+        "ft_rag": 35
+      }
+    },
+    "3b3fcd0ee773501a21c5eb6159746fa29bdc3498329525e5": {
+      "document": "2b707472d0a460c8ecf4263c41fa2fc3e534825b12dd58e3b61504cf6fb8fda5",
+      "answers": [
+        "8,275 sentences and 167,739 words in total",
+        "The corpus comprises 8,275 sentences and 167,739 words in total."
+      ],
+      "visible_tokens": {
+        "lib_base_full": 25,
+        "lib_base_rag": 20,
+        "own_base_full": 31,
+        "own_base_rag": 23,
+        "ft_full": 2,
+        "ft_rag": 2
+      }
+    },
+    "ca91b274c44baec976e7acbd926d7d823fd5a81e34dfcce1": {
+      "document": "3387b04e36399798be3ef7f6cf70cca602ce0f561fbd168f6c9c3591d5116068",
+      "answers": [
+        "Unanswerable",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 4,
+        "lib_base_rag": 0,
+        "own_base_full": 4,
+        "own_base_rag": 0,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "eb64a6b64d9837a23cd1824be1986861b0b23d98ff1c52b1": {
+      "document": "6429ddeb179844beb0b16c42a963103f82d33d798d8e8b1220627967f57eb4bf",
+      "answers": [
+        "text classification for themes including sentiment, web-page, science, medical and healthcare"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 30,
+        "lib_base_rag": 29,
+        "own_base_full": 42,
+        "own_base_rag": 305,
+        "ft_full": 6,
+        "ft_rag": 6
+      }
+    },
+    "b5481f9dfee2d9dd2154b3396a702c72f00b86508b001651": {
+      "document": "535f47c8b21b58d8eb3f8d19a6358f5925419175dd1200ac36b869808b66212c",
+      "answers": [
+        "bag-of-words model, CNN"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 1724,
+        "lib_base_rag": 201,
+        "own_base_full": 133,
+        "own_base_rag": 335,
+        "ft_full": 16,
+        "ft_rag": 9
+      }
+    },
+    "0012658ce252037bf12bb47de21ea785b1ee2731e5bd809f": {
+      "document": "dc8134f13db23dcebed48e4bf814bc190f050a2a2bc2f6ef2c710afb13b077c5",
+      "answers": [
+        "By 14 times.",
+        "up to 1.95 times larger"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 62,
+        "own_base_rag": 0,
+        "ft_full": 31,
+        "ft_rag": 99
+      }
+    },
+    "547c0b203cd3f5e26ebf4709ca03599db12e8d1bb08bc1ba": {
+      "document": "e482d0865ba305eaed1a73db2d79d972df65a76e30976386cf720ff2190ea7bf",
+      "answers": [
+        "3606",
+        "6946"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 11,
+        "own_base_full": 0,
+        "own_base_rag": 0,
+        "ft_full": 2,
+        "ft_rag": 2
+      }
+    },
+    "d999910bed46747299b4c315cc345dc978d979252f65d39e": {
+      "document": "0898527b4e47c70f912ad3ee962a1c148330ba91abdeb24c1e9af78f46a3d1f6",
+      "answers": [
+        "MLP",
+        "Eusboost, MWMOTE"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 29,
+        "lib_base_rag": 25,
+        "own_base_full": 40,
+        "own_base_rag": 31,
+        "ft_full": 11,
+        "ft_rag": 11
+      }
+    },
+    "b3d9af44008c13b316e929ad00b8eeea477fdbf5aa50eab7": {
+      "document": "4641c9b3093797e8ea7e7a3cdcdd10f301c28414ad28a942fd0cc4487106bd00",
+      "answers": [
+        "Yes",
+        "Yes"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 1,
+        "lib_base_rag": 19,
+        "own_base_full": 27,
+        "own_base_rag": 2,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "2f457d7ab54cb1afc5be7e5171425354617f49b8f75d90fa": {
+      "document": "5fe8bb792448b7c8122d43fb8930c02a219e290691b41202d50458789916d7be",
+      "answers": [
+        "Yes",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 55,
+        "lib_base_rag": 64,
+        "own_base_full": 28,
+        "own_base_rag": 782,
+        "ft_full": 1,
+        "ft_rag": 1
+      }
+    },
+    "160075b535e7b0c17c873ce4ffc5bfc9735ba43fcff32757": {
+      "document": "c87fcae9f22ef7a1cd5b4acf598f1cbe0b8887fcd8e6aeb63c31c06845601ee6",
+      "answers": [
+        "0.5115",
+        "0.6103"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 0,
+        "lib_base_rag": 0,
+        "own_base_full": 23,
+        "own_base_rag": 12,
+        "ft_full": 4,
+        "ft_rag": 4
+      }
+    },
+    "dd771b6e98a15ceb55e41e4c6e948e1ab1248d51111fb5c1": {
+      "document": "5fe8bb792448b7c8122d43fb8930c02a219e290691b41202d50458789916d7be",
+      "answers": [
+        " Wall Street Journal (WSJ) portion of the Penn Treebank",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 33,
+        "lib_base_rag": 29,
+        "own_base_full": 33,
+        "own_base_rag": 47,
+        "ft_full": 13,
+        "ft_rag": 3
+      }
+    },
+    "f0f715a6867aa0e4b6ef1eab6827162fba00296faa55114e": {
+      "document": "35f7937c146ca1b5467451ee49743d7dbb8b851ad152272fb4dce300c808c68e",
+      "answers": [
+        "By conducting a survey among engineers",
+        "Unanswerable"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 38,
+        "lib_base_rag": 50,
+        "own_base_full": 82,
+        "own_base_rag": 47,
+        "ft_full": 4,
+        "ft_rag": 4
+      }
+    },
+    "9de7829de79f59d8deeb2d8ecc1652d081394c258cbce691": {
+      "document": "abe843b44110370996435937c7d765aa7462fa0387d7716e47acdccedd9fe462",
+      "answers": [
+        "SimpleQuestions, WebQSP",
+        "WebQSP, SimpleQuestions"
+      ],
+      "visible_tokens": {
+        "lib_base_full": 37,
+        "lib_base_rag": 33,
+        "own_base_full": 35,
+        "own_base_rag": 34,
+        "ft_full": 6,
+        "ft_rag": 6
+      }
+    }
+  },
+  "gsm8k_answers": {
+    "test:9": "460",
+    "test:10": "366",
+    "test:11": "694",
+    "test:12": "13",
+    "test:31": "80",
+    "test:36": "75",
+    "test:44": "20",
+    "test:52": "15",
+    "test:56": "3",
+    "test:62": "25000",
+    "test:66": "48",
+    "test:68": "36",
+    "test:70": "7425",
+    "test:75": "60",
+    "test:76": "5",
+    "test:78": "6",
+    "test:79": "70",
+    "test:81": "17",
+    "test:84": "15",
+    "test:85": "44",
+    "test:88": "8000",
+    "test:95": "40",
+    "test:102": "26",
+    "test:103": "140",
+    "test:106": "72",
+    "test:108": "50",
+    "test:109": "28",
+    "test:111": "16",
+    "test:116": "42",
+    "test:122": "48",
+    "test:125": "10",
+    "test:130": "30",
+    "test:132": "60",
+    "test:141": "400",
+    "test:142": "140",
+    "test:145": "4000",
+    "test:150": "4",
+    "test:154": "272",
+    "test:157": "80",
+    "test:159": "15",
+    "test:180": "20",
+    "test:183": "2",
+    "test:187": "106",
+    "test:194": "10",
+    "test:201": "114,200",
+    "test:203": "31",
+    "test:208": "76",
+    "test:217": "15",
+    "test:220": "70",
+    "test:222": "140",
+    "test:223": "20000",
+    "test:224": "180",
+    "test:232": "75",
+    "test:235": "10",
+    "test:248": "300",
+    "test:249": "5,600",
+    "test:251": "70",
+    "test:253": "18",
+    "test:254": "84",
+    "test:256": "45",
+    "test:260": "11",
+    "test:267": "91",
+    "test:273": "315",
+    "test:276": "9",
+    "test:280": "7",
+    "test:282": "195",
+    "test:291": "2",
+    "test:297": "55",
+    "test:309": "8",
+    "test:310": "2050",
+    "test:312": "32",
+    "test:315": "14",
+    "test:319": "15",
+    "test:320": "8",
+    "test:321": "1",
+    "test:327": "31",
+    "test:331": "8400",
+    "test:336": "72",
+    "test:343": "180000",
+    "test:344": "2",
+    "test:370": "320",
+    "test:374": "45",
+    "test:377": "50",
+    "test:378": "15",
+    "test:385": "16",
+    "test:387": "36",
+    "test:390": "12",
+    "test:394": "92",
+    "test:407": "2000",
+    "test:408": "20",
+    "test:409": "168000",
+    "test:421": "12",
+    "test:424": "570",
+    "test:427": "150",
+    "test:429": "13",
+    "test:431": "1",
+    "test:435": "5",
+    "test:440": "98",
+    "test:442": "49",
+    "test:447": "5",
+    "test:454": "150",
+    "test:460": "84",
+    "test:461": "9",
+    "test:470": "3",
+    "test:474": "80",
+    "test:480": "11",
+    "test:490": "4",
+    "test:492": "32",
+    "test:501": "273",
+    "test:503": "18",
+    "test:504": "2",
+    "test:519": "280",
+    "test:524": "9",
+    "test:527": "48",
+    "test:528": "172",
+    "test:534": "300",
+    "test:537": "188",
+    "test:539": "35",
+    "test:543": "6",
+    "test:548": "100",
+    "test:549": "398",
+    "test:550": "27",
+    "test:551": "17",
+    "test:554": "54",
+    "test:555": "2",
+    "test:558": "3",
+    "test:560": "45",
+    "test:562": "82",
+    "test:564": "240",
+    "test:565": "5",
+    "test:577": "40",
+    "test:579": "7",
+    "test:585": "40",
+    "test:588": "52",
+    "test:589": "15",
+    "test:604": "12",
+    "test:605": "42",
+    "test:606": "6",
+    "test:611": "1,450,000",
+    "test:616": "10",
+    "test:618": "36",
+    "test:619": "76",
+    "test:625": "160",
+    "test:627": "54",
+    "test:628": "4",
+    "test:633": "5",
+    "test:635": "4",
+    "test:639": "216",
+    "test:640": "43,500",
+    "test:642": "10,800",
+    "test:647": "10",
+    "test:655": "10",
+    "test:657": "330000",
+    "test:670": "4",
+    "test:674": "12",
+    "test:681": "298",
+    "test:683": "50",
+    "test:695": "5",
+    "test:699": "8",
+    "test:716": "770",
+    "test:719": "175",
+    "test:731": "1",
+    "test:732": "87",
+    "test:735": "50",
+    "test:739": "98",
+    "test:744": "4",
+    "test:754": "89",
+    "test:758": "133",
+    "test:761": "27",
+    "test:772": "50",
+    "test:773": "10",
+    "test:775": "276",
+    "test:777": "4400",
+    "test:783": "4",
+    "test:785": "155",
+    "test:786": "142",
+    "test:787": "25",
+    "test:788": "100",
+    "test:795": "20",
+    "test:799": "4",
+    "test:805": "1170",
+    "test:806": "70",
+    "test:810": "310",
+    "test:811": "60",
+    "test:812": "79",
+    "test:813": "7",
+    "test:816": "4500",
+    "test:820": "720",
+    "test:828": "60",
+    "test:836": "140",
+    "test:837": "120",
+    "test:838": "15",
+    "test:847": "975",
+    "test:856": "7",
+    "test:857": "14000",
+    "test:859": "1520",
+    "test:861": "30",
+    "test:864": "80",
+    "test:874": "132",
+    "test:880": "10",
+    "test:883": "25",
+    "test:887": "34",
+    "test:896": "250",
+    "test:898": "110",
+    "test:905": "5",
+    "test:907": "16",
+    "test:910": "700",
+    "test:916": "14",
+    "test:919": "90",
+    "test:921": "4",
+    "test:927": "85000",
+    "test:930": "14",
+    "test:932": "24",
+    "test:933": "15",
+    "test:940": "280",
+    "test:941": "842",
+    "test:942": "205",
+    "test:944": "34",
+    "test:947": "13",
+    "test:948": "15",
+    "test:950": "5",
+    "test:952": "360",
+    "test:953": "452",
+    "test:968": "227",
+    "test:969": "1800",
+    "test:972": "120",
+    "test:975": "20",
+    "test:981": "7",
+    "test:983": "15",
+    "test:984": "342",
+    "test:993": "11",
+    "test:999": "25",
+    "test:1008": "230",
+    "test:1017": "45",
+    "test:1020": "22",
+    "test:1023": "77",
+    "test:1025": "30",
+    "test:1028": "200",
+    "test:1040": "736",
+    "test:1041": "101",
+    "test:1044": "1",
+    "test:1045": "420",
+    "test:1048": "7400",
+    "test:1052": "110",
+    "test:1056": "156",
+    "test:1059": "2",
+    "test:1075": "16",
+    "test:1079": "10",
+    "test:1104": "24",
+    "test:1106": "5",
+    "test:1109": "3",
+    "test:1111": "157",
+    "test:1115": "5",
+    "test:1116": "60",
+    "test:1127": "750",
+    "test:1139": "1",
+    "test:1144": "34",
+    "test:1146": "16",
+    "test:1147": "22",
+    "test:1148": "9",
+    "test:1150": "21",
+    "test:1153": "20",
+    "test:1154": "30",
+    "test:1155": "13",
+    "test:1160": "1125",
+    "test:1163": "12",
+    "test:1166": "2350",
+    "test:1175": "16",
+    "test:1182": "1800",
+    "test:1190": "19",
+    "test:1199": "2",
+    "test:1200": "8",
+    "test:1202": "19",
+    "test:1230": "440",
+    "test:1234": "12",
+    "test:1235": "60",
+    "test:1241": "8",
+    "test:1245": "96",
+    "test:1246": "3360",
+    "test:1247": "7",
+    "test:1253": "120",
+    "test:1256": "15",
+    "test:1264": "210",
+    "test:1267": "40",
+    "test:1271": "43",
+    "test:1276": "70",
+    "test:1278": "665",
+    "test:1280": "7",
+    "test:1281": "20",
+    "test:1284": "25",
+    "test:1286": "105",
+    "test:1287": "84",
+    "test:1289": "101",
+    "test:1300": "120",
+    "test:1302": "72",
+    "test:1303": "4",
+    "test:1304": "1000",
+    "test:1311": "594",
+    "test:1315": "5",
+    "test:1317": "5"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "protocol_sha256": "7c2590240d93f48e84d4bdd0d5b535c2d1ba4cb6bd7b2dc9c1f484dcffc7d92b",
+  "parent_protocol_sha256": "7605b2604d8651ce5d3c4d7071843bf788f339ca6cbf221376c312c86d50f8e2",
+  "status": "complete",
+  "cells": 50,
+  "items_per_model": 1405,
+  "total_item_model_outputs": 14050,
+  "archive": "rq1_10model_raw_predictions_20261125.tar.gz",
+  "archive_bytes": 9475235,
+  "archive_sha256": "0174c450f33d0bc5d0944bf3c4fa5a80c823c143c51b5e9cdf2a8d6574a05910",
+  "journal_counts": {
+    "baseline_v1_inherited_models": 30,
+    "expansion_v2": 20
+  },
+  "models_inherited_from_v1": [
+    "gemma4_e4b",
+    "gptoss_20b",
+    "lfm2_8b_a1b",
+    "llama31_8b",
+    "ministral3_3b",
+    "phi4_mini"
+  ],
+  "included_files": [
+    {
+      "path": "baseline_v1/predictions/gemma4_e4b__gsm8k.jsonl",
+      "bytes": 424517,
+      "sha256": "8cad9020f039e9f12432d0d99e5283b7594019eb43576625de3510e50d12c643"
+    },
+    {
+      "path": "baseline_v1/predictions/gemma4_e4b__humaneval_plus.jsonl",
+      "bytes": 348765,
+      "sha256": "eef305be78607200420bf4aed6516e81113f693936dd8cacab6aab67dc656c80"
+    },
+    {
+      "path": "baseline_v1/predictions/gemma4_e4b__ifeval.jsonl",
+      "bytes": 1539512,
+      "sha256": "de2c21d92ce512c267cf2da0279ec1397ec998469b6f7b92e13f392bff5f3e8c"
+    },
+    {
+      "path": "baseline_v1/predictions/gemma4_e4b__longbench_multinews.jsonl",
+      "bytes": 1296012,
+      "sha256": "fd14941e2b12f971c6b53e2e19469b435d83c69186c71deb84321abc874ec224"
+    },
+    {
+      "path": "baseline_v1/predictions/gemma4_e4b__longbench_qasper.jsonl",
+      "bytes": 229726,
+      "sha256": "83eae398024095e817994451978a177e29d42be8981967bc520ba5d68436dac3"
+    },
+    {
+      "path": "baseline_v1/predictions/gptoss_20b__gsm8k.jsonl",
+      "bytes": 451972,
+      "sha256": "05939eee359e802b0475132e2c1e904ce78badfc08461da2bc71451bb4c2a22b"
+    },
+    {
+      "path": "baseline_v1/predictions/gptoss_20b__humaneval_plus.jsonl",
+      "bytes": 309878,
+      "sha256": "5c94299e4e22e27fe18a43e9344031c234a182bea00381a735dfe8c466bfb40d"
+    },
+    {
+      "path": "baseline_v1/predictions/gptoss_20b__ifeval.jsonl",
+      "bytes": 1613323,
+      "sha256": "6397e32a8266aa0193638f2b23e44ed54f65cbc372fac1d151d9517871d1640d"
+    },
+    {
+      "path": "baseline_v1/predictions/gptoss_20b__longbench_multinews.jsonl",
+      "bytes": 1623986,
+      "sha256": "e2686cc26a316d8946325c6ca447f48c07fff93ccf42fb46379a875bd3fe5022"
+    },
+    {
+      "path": "baseline_v1/predictions/gptoss_20b__longbench_qasper.jsonl",
+      "bytes": 273122,
+      "sha256": "fd68dea68696a77b0d48253c54e74aa0c18c0cd034079ba218e036c58e3f7f04"
+    },
+    {
+      "path": "baseline_v1/predictions/lfm2_8b_a1b__gsm8k.jsonl",
+      "bytes": 416598,
+      "sha256": "b10e6fa600842be77b353f22562a9776d590ef890f9333b5fb9a2f070fd4a8c3"
+    },
+    {
+      "path": "baseline_v1/predictions/lfm2_8b_a1b__humaneval_plus.jsonl",
+      "bytes": 231260,
+      "sha256": "e281f65a296f2434756825e03bc5a3c113cf7454c0a641363ac65d4f57f91353"
+    },
+    {
+      "path": "baseline_v1/predictions/lfm2_8b_a1b__ifeval.jsonl",
+      "bytes": 1384164,
+      "sha256": "6f4c483119650640e89652e1ff0640a4a05bb68ed1dd0e933f0c3fbffff98bbe"
+    },
+    {
+      "path": "baseline_v1/predictions/lfm2_8b_a1b__longbench_multinews.jsonl",
+      "bytes": 767520,
+      "sha256": "d1c2117e189a3a035a7fc6fd5407632c70cad60aaade7a1738da49fb9cda51b5"
+    },
+    {
+      "path": "baseline_v1/predictions/lfm2_8b_a1b__longbench_qasper.jsonl",
+      "bytes": 250097,
+      "sha256": "7990bd5d7dd372a3ff3aa26eed0e1069fafdb5b17b2d070968cbd75f9d862b9e"
+    },
+    {
+      "path": "baseline_v1/predictions/llama31_8b__gsm8k.jsonl",
+      "bytes": 808114,
+      "sha256": "bce76b5bd217c4eb95a3c700007e9d2c1ec7928c807d6bca1253cdf3805b7b31"
+    },
+    {
+      "path": "baseline_v1/predictions/llama31_8b__humaneval_plus.jsonl",
+      "bytes": 265508,
+      "sha256": "88155f8481e6122600de00cb0c69173b74e0c2e7dddd8418d106ed1d568d8e3c"
+    },
+    {
+      "path": "baseline_v1/predictions/llama31_8b__ifeval.jsonl",
+      "bytes": 1348927,
+      "sha256": "6eb2ef14f521a164244f13f6d2a3a760fd0dd0604f1e5b06e3d3b4db3d4e8e78"
+    },
+    {
+      "path": "baseline_v1/predictions/llama31_8b__longbench_multinews.jsonl",
+      "bytes": 1081246,
+      "sha256": "1e564d61b7d9ae618c7efe99363229e8f513521dc5e1686b9060a65b78040378"
+    },
+    {
+      "path": "baseline_v1/predictions/llama31_8b__longbench_qasper.jsonl",
+      "bytes": 236516,
+      "sha256": "4018e69afdfaa814ac477540da5982355001220a3f7db71dc6ece671db86277a"
+    },
+    {
+      "path": "baseline_v1/predictions/ministral3_3b__gsm8k.jsonl",
+      "bytes": 540048,
+      "sha256": "1eafe85c25501fdc64e6dc902793942ddbb1569e7617f720f9a9acf83dc3fcea"
+    },
+    {
+      "path": "baseline_v1/predictions/ministral3_3b__humaneval_plus.jsonl",
+      "bytes": 222575,
+      "sha256": "3c7610d4e1f408537bff268cfe586b9d7aae7cb9bab85aad009e054699c99fc9"
+    },
+    {
+      "path": "baseline_v1/predictions/ministral3_3b__ifeval.jsonl",
+      "bytes": 1815049,
+      "sha256": "36e12b6e0d9d7eee351e531d5b0ce4f20bf6d7dea3728f8a9ecc5a93fd4954e3"
+    },
+    {
+      "path": "baseline_v1/predictions/ministral3_3b__longbench_multinews.jsonl",
+      "bytes": 1724845,
+      "sha256": "76935fdcbd3ad61464039ca66f3581782f717c337d9a0764e95e0f82c8bb1ddc"
+    },
+    {
+      "path": "baseline_v1/predictions/ministral3_3b__longbench_qasper.jsonl",
+      "bytes": 237930,
+      "sha256": "0a5ddbb45de6b28aca1157cb5e0db3983d82e8eefd7835d3c135169b4044677d"
+    },
+    {
+      "path": "baseline_v1/predictions/phi4_mini__gsm8k.jsonl",
+      "bytes": 428856,
+      "sha256": "8637cc6a68cd99e3a8d80cf2c15b2179184a08fd3a65b4d902a60e56221bf860"
+    },
+    {
+      "path": "baseline_v1/predictions/phi4_mini__humaneval_plus.jsonl",
+      "bytes": 220211,
+      "sha256": "714fdeaacccc460293cd431cf0a30ac38e79f5bb518e6641e12a348e4d2c1af7"
+    },
+    {
+      "path": "baseline_v1/predictions/phi4_mini__ifeval.jsonl",
+      "bytes": 1686911,
+      "sha256": "6c896dc414e291b6730bd39ebb131548c8e3d09013b549d6d21446130240be14"
+    },
+    {
+      "path": "baseline_v1/predictions/phi4_mini__longbench_multinews.jsonl",
+      "bytes": 1379070,
+      "sha256": "453ab71e0814633c8db3103d39264ac00973bb045ef0c98ddbbe28fb4e3d402e"
+    },
+    {
+      "path": "baseline_v1/predictions/phi4_mini__longbench_qasper.jsonl",
+      "bytes": 216175,
+      "sha256": "8843365e87e63e73ff86a8fb4468dda018ee51357d27f5405332eff72fa775b4"
+    },
+    {
+      "path": "expansion_v2/predictions/gemma4_26b_a4b__gsm8k.jsonl",
+      "bytes": 392982,
+      "sha256": "ee983514405496f70ee46f4040cb87e024b3904af32271396b2f3e2bd1fab621"
+    },
+    {
+      "path": "expansion_v2/predictions/gemma4_26b_a4b__humaneval_plus.jsonl",
+      "bytes": 299707,
+      "sha256": "04d76f67c1576f8ed575cb3f8ae593f5f2cd48f8dfd24339865b042d4f45fd7b"
+    },
+    {
+      "path": "expansion_v2/predictions/gemma4_26b_a4b__ifeval.jsonl",
+      "bytes": 1305782,
+      "sha256": "066dd2aa9f677444a4a03f946c1df44e884951a34592dfce39bf73d291aee206"
+    },
+    {
+      "path": "expansion_v2/predictions/gemma4_26b_a4b__longbench_multinews.jsonl",
+      "bytes": 1376683,
+      "sha256": "f6b0c56fa0afac050b900f4d81fd0daaf97c754dbd7d31e49353bcaef7c961ff"
+    },
+    {
+      "path": "expansion_v2/predictions/gemma4_26b_a4b__longbench_qasper.jsonl",
+      "bytes": 241359,
+      "sha256": "cfc2911a01c17a08e675c005270483f576ef7b04d97eaf037d3074b38e7f0c88"
+    },
+    {
+      "path": "expansion_v2/predictions/lfm3_1_7b__gsm8k.jsonl",
+      "bytes": 1095330,
+      "sha256": "c241c045fa45976990047e21571457273d1813a5909b727bb06cc24cb0d1ffcd"
+    },
+    {
+      "path": "expansion_v2/predictions/lfm3_1_7b__humaneval_plus.jsonl",
+      "bytes": 836505,
+      "sha256": "b2bb5ab5aa4c61851e45537a0cfc0af3e7776303ed947d100053f21ba8cafd1e"
+    },
+    {
+      "path": "expansion_v2/predictions/lfm3_1_7b__ifeval.jsonl",
+      "bytes": 1462387,
+      "sha256": "52b4b7108082c045fc3f9baa022d2596f3ae92b99f9d7d0d6cfc58857ec23e5a"
+    },
+    {
+      "path": "expansion_v2/predictions/lfm3_1_7b__longbench_multinews.jsonl",
+      "bytes": 1091203,
+      "sha256": "d471bdd2d4f6608f901a7f01e4b5711bcc2331f2ad57dd3c2a43ecc2f23f81c1"
+    },
+    {
+      "path": "expansion_v2/predictions/lfm3_1_7b__longbench_qasper.jsonl",
+      "bytes": 281028,
+      "sha256": "cad4283dfc888624135e8b2dea55e5c631dac4a0f851fa2fc9f846cb53cb9f75"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_4b_inst__gsm8k.jsonl",
+      "bytes": 433621,
+      "sha256": "411c556efda94b090f06410dc93ea2e96d24309c160a7c7d67c1774801f48e67"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_4b_inst__humaneval_plus.jsonl",
+      "bytes": 300193,
+      "sha256": "bf9cc3ff1e96c9579ce28adb0f8e690f9f7d2e6fac6933a9ab18b76fb738a0ea"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_4b_inst__ifeval.jsonl",
+      "bytes": 1275270,
+      "sha256": "02f93d382e139ff835c7cb1ef3a213d0a630e1db4ffafbbbe44ba74c81a15f68"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_4b_inst__longbench_multinews.jsonl",
+      "bytes": 1268751,
+      "sha256": "ac6b0f723d3ad342244ccc60d3ab6fe02d34baffcdc52eb37319a7f815888dfe"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_4b_inst__longbench_qasper.jsonl",
+      "bytes": 234265,
+      "sha256": "f7058496099aa0e71555c627bf63f416d27849c9d3f4f7c86e09a4e843fccdf5"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_9b_inst__gsm8k.jsonl",
+      "bytes": 442934,
+      "sha256": "1db69211a4b784c47321a6f362f9b55ecf590e38f0f1713c13ceaf367d0b3f45"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_9b_inst__humaneval_plus.jsonl",
+      "bytes": 263055,
+      "sha256": "73e5a891a08dc34cbf46e20343241b812f8579ebb0866559a360720f1121b464"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_9b_inst__ifeval.jsonl",
+      "bytes": 1332021,
+      "sha256": "f6e65a6c74b5519a818b2f694b482b8a6699eb7096f2483cba07f48ea5a52acd"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_9b_inst__longbench_multinews.jsonl",
+      "bytes": 1520576,
+      "sha256": "c761538839abf681d2fb352f3363098d6099a17ca34eb0d4c2859cb5e687f9c3"
+    },
+    {
+      "path": "expansion_v2/predictions/qwen35_9b_inst__longbench_qasper.jsonl",
+      "bytes": 236673,
+      "sha256": "7b420a061cb91f0f4b15d6665c4e96f08cae68fa522211a48af2c2a06ad75079"
+    },
+    {
+      "path": "expansion_v2/protocol.json",
+      "bytes": 300615,
+      "sha256": "1f32c8ad911b29d2440f7acdde0266f22a21621905c095e6ca0bec31b2f6d42a"
+    }
+  ],
+  "note": "Context token ids, raw telemetry samples and request timestamps were removed; every score, response, token count, duration and memory peak is kept."
+}

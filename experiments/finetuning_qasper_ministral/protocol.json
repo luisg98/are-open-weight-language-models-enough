@@ -1,0 +1,88 @@
+{
+  "study_id": "qasper_ministral3_ft_20261213",
+  "frozen_at": "2026-12-13, before any training run, replay generation or evaluation response of Ministral 3 3B",
+  "parent_protocols": [
+    "experiments/finetuning_qasper/protocol.json (qasper_lfm3_rag_ft_20261201)",
+    "experiments/finetuning_qasper/protocol_robustness.json (qasper_lfm3_ft_robustness_20261210)"
+  ],
+  "question": "Do the three LFM3-1.7B results (a large Qasper gain, a large loss on general tasks, and the avoidance of that loss by self-generated replay) hold for a second phone-sized model from another developer and architecture?",
+  "why_this_model": "Ministral 3 3B is the RQ1 configuration of at most 4B parameters with the lowest Qasper F1 after LFM3-1.7B (40.1 on the laptop), a dense transformer from a European developer, and has no reasoning mode, so a loss on the general tasks cannot come from suppressing hidden reasoning, the mechanism found for LFM3-1.7B.",
+  "hardware": "Windows desktop, NVIDIA RTX 5060 Ti 16 GB, Intel Core i7-14700KF. Nothing is merged with M1 Pro results.",
+  "base_weights": {
+    "repo": "mistralai/Ministral-3-3B-Instruct-2512-BF16",
+    "revision": "ef287ce8b4b5f858eaf679e9d6402265beb8624f",
+    "architecture": "Mistral3ForConditionalGeneration: a 26-layer Ministral 3 language model (about 3.4B parameters, tied embeddings, 131,072-token vocabulary) and a Pixtral vision encoder with its projector (about 0.4B), which no prompt of this study uses",
+    "tokenizer": "the repository's tokenizer loaded with fix_mistral_regex=True, the pre-tokenization that the transformers warning and the model card's mistral-common tokenizer require; prompt token counts are checked against Ollama's count before any evaluation"
+  },
+  "chat_format": {
+    "rendering": "<s>[INST]{user}[/INST] for the prompt and {answer}</s> for the target, which is the repository template's rendering after its system block; messages with a system message add [SYSTEM_PROMPT]{system}[/SYSTEM_PROMPT] after <s>",
+    "system_message": "none, as in the LFM3 experiment. The template's default system message (Le Chat persona, current date, tool instructions; 415 to 524 tokens in RQ1) is not used: it changes with the date of rendering, and in RQ1 it clipped 71 of the 200 Qasper documents. The base build of this study is therefore not the RQ1 configuration, and its scores are not compared with RQ1's.",
+    "ollama_template": "{{ if .System }}[SYSTEM_PROMPT]{{ .System }}[/SYSTEM_PROMPT]{{ end }}{{ if .Prompt }}[INST]{{ .Prompt }}[/INST]{{ end }}{{ .Response }}, with the BOS token added by the GGUF tokenizer, the stop strings of the RQ1 build (<s>, [INST]) and Ollama's default sampling parameters, as the RQ1 build has no PARAMETER lines besides its stops"
+  },
+  "data": {
+    "examples": "the 2,294 training and 299 validation examples of the LFM3 run (work/train.jsonl, val.jsonl): same papers, questions, targets, full-paper or passage assignment and selected passages (stored chunk indices), re-rendered in the Ministral chat format",
+    "context_budget": "8192 - 2048 - 32 = 6112 prompt tokens counted with the Ministral tokenizer; longer contexts are cropped head and tail, as before",
+    "evaluation_inputs": "the 200 LongBench items with their LongBench context and the 1,451 Qasper v0.3 test questions with the paper rendered from Qasper's JSON, both re-cropped to the budget with the Ministral tokenizer"
+  },
+  "fine_tuning": {
+    "method": "LoRA (PEFT), rank 16, alpha 32, dropout 0.05",
+    "target_modules": "all linear projections of the language model: q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj (regex restricted to model.language_model; the vision encoder, projector and embeddings are frozen)",
+    "loss": "answer tokens only (prompt masked); target ends with </s>",
+    "optimizer": "AdamW, learning rate 2e-4, cosine decay, 3% warm-up, weight decay 0.0",
+    "batch": "1 sequence per step, gradient accumulation 16",
+    "epochs": 2,
+    "checkpoint_selection": "adapter saved at the end of each epoch; the one with the lower validation loss on the Qasper val.jsonl is used; no evaluation item is read before selection",
+    "precision": "bf16 weights and compute, gradient checkpointing, SDPA attention",
+    "memory_management": "allowed without changing the computation: projecting only the answer positions to the vocabulary (as in the LFM3 runs), a cap on PyTorch's CUDA memory and releasing its cache after every example (as in the LFM3 replay run). A memory probe of a few optimizer steps on the longest examples is run first; if the model does not fit on the card with these, the study stops and nothing else is changed.",
+    "runs": {
+      "ft": "Qasper train.jsonl, seed 42",
+      "ft_replay": "Qasper train.jsonl plus the Ministral replay set (1:1), seed 42"
+    },
+    "measured": "wall-clock training time, tokens per second, peak allocated VRAM, GPU board energy (nvidia-smi power.draw at ~8 Hz, idle baseline)"
+  },
+  "replay": {
+    "principle": "general prompts answered by the unmodified Ministral base build, as in protocol_robustness.json",
+    "generator": "the own_base F16 build through Ollama /api/chat, think:false, temperature 0, seed 42, num_ctx 4096, num_predict 1024, no system message",
+    "sources_and_rules": "unchanged from protocol_robustness.json: GSM8K train questions kept only if the AI2 numerical verifier accepts the answer, no_robots single-turn prompts (revision e6f9a4ac) kept if the generation stopped before the cap and is not empty, 1,147 kept from each, drawn in the same seed-42 shuffled orders",
+    "format": "prompt in the Ministral chat format, target = the base build's answer + </s>"
+  },
+  "export": "each selected adapter is merged into the bf16 base, the merged model is converted with the parent study's llama.cpp checkout (convert_hf_to_gguf.py, text model only) to an F16 GGUF and registered in Ollama as ministral3-qasper-{own-base,ft,ft-replay}:f16; the unmodified base weights pass through the identical pipeline (own_base)",
+  "evaluation": {
+    "models": ["own_base", "ft", "ft_replay"],
+    "battery": "the seven tasks of protocol_robustness.json with their prompts, generation settings and scorers: qasper200 (full paper), qasper_test (1,451, full paper), gsm8k300 (RQ1 8-shot prompt, AI2 verifier and strict match), ifeval541 (strict and loose), multinews200 (ROUGE-L, context fitted by Ollama's count), euroifeval541 (/api/chat, empty system message, 4,096-token context, 1,024-token cap), eummlu527 (Portuguese system instruction, 16-token cap; exact and first-character reading)",
+    "generation": "Qasper, GSM8K, IFEval and MultiNews through /api/generate, think:false, temperature 0, seed 42, num_ctx 8192, num_predict 2048",
+    "runtime": "the desktop's Ollama server with flash attention and a q8_0 KV cache, one request at a time; the model must be fully on the GPU",
+    "prompt_check": "before the battery, Ollama's prompt token count must equal the training tokenizer's count on three Qasper prompts and one prompt with a system message; otherwise the template is corrected before any evaluated response"
+  },
+  "statistics": {
+    "primary": "ft - own_base on qasper200, paired over papers: sign-flip permutation test (10,000 permutations, seed 42) and percentile bootstrap 95% interval (10,000 resamples, seed 42)",
+    "secondary": "ft - own_base and ft_replay - own_base on every task, and ft_replay - ft; Qasper and the test split with the paper-level tests, binary tasks with exact McNemar tests, MultiNews with an item bootstrap; unadjusted, as in protocol_robustness.json",
+    "comparison_with_lfm3": "descriptive only, side by side; the two models are not pooled or tested against each other"
+  },
+  "amendments": [
+    {
+      "date": "2026-12-13",
+      "timing": "after two memory probes of three optimizer steps on the longest training examples, before any training run, replay generation or evaluation response",
+      "finding": "PyTorch 2.11's Windows build has no flash attention, and with Ministral's grouped key/value heads (32 query, 8 key/value) SDPA fell back to its math kernel, which materializes the full attention matrix. The first probe overflowed the card into shared system memory (15.95 of 16.3 GB, 45 W at 100% utilization); the second, with the memory cap and cache release, failed allocating 4.83 GiB inside SDPA.",
+      "change": "training repeats the key/value heads before SDPA, as transformers does whenever it does not pass them grouped, and allows only SDPA's memory-efficient kernel (flash, cuDNN and math disabled), so an unsupported case fails instead of falling back. The kernel computes the same exact attention; nothing else changes. Inference is unaffected (llama.cpp in Ollama)."
+    },
+    {
+      "date": "2026-12-13",
+      "timing": "after registering the own_base build, at the prompt check, before any replay generation or evaluation response",
+      "finding": "the prompt check failed: for templated requests Ollama counted 540 tokens more than the training tokenizer on each Qasper prompt (4,629 against 4,089), and a request for 'Hello there' was rendered with Ministral's default system message (545 tokens) although the Modelfile template has no system block; the count matched for a prompt with a system message, and a raw request for [INST]Hello there[/INST] gave 5 tokens (BOS, [INST], two words, [/INST]).",
+      "change": "every request of the study (prompt check, replay generation and battery) is sent to /api/generate with raw=true, its prompt rendered by the training renderer without the leading <s>, which Ollama adds; chat-protocol tasks render their system message, if any, as [SYSTEM_PROMPT]...[/SYSTEM_PROMPT], and an empty system message renders no block. Generation options, stop strings and the MultiNews fitting by Ollama's own count are unchanged; the count was checked to be the full prompt length when the prompt is cached (804 tokens both times). The prompt check is repeated with raw requests before any evaluated response."
+    },
+    {
+      "date": "2026-12-13",
+      "timing": "after 291 replay generations made one at a time on the desktop's Ollama server, before any training run and any evaluation response",
+      "finding": "at one request at a time the remaining chain was estimated at about 29 hours (replay 4.3 h, the three batteries about 12 h, of which the MultiNews crop search took about 1.5 h per build).",
+      "change": "replay generation and the three batteries run on a private Ollama server started by the chain on 127.0.0.1:11435, with the installed Ollama and the server settings of the LFM3 battery (OLLAMA_MAX_LOADED_MODELS=1, OLLAMA_KV_CACHE_TYPE=q8_0, OLLAMA_FLASH_ATTENTION=true, OLLAMA_NOPRUNE=true) plus OLLAMA_NUM_PARALLEL=4, and the scripts keep four requests in flight. Replay candidates are generated in ordered chunks and kept or rejected in candidate order, so the kept set is the one a sequential pass over the same responses would keep; the 291 sequential generations are set aside, unused, so that all replay data come from one server condition. The MultiNews crop depends only on the tokenizer and the prompt, which the three builds share, so it is fitted once, by the first build evaluated, and reused; reuse requires the same uncropped prompt (SHA-256) and every evaluated MultiNews prompt must still count at most 6,112 tokens (num_ctx minus num_predict minus 32) in Ollama, or the run stops. Training, export and the prompt check are unchanged. Consequences: latencies are those of four concurrent requests and are not compared with the LFM3 battery, which ran one request at a time; concurrency can change some responses, as the LFM3 pilot found, but the three Ministral builds share the condition, and comparisons with the LFM3 study were already descriptive only."
+    }
+  ],
+  "limitations_known_in_advance": [
+    "one seed per training condition; the LFM3 seeds bound the run-to-run variation of that model only",
+    "the base build runs without the default system message, so it is not the RQ1 configuration",
+    "the vision encoder is loaded but unused and not adapted",
+    "F16 builds only; no 4-bit control, no format or prompt controls and no unmerged adapter, which the LFM3 study already covers"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "study_id": "qasper_lfm3_rag_ft_20261201",
+  "which": "ft_replay_s43",
+  "adapter": "~\\.cache\\qasper-ft\\work\\lora_replay_s43\\epoch_2",
+  "tag": "lfm3-qasper-ft-replay-s43:f16",
+  "ollama_digest": "d17a508a6d606b7d43b1f8034092aca3df21d63b35a21c1708466d8b03589c55",
+  "gguf_f16_sha256": "9c684b5754b65c11865518da559cdd49a2b87ad6d2aa9873a04c140c718c5601",
+  "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+  "created_utc": "2026-12-22T20:45:36.030993+00:00",
+  "adapter_sha256": "d76b0b567d1da8fe7e091a1bfd6b778799ac3e9ee2e54dd5600277b031e2129c"
+}

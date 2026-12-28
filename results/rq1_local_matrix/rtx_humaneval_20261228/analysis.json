@@ -1,0 +1,105 @@
+{
+  "method": "Paired tests on HumanEval+ for the four desktop configurations.",
+  "items": 164,
+  "solved": {
+    "qwen4_35b": 141,
+    "gemma4_26b": 151,
+    "eurollm_22b": 70,
+    "gptoss_20b": 150
+  },
+  "empty_answers": {
+    "qwen4_35b": [
+      "HumanEval/163"
+    ],
+    "gemma4_26b": [],
+    "eurollm_22b": [],
+    "gptoss_20b": [
+      "HumanEval/76",
+      "HumanEval/145"
+    ]
+  },
+  "means": {
+    "gemma4_26b": 92.07317073170732,
+    "gptoss_20b": 91.46341463414635,
+    "qwen4_35b": 85.97560975609755,
+    "eurollm_22b": 42.68292682926829
+  },
+  "tiers": [
+    [
+      "gemma4_26b",
+      "gptoss_20b",
+      "qwen4_35b"
+    ],
+    [
+      "eurollm_22b"
+    ]
+  ],
+  "comparisons": [
+    {
+      "better": "gemma4_26b",
+      "worse": "gptoss_20b",
+      "test": "mcnemar_exact",
+      "discordant_better": 7,
+      "discordant_worse": 6,
+      "delta": 0.6097560975609762,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant": false
+    },
+    {
+      "better": "gemma4_26b",
+      "worse": "qwen4_35b",
+      "test": "mcnemar_exact",
+      "discordant_better": 15,
+      "discordant_worse": 5,
+      "delta": 6.0975609756097615,
+      "p_raw": 0.04138946533203125,
+      "p_holm": 0.12416839599609375,
+      "significant": false
+    },
+    {
+      "better": "gemma4_26b",
+      "worse": "eurollm_22b",
+      "test": "mcnemar_exact",
+      "discordant_better": 81,
+      "discordant_worse": 0,
+      "delta": 49.39024390243903,
+      "p_raw": 8.271806125530277e-25,
+      "p_holm": 4.963083675318166e-24,
+      "significant": true
+    },
+    {
+      "better": "gptoss_20b",
+      "worse": "qwen4_35b",
+      "test": "mcnemar_exact",
+      "discordant_better": 14,
+      "discordant_worse": 5,
+      "delta": 5.487804878048785,
+      "p_raw": 0.063568115234375,
+      "p_holm": 0.12713623046875,
+      "significant": false
+    },
+    {
+      "better": "gptoss_20b",
+      "worse": "eurollm_22b",
+      "test": "mcnemar_exact",
+      "discordant_better": 82,
+      "discordant_worse": 2,
+      "delta": 48.78048780487806,
+      "p_raw": 3.6923274592835773e-22,
+      "p_holm": 1.8461637296417886e-21,
+      "significant": true
+    },
+    {
+      "better": "qwen4_35b",
+      "worse": "eurollm_22b",
+      "test": "mcnemar_exact",
+      "discordant_better": 74,
+      "discordant_worse": 3,
+      "delta": 43.292682926829265,
+      "p_raw": 1.0078897978938123e-18,
+      "p_holm": 4.031559191575249e-18,
+      "significant": true
+    }
+  ]
+}

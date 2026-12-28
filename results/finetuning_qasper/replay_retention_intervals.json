@@ -1,0 +1,170 @@
+{
+  "contrast": "ft_replay minus own_base",
+  "units": "Percentage points, except MultiNews in ROUGE-L points (0-100).",
+  "scorer": "experiments/finetuning_qasper/16_analyze_robustness.py",
+  "bootstrap": {
+    "method": "Paired item bootstrap, percentile interval, linear quantiles",
+    "resamples": 10000,
+    "rng": "NumPy default_rng (PCG64)",
+    "rng_seed": 42,
+    "nominal_coverage": 0.95,
+    "scope": "Marginal per contrast, without multiplicity adjustment. Conditional on the fixed base and replay checkpoints and recorded generations. Both models have one replay training seed (42), so coverage over training seeds is not estimated."
+  },
+  "denominators": {
+    "gsm8k300": 300,
+    "ifeval541": 541,
+    "euroifeval541": 541,
+    "multinews200": 200,
+    "eummlu527": 527
+  },
+  "verification": "Identical unique item IDs across both arms and both models within each task. Denominators, scores, deltas and existing MultiNews intervals checked against archived analyses. Generation errors retained and scored under the archived protocol.",
+  "models": {
+    "LFM3-1.7B": {
+      "battery": "results/finetuning_qasper/qasper_lfm3_robustness_20261210.jsonl",
+      "archived_summary": "results/finetuning_qasper/qasper_lfm3_robustness_summary.json",
+      "generation_errors": {},
+      "results": {
+        "gsm8k300:ai2": {
+          "base": 84.0,
+          "replay": 83.666667,
+          "delta": -0.333333,
+          "ci95": [
+            -5.0,
+            4.333333
+          ]
+        },
+        "gsm8k300:strict": {
+          "base": 49.333333,
+          "replay": 36.333333,
+          "delta": -13.0,
+          "ci95": [
+            -20.0,
+            -5.666667
+          ]
+        },
+        "ifeval541:strict": {
+          "base": 73.197782,
+          "replay": 72.273567,
+          "delta": -0.924214,
+          "ci95": [
+            -4.621072,
+            2.5878
+          ]
+        },
+        "euroifeval541:strict": {
+          "base": 61.737523,
+          "replay": 60.073937,
+          "delta": -1.663586,
+          "ci95": [
+            -5.175601,
+            1.848429
+          ]
+        },
+        "multinews200:score": {
+          "base": 20.86639,
+          "replay": 21.61354,
+          "delta": 0.74715,
+          "ci95": [
+            0.231071,
+            1.260283
+          ]
+        },
+        "eummlu527:exact": {
+          "base": 18.975332,
+          "replay": 47.628083,
+          "delta": 28.652751,
+          "ci95": [
+            24.288425,
+            33.021822
+          ]
+        },
+        "eummlu527:first_char": {
+          "base": 36.242884,
+          "replay": 47.817837,
+          "delta": 11.574953,
+          "ci95": [
+            7.40038,
+            15.749526
+          ]
+        }
+      }
+    },
+    "Ministral 3 3B": {
+      "battery": "results/finetuning_qasper_ministral_v2/qasper_ministral3_v2_battery.jsonl",
+      "archived_summary": "results/finetuning_qasper_ministral_v2/qasper_ministral3_v2_summary.json",
+      "generation_errors": {
+        "ifeval541": {
+          "own_base": 1
+        },
+        "euroifeval541": {
+          "own_base": 1
+        }
+      },
+      "results": {
+        "gsm8k300:ai2": {
+          "base": 84.666667,
+          "replay": 85.666667,
+          "delta": 1.0,
+          "ci95": [
+            -2.666667,
+            4.666667
+          ]
+        },
+        "gsm8k300:strict": {
+          "base": 1.666667,
+          "replay": 8.333333,
+          "delta": 6.666667,
+          "ci95": [
+            4.0,
+            9.666667
+          ]
+        },
+        "ifeval541:strict": {
+          "base": 56.377079,
+          "replay": 58.595194,
+          "delta": 2.218115,
+          "ci95": [
+            -1.2939,
+            5.914972
+          ]
+        },
+        "euroifeval541:strict": {
+          "base": 47.874307,
+          "replay": 47.134935,
+          "delta": -0.739372,
+          "ci95": [
+            -3.881701,
+            2.402957
+          ]
+        },
+        "multinews200:score": {
+          "base": 19.021078,
+          "replay": 19.959128,
+          "delta": 0.938049,
+          "ci95": [
+            0.53656,
+            1.339916
+          ]
+        },
+        "eummlu527:exact": {
+          "base": 61.859583,
+          "replay": 64.516129,
+          "delta": 2.656546,
+          "ci95": [
+            0.189753,
+            5.12334
+          ]
+        },
+        "eummlu527:first_char": {
+          "base": 61.859583,
+          "replay": 64.705882,
+          "delta": 2.8463,
+          "ci95": [
+            0.379507,
+            5.313093
+          ]
+        }
+      }
+    }
+  }
+}

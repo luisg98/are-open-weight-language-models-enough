@@ -1,0 +1,36 @@
+{
+  "study_id": "qasper_ministral3_ft_v2_20261215",
+  "name": "ft_e05",
+  "adapter": "~\\.cache\\qasper-ft\\work_ministral_v2\\lora_ft_lr1e4\\epoch_0_5",
+  "tag": "ministral3-qasper-v2-ft-e05:f16",
+  "ollama_digest": "7c7a5384d1de04d2659c5af723a0a31cce6506c51ac97d5c16455f76d78b6b21",
+  "gguf_f16_sha256": "619c4bcd1d75fc98ab4021a554083e07ab7a670773f027d19ec844dff4300e9f",
+  "prompt_check": [
+    {
+      "system": false,
+      "ollama": 4089,
+      "tokenizer": 4089,
+      "error": null
+    },
+    {
+      "system": false,
+      "ollama": 3472,
+      "tokenizer": 3472,
+      "error": null
+    },
+    {
+      "system": false,
+      "ollama": 4539,
+      "tokenizer": 4539,
+      "error": null
+    },
+    {
+      "system": true,
+      "ollama": 31,
+      "tokenizer": 31,
+      "error": null
+    }
+  ],
+  "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+  "created_utc": "2026-12-15T17:35:51.143252+00:00"
+}

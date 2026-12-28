@@ -1,0 +1,89 @@
+{
+  "study_id": "qasper_lfm3_ft_robustness_20261210",
+  "frozen_at": "2026-12-10, before any new training run, replay generation or adapter-runtime measurement",
+  "requested_by": "User, 2026-12-10: Future Research item 1 (seeds, general-task examples in training, adapter applied only to its task); choices: two new seeds, replay of the base model's own answers, all three parts.",
+  "parent_protocol": "protocol.json (qasper_lfm3_rag_ft_20261201); everything not stated here is unchanged from it",
+  "questions": [
+    "Seeds: how much do the Qasper gain and the losses on the general tasks vary between training runs that differ only in the training seed?",
+    "Replay: how much of the loss on the general tasks is avoided when the training set also contains general prompts answered by the base model itself, and at what cost to the Qasper gain?",
+    "Adapter on demand: does applying the unmerged adapter only to Qasper requests keep the gain while leaving the other tasks at the base model's level, and what does this cost in memory and response time compared with the merged build?"
+  ],
+  "hardware": "Windows desktop, NVIDIA RTX 5060 Ti 16 GB, Intel Core i7-14700KF; Ollama 0.40.21; llama.cpp b12870. Nothing is merged with M1 Pro results.",
+  "training_runs": {
+    "ft_s43": "Qasper train.jsonl as in the parent study, seed 43",
+    "ft_s44": "Qasper train.jsonl as in the parent study, seed 44",
+    "ft_replay": "Qasper train.jsonl plus replay.jsonl (1:1), seed 42",
+    "unchanged": "data preparation (including the seed-42 assignment of full-paper and retrieval inputs), LoRA configuration, optimizer, schedule shape, 2 epochs over the training set, gradient accumulation 16, epoch selection by validation loss on the Qasper val.jsonl only",
+    "seed_scope": "the training seed sets torch's and Python's generators: LoRA initialization, dropout masks and example order; CUDA kernels are not forced to be deterministic",
+    "reference": "the archived seed-42 run (work/lora/train_record.json) is the third seed"
+  },
+  "replay": {
+    "principle": "general prompts answered by the unmodified base model (self-generated replay), so the mixture teaches no new capability and isolates the avoidance of forgetting",
+    "generator": "lfm3-qasper-own-base:f16 through Ollama /api/chat, think:false, temperature 0, seed 42, num_ctx 4096, num_predict 1024, no system message",
+    "sources": {
+      "gsm8k_train": "GSM8K train split (rq1-suite cache, 7,473 items; the eight exemplars of the lm-eval chain-of-thought prompt are hand-written problems, none of them a train item, so none is excluded); prompt = the question alone; kept only if the last number of the answer equals the reference answer under the AI2 numerical verifier of the dissertation (rq1_local_matrix/gsm8k_ai2_audit.py; rejection sampling)",
+      "no_robots": "HuggingFaceH4/no_robots train split, single-turn conversations with a user turn followed by an assistant turn and no system turn; prompt = the user turn; kept only if the generation stopped before the cap and is not empty"
+    },
+    "size": "as many replay examples as Qasper training examples (2,294): 1,147 from each source, drawn in a seed-42 shuffled order until each quota is filled",
+    "format": "prompt = LFM3 chat template with enable_thinking=False on the user turn; target = the base model's answer + <|im_end|>; loss on the answer tokens only, as for Qasper",
+    "overlap_with_evaluation": "GSM8K train shares no item with the GSM8K test items evaluated; replay on GSM8K-style problems makes GSM8K an in-distribution retention test, so the retention battery's other tasks (IFEval, MultiNews, European IFEval PT, EU-MMLU) are reported separately as tasks outside the replay sources"
+  },
+  "export": "each selected adapter is merged into the bf16 base and converted to an F16 GGUF with the parent pipeline (03_export_gguf.py), registered in Ollama as lfm3-qasper-ft-{s43,s44,replay}:f16",
+  "evaluation": {
+    "models": ["own_base (lfm3-qasper-own-base:f16)", "ft_s42 (lfm3-qasper-ft:f16, archived)", "ft_s43", "ft_s44", "ft_replay"],
+    "battery": {
+      "qasper200": "the 200 LongBench items with the full paper (eval_prompts.jsonl, full_user), LongBench F1",
+      "qasper_test": "the 1,451-question Qasper v0.3 test split with the full paper (test_prompts.jsonl), F1 best over annotators",
+      "gsm8k300": "the 300 GSM8K items of the parent retention check, RQ1 8-shot prompt",
+      "ifeval541": "IFEval-541, strict and loose prompt accuracy",
+      "multinews200": "LongBench MultiNews, ROUGE-L, context fitted by Ollama's count",
+      "euroifeval541": "European IFEval PT, follow-up protocol of 12_run_followups.py",
+      "eummlu527": "EU-MMLU, follow-up protocol of 12_run_followups.py"
+    },
+    "generation": "as in the parent study and 12_run_followups.py (Qasper, GSM8K, IFEval and MultiNews: /api/generate, think:false, temperature 0, seed 42, num_ctx 8192, num_predict 2048)",
+    "runtime_check": "own_base and ft_s42 are re-run on the whole battery under Ollama 0.40.21, so all five models are compared within one runtime version; the archived runs are compared with these re-runs as a repeatability check",
+    "gsm8k_scoring": "the AI2 numerical verifier used in the dissertation (last number of the response, rq1_local_matrix/gsm8k_ai2_audit.py), with the strict lm-eval match kept as a secondary column"
+  },
+  "adapter_runtime": {
+    "runtime": "llama.cpp b12870 llama-server, official Windows CUDA 13.5 x64 build, all layers on the GPU, one slot, 8,192-token context, prompt cache off",
+    "servers": {
+      "merged": "work/gguf/ft-f16.gguf (the merged seed-42 build exported for Ollama)",
+      "base": "work/gguf/own_base-f16.gguf",
+      "base_plus_adapter": "work/gguf/own_base-f16.gguf with work/gguf/ft-lora-f16.gguf loaded through --lora and --lora-init-without-apply; the scale is set per request (1 = adapter on, 0 = off)"
+    },
+    "sampling": "the parameters of the Ollama builds: temperature 0, seed 42, top_k 50, top_p 1, repeat_penalty 1.1, repeat window over the whole context (Ollama's repeat_last_n -1; llama-server refuses -1 in a request, so 8,192, the context size), n_predict 2048; prompts rendered with the LFM3 chat template (enable_thinking=False), GSM8K with the lm-eval stop strings; the scored answer is what Ollama's lfm3 parser would return (a leading <think> block removed, nothing if it is not closed), and the raw text is kept",
+    "arms": {
+      "merged_qasper": "merged server, qasper200",
+      "adapter_on_qasper": "base_plus_adapter server, scale 1, qasper200",
+      "adapter_off_retention": "base_plus_adapter server, scale 0, gsm8k300 and ifeval541",
+      "base_retention": "base server, gsm8k300 and ifeval541",
+      "base_qasper": "base server, qasper200 (runtime comparison with Ollama, lowest priority)",
+      "interleaved": "base_plus_adapter server, the 200 Qasper items (scale 1) alternating with the first 200 GSM8K items (scale 0)"
+    },
+    "measured": "scores; identity of adapter_off and base responses item by item; GPU memory of the server process after loading and at the end (nvidia-smi --query-compute-apps); per-request wall time and llama-server timings (prompt and generation tokens per second); for interleaved, the latency of requests that change the adapter scale compared with the blocked arms",
+    "expectation_stated_in_advance": "with scale 0 the adapter contributes nothing, so adapter_off should reproduce base exactly; the measurement is whether it does in this runtime and what the unmerged adapter costs"
+  },
+  "statistics": {
+    "seeds": "per-seed score of each fine-tuned model and its paired difference from own_base (Qasper: bootstrap 95% interval over papers, 10,000 resamples, seed 42; GSM8K and IFEval: exact McNemar); across the three seeds, the mean, standard deviation and range of each difference, and the pairwise differences between seeds on the same items",
+    "replay": "ft_replay against ft_s42 (same seed, the only difference is the replay data) and against own_base, with the same paired tests; the difference from ft_s42 is read against the range of the three plain seeds",
+    "adapter_runtime": "descriptive: scores, exact-match share of responses between adapter_off and base, memory in MiB, median and 90th-percentile latencies"
+  },
+  "amendments": [
+    {
+      "date": "2026-12-10",
+      "authorization": "User requested parallel preparation and an evaluation throughput pilot while preserving the running training jobs.",
+      "timing": "Before any robustness-battery response; all training remains sequential and unchanged.",
+      "evaluation_parallelism": "At evaluation entry, after training and exports, test 1, 2 and 4 concurrent requests on eight fixed synthetic prompts for own_base and the archived ft_s42. Pilot cap 256 tokens, context 8192, temperature 0, seed 42, think false. No evaluation items or evaluation scores select the configuration.",
+      "selection": "Adopt the fastest candidate only with at least 15% measured wall-time gain over one request, no failed/empty responses, full GPU residency, and exact response, finish-reason and prompt-token-count agreement with the serial pilot on both models; otherwise use one request. A failed serial baseline stops evaluation.",
+      "runtime": "Private Ollama server on 127.0.0.1:11435 with OLLAMA_MAX_LOADED_MODELS=1, q8_0 KV cache, flash attention enabled and OLLAMA_NUM_PARALLEL equal to the selected client concurrency. Disable pruning of the shared model store. Freeze the condition, model digests, version, protocol and code hashes before the first evaluated response; use it for all five models. Scoring and JSONL appends remain in one thread. The private server is shut down after evaluation.",
+      "audit": "Synthetic pilot records remain separate from the evaluated responses. qasper_robustness_execution.json records the decision. Every run and response records concurrency. Batched decoding can differ outside the pilot sample, so archived serial comparisons are descriptive and the new five-model comparison uses one shared condition. Concurrent latency is reported with its concurrency, not treated as isolated-request latency.",
+      "downloads": "Prefetch the first three pinned Qwen checkpoints using CPU/network only, verify all pinned weight hashes, and publish complete directories into the existing domain builder cache. Reserve 96 GiB for upcoming training exports and conversions. Inference still waits for the overnight process."
+    }
+  ],
+  "limitations_known_in_advance": [
+    "three seeds bound the training variance roughly; they do not estimate it precisely",
+    "one replay mixture (one ratio, one seed, two sources); other ratios or sources could avoid more or less of the loss",
+    "the replay data include GSM8K-style problems, so the GSM8K retention of ft_replay is in-distribution",
+    "the adapter-runtime study uses llama.cpp, not Ollama, and a desktop GPU, not a phone"
+  ]
+}

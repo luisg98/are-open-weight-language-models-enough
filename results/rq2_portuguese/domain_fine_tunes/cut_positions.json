@@ -1,0 +1,5484 @@
+{
+"qwen3_8b_oda_math": {
+"eduqa-2007-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-3-sub-3.1": {
+"512": 1954
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p5-item-2-o1": {
+"512": 1554
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 2223,
+"1024": 4309,
+"2048": 8000
+},
+"eduqa-2006-Matem_tica_B_735-2._fase-gNA-p5-item-2-sub-2.2": {
+"512": 1744,
+"1024": 3012,
+"2048": 5389
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p5-item-3-o1": {
+"512": 1323,
+"1024": 2408
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p7-item-7-o1": {
+"512": 1862,
+"1024": 3489
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gII-p9-item-1-sub-1.2": {
+"512": 1352,
+"1024": 2513
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1517
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gII-p9-item-2-sub-2.1": {
+"512": 1794,
+"1024": 3184,
+"2048": 5891
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-4-o1": {
+"512": 1369
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1888,
+"1024": 3881,
+"2048": 7122
+},
+"eduqa-2006-Matem_tica_B_735-2._fase-gNA-p6-item-3-sub-3.2": {
+"512": 1275,
+"1024": 2247,
+"2048": 3844,
+"4096": 7178
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p7-item-7-o1": {
+"512": 1665
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1383,
+"1024": 2233,
+"2048": 4311,
+"4096": 8185
+},
+"eduqa-2008-Matem_tica_B_735-1._fase-gNA-p3-item-2-sub-2.3": {
+"512": 1602
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gII-p10-item-7-sub-7.1": {
+"512": 1379,
+"1024": 2520
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-2-o1": {
+"512": 1350
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-3-o1": {
+"512": 1365
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-4-o1": {
+"512": 1496,
+"1024": 2766
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p6-item-5-o1": {
+"512": 1856,
+"1024": 3425
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gII-p8-item-2-o1": {
+"512": 1422,
+"1024": 3236
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 1683,
+"1024": 3263,
+"2048": 6591,
+"4096": 13141
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p7-item-7-o1": {
+"512": 1576,
+"1024": 2782,
+"2048": 5260
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gII-p8-item-3-sub-3.1": {
+"512": 2142,
+"1024": 3653
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1794
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1881
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1446,
+"1024": 2706
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p7-item-7-o1": {
+"512": 1433
+},
+"eduqa-2008-Matem_tica_B_735-1._fase-gNA-p4-item-4-o1": {
+"512": 1426,
+"1024": 2959,
+"2048": 6546,
+"4096": 14174
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-3-sub-3.1": {
+"512": 1684,
+"1024": 3155
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p6-item-4-o1": {
+"512": 1529,
+"1024": 2858,
+"2048": 5671
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gII-p11-item-7-sub-7.2": {
+"512": 1616,
+"1024": 2753,
+"2048": 5145
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.3": {
+"512": 1174
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-3-sub-3.2": {
+"512": 1523,
+"1024": 2621
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-4-o1": {
+"512": 1651,
+"1024": 3018
+},
+"eduqa-2009-Matem_tica_B_735-2._fase-gIV-p6-item-1-sub-1.2": {
+"512": 1269,
+"1024": 2296
+},
+"eduqa-2009-Matem_tica_B_735-1._fase-gII-p4-item-3-sub-3.1": {
+"512": 1244,
+"1024": 2234
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p5-item-2-o1": {
+"512": 2047,
+"1024": 3648
+},
+"eduqa-2009-Matem_tica_B_735-2._fase-gIV-p6-item-2-o1": {
+"512": 1188,
+"1024": 2125
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p5-item-3-o1": {
+"512": 1193,
+"1024": 2166
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p8-item-7-o1": {
+"512": 1423,
+"1024": 2678
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gII-p9-item-2-sub-2.1": {
+"512": 1628,
+"1024": 3021,
+"2048": 5716
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gII-p9-item-2-sub-2.2": {
+"512": 1798,
+"1024": 3619,
+"2048": 5093
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1748
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p7-item-6-o1": {
+"512": 1674,
+"1024": 3204,
+"2048": 5905,
+"4096": 11838
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-5-o1": {
+"512": 1087,
+"1024": 1891,
+"2048": 3348,
+"4096": 6567
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p6-item-5-o1": {
+"512": 1565,
+"1024": 2902
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1841,
+"1024": 3723,
+"2048": 7263,
+"4096": 12673
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-4-o1": {
+"512": 1565,
+"1024": 2942,
+"2048": 5407,
+"4096": 10102
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1503,
+"1024": 3111,
+"2048": 5403,
+"4096": 10832
+},
+"eduqa-2010-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1848,
+"1024": 3257,
+"2048": 5973
+},
+"eduqa-2010-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.4": {
+"512": 1694,
+"1024": 2965
+},
+"eduqa-2010-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-3-sub-3.1": {
+"512": 1254,
+"1024": 2119,
+"2048": 3607,
+"4096": 6790
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 1710,
+"1024": 3203,
+"2048": 6043
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gI-p5-item-2-o1": {
+"512": 1745,
+"1024": 3281
+},
+"eduqa-2010-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.3": {
+"512": 1792,
+"1024": 3307,
+"2048": 6658,
+"4096": 13356
+},
+"eduqa-2010-Matem_tica_B_735-1._fase-gIII-p6-item-1-sub-1.2": {
+"512": 946,
+"1024": 2143,
+"2048": 4020,
+"4096": 8396
+},
+"eduqa-2010-Matem_tica_B_735-2._fase-gIV-p9-item-2-o1": {
+"512": 1272,
+"1024": 1884,
+"2048": 3509,
+"4096": 7154
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gI-p6-item-4-o1": {
+"512": 1434,
+"1024": 2745,
+"2048": 5770,
+"4096": 11443
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.2": {
+"512": 1607
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.1": {
+"512": 1287,
+"1024": 2051,
+"2048": 4115
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1696
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gII-p10-item-1-sub-1.2": {
+"512": 1680,
+"1024": 3329,
+"2048": 6183,
+"4096": 12190
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1322,
+"1024": 2311,
+"2048": 4368
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gI-p6-item-5-o1": {
+"512": 1789,
+"1024": 3159
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-1-o1": {
+"512": 1745
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gII-p10-item-2-sub-2.1": {
+"512": 1579,
+"1024": 2673
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1603,
+"1024": 2893,
+"2048": 5425
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-2-o1": {
+"512": 1511,
+"1024": 2599
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-3-o1": {
+"512": 1395
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p6-item-7-o1": {
+"512": 1441,
+"1024": 2634
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gII-p9-item-3-sub-3.2": {
+"512": 1406,
+"1024": 2341,
+"2048": 4344
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-3-sub-3.4": {
+"512": 1596,
+"1024": 3128
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-4-sub-4.1": {
+"512": 1505,
+"1024": 2764
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-4-o1": {
+"512": 1583,
+"1024": 3292,
+"2048": 6570,
+"4096": 13459
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-4-sub-4.2": {
+"512": 1738,
+"1024": 2951,
+"2048": 5334
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gII-p9-item-3-sub-3.1": {
+"512": 1594,
+"1024": 2790,
+"2048": 5158,
+"4096": 9882
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-3-sub-3.1": {
+"512": 1189,
+"1024": 2285,
+"2048": 4099,
+"4096": 7018
+},
+"eduqa-2011-Matem_tica_B_735-2._fase-gIV-p10-item-3-o1": {
+"512": 1331,
+"1024": 2047,
+"2048": 4169
+},
+"eduqa-2011-Matem_tica_B_735-2._fase-gIV-p10-item-1-sub-1.1": {
+"512": 1236,
+"1024": 2228,
+"2048": 3843,
+"4096": 8565
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-1-o1": {
+"512": 1383,
+"1024": 2429
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-2-o1": {
+"512": 2191,
+"1024": 3690
+},
+"eduqa-2011-Matem_tica_B_735-1._fase-gII-p4-item-2-sub-2.1": {
+"512": 1072,
+"1024": 2383,
+"2048": 4861,
+"4096": 9837
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-3-o1": {
+"512": 1927,
+"1024": 3945,
+"2048": 7712
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gII-p6-item-2-sub-2.1": {
+"512": 1463,
+"1024": 2577
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-4-o1": {
+"512": 1502,
+"1024": 2292,
+"2048": 4172
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-2-o1": {
+"512": 1294,
+"1024": 2459
+},
+"eduqa-2011-Matem_tica_B_735-Fase_especial-gIV-p6-item-1-sub-1.1": {
+"512": 1071,
+"1024": 1672,
+"2048": 3449,
+"4096": 6621
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-1-o1": {
+"512": 1656,
+"1024": 3390,
+"2048": 6632
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-3-o1": {
+"512": 1513,
+"1024": 2793,
+"2048": 4987,
+"4096": 9593
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gII-p6-item-2-sub-2.2": {
+"512": 1439,
+"1024": 2316,
+"2048": 3907,
+"4096": 7655
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p5-item-1-o1": {
+"512": 1457,
+"1024": 2798
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p5-item-2-o1": {
+"512": 1480,
+"1024": 2555
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p4-item-6-o1": {
+"512": 1902,
+"1024": 3403,
+"2048": 6342,
+"4096": 12402
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p5-item-3-o1": {
+"512": 1930
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p5-item-7-o1": {
+"512": 1610,
+"1024": 2951,
+"2048": 5605,
+"4096": 12762
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p6-item-5-o1": {
+"512": 1924
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p7-item-6-o1": {
+"512": 1384,
+"1024": 2590
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p7-item-7-o1": {
+"512": 1254,
+"1024": 2328
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.1": {
+"512": 1685,
+"1024": 2893
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gII-p11-item-4-sub-4.2": {
+"512": 1420,
+"1024": 2719
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gII-p6-item-2-sub-2.1": {
+"512": 1421,
+"1024": 2355,
+"2048": 3768,
+"4096": 6391
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-4-sub-4.4": {
+"512": 1846,
+"1024": 3266
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.2": {
+"512": 1954,
+"1024": 3520,
+"2048": 5996,
+"4096": 11032
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-5-sub-5.2": {
+"512": 1522,
+"1024": 2617,
+"2048": 4831
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-4-sub-4.4": {
+"512": 1452,
+"1024": 2633,
+"2048": 4928
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p11-item-5-sub-5.2": {
+"512": 1493
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-3-sub-3.1": {
+"512": 1112,
+"1024": "<think>Okay, let's see. The problem is about finding the increase in the number of smartphones sold between the 5th and 6th month. The function given is N(t) = 4.8 × 3^(0.15t), where t is the number of months. We need to calculate N(6) - N(5) and round it to two decimal places.\n\nFirst, I need to compute N(5) and N(6) separately. Let's start with N(5). \n\nFor t=5: N(5) = 4.8 × 3^(0.15*5). Let's calculate the exponent first. 0.15*5 is 0.75. So 3^0.75. Hmm, 3^0.75 is the same as 3^(3/4), which is the fourth root of 3 cubed. Alternatively, I can compute it using logarithms or just calculate it directly. Let me compute 3^0.75. Let's see, 3^0.75 = e^(0.75 * ln 3). Let's calculate ln 3 first. ln 3 is approximately 1.0986. Multiply by 0.75: 1.0986 * 0.75 = 0.82395. Then e^0.82395. Let's compute that. e^0.8 is about 2.2255, e^0.82 is e^0.8 * e^0.02 ≈ 2.2255 * 1.0202 ≈ 2.270. Let's check more accurately. Let's compute 0.82395. Let's see, e^0.82395. Let's use a calculator approach. Let's recall that e^0.8 = 2.225540928, e^0.82 = e^(0.8+0.02) = e^0.8 * e^0.02 ≈ 2.22554 * 1.02020134 ≈ 2.22554 * 1.0202 ≈ 2.22554 + 2.22554*0.0202 ≈ 2.22554 + 0.04496 ≈ 2.2705. Then 0.82395 is 0.82 + 0.00395. So e^0.82395 = e^0.82 * e^0.00395. e^0.00395 ≈ 1 + 0.00395 + (0.00395)^2/2 ≈ 1.00395 + 0.0000078 ≈ 1.0039578. So 2.2705 * 1.0039578 ≈ 2.2705 * 1.00395 ≈ 2.2705 + 2.2705*0.00395 ≈ 2.2705 + 0.00896 ≈ 2.27946. Let me check with a calculator. Alternatively, maybe I should just compute 3^0.75 directly. 3^0.75 = (3^(1/4))^3. 3^(1/4) is the fourth root of 3. Let's compute 3^(1/4). 3^0.25. Let's see, 1.3^4 = 2.8561, 1.31^4 = (1.31^2)^2 = (1.7161)^2 ≈ 2.945, 1.32^4 = (1.32^2)^2 = (1.7424)^2 ≈ 3.035. Oh, 1.32^4 is 3.035, which is a bit over 3. So 3^(1/4) is approximately 1.316. Let's check 1.316^4: 1.316^2 = 1.731856, squared again: 1.731856^2 �",
+"2048": 3198,
+"4096": 5816
+},
+"eduqa-2012-Matem_tica_B_735-2._fase-gIV-p12-item-1-o1": {
+"512": 1613,
+"1024": 3044
+},
+"eduqa-2012-Matem_tica_B_735-Fase_especial-gII-p6-item-2-sub-2.1": {
+"512": 1671,
+"1024": 2944
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-3-sub-3.2": {
+"512": 1276,
+"1024": 2087,
+"2048": 3803,
+"4096": 6969
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p6-item-1-o1": {
+"512": 1696
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p6-item-3-o1": {
+"512": 1516,
+"1024": 2722
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p7-item-4-o1": {
+"512": 1480,
+"1024": 2796
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p6-item-2-o1": {
+"512": 1429,
+"1024": 2423
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p7-item-6-o1": {
+"512": 1623,
+"1024": 2988
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.1": {
+"512": 1703,
+"1024": 2968
+},
+"eduqa-2012-Matem_tica_B_735-Fase_especial-gIII-p8-item-1-o1": {
+"512": 1756,
+"1024": 3485,
+"2048": 6924,
+"4096": 11873
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p8-item-8-o1": {
+"512": 1686,
+"1024": 2869,
+"2048": 5260,
+"4096": 9727
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.2": {
+"512": 1440,
+"1024": 2666
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p7-item-5-o1": {
+"512": 1765,
+"1024": 3262,
+"2048": 6204,
+"4096": 12405
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p6-item-4-o1": {
+"512": 1486,
+"1024": 2856
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p7-item-5-o1": {
+"512": 1721,
+"1024": 3466,
+"2048": 6459
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p6-item-1-o1": {
+"512": 1619,
+"1024": 2854,
+"2048": 5270
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p6-item-3-o1": {
+"512": 1791,
+"1024": 3224
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p6-item-2-o1": {
+"512": 1706,
+"1024": 2687,
+"2048": 4166,
+"4096": 7144
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p7-item-4-o1": {
+"512": 1607,
+"1024": 3094
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1825,
+"1024": 3546,
+"2048": 6608,
+"4096": 12458
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p6-item-2-o1": {
+"512": 1915,
+"1024": 3406,
+"2048": 5760,
+"4096": 9868
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p8-item-6-o1": {
+"512": 1626,
+"1024": 3175
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-2-sub-2.1": {
+"512": 1484
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gII-p11-item-2-o1": {
+"512": 1650,
+"1024": 2812,
+"2048": 4997
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p9-item-7-o1": {
+"512": 1390,
+"1024": 2303,
+"2048": 4414,
+"4096": 8211
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-3-sub-3.2": {
+"512": 1833,
+"1024": 3238
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-2-sub-2.3.2": {
+"512": 1388,
+"1024": 2148,
+"2048": 3655,
+"4096": 7281
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-2-sub-2.3.1": {
+"512": 976,
+"1024": 1863,
+"2048": 3362,
+"4096": 6524
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p11-item-5-sub-5.1": {
+"512": 1413,
+"1024": 2609,
+"2048": 4822
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p9-item-4-sub-4.1": {
+"512": 1503,
+"1024": 2907
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p8-item-3-sub-3.1": {
+"512": 1023,
+"1024": 1834,
+"2048": 3219,
+"4096": 6480
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p11-item-5-sub-5.2": {
+"512": 1470,
+"1024": 2300,
+"2048": 4280
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p8-item-3-sub-3.3": {
+"512": 1019,
+"1024": 1831,
+"2048": 3477,
+"4096": 7345
+},
+"eduqa-2013-Matem_tica_B_735-1._fase-gII-p7-item-3-o1": {
+"512": 1605,
+"1024": 3099
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p9-item-4-sub-4.2": {
+"512": 1624,
+"1024": 2961,
+"2048": 5352
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p6-item-1-o1": {
+"512": 1341,
+"1024": 2537
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p6-item-2-o1": {
+"512": 1689,
+"1024": 3224
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p7-item-3-o1": {
+"512": 1455,
+"1024": 2937
+},
+"eduqa-2013-Matem_tica_B_735-1._fase-gIII-p8-item-2-o1": {
+"512": 1357,
+"1024": 2477,
+"2048": 4450,
+"4096": 8415
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p7-item-4-o1": {
+"512": 1402
+},
+"eduqa-2013-Matem_tica_B_735-Fase_especial-gIV-p10-item-1-sub-1.1": {
+"512": 1323,
+"1024": 2509,
+"2048": 3988,
+"4096": 6497
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gII-p11-item-2-sub-2.1": {
+"512": 1876,
+"1024": 3263
+},
+"eduqa-2013-Matem_tica_B_735-Fase_especial-gIV-p10-item-1-sub-1.2": {
+"512": 1362,
+"1024": 2175,
+"2048": 3857,
+"4096": 7342
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p7-item-3-o1": {
+"512": 1220
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p6-item-1-o1": {
+"512": "<think>Okay, let's try to solve this problem step by step. First, let's recall what we know. We have two events A and B that are independent. We need to find P(B). We're given P(A) = 0.4 and P(not A and not B) = 0.48. \n\nFirst, let's remember that for independent events, the probability of their intersection is the product of their individual probabilities. So, P(A ∩ B) = P(A) * P(B). That's a key point here.\n\nNow, the problem gives us P(Ā ∩ B̄) = 0.48. Let's recall that the complement of an intersection is the union of the complements. Wait, actually, the complement of (A ∩ B) is (Ā ∪ B̄), but here we have (Ā ∩ B̄). Let's think about the total probability. The entire sample space Ω can be partitioned into four disjoint events: A ∩ B, A ∩ B̄, Ā ∩ B, and Ā ∩ B̄. So, the sum of their probabilities should be 1.\n\nLet me write that down. The four regions are:\n\n1. P(A ∩ B)\n2. P(A ∩ B̄)\n3. P(Ā ∩ B)\n4. P(Ā ∩ B̄) = 0.48 (given)\n\nSo, P(A ∩ B̄) + P(Ā ∩ B) + P(Ā ∩ B̄) + P(A ∩ B) = 1.\n\nBut maybe there's a better way. Let's recall that P(Ā ∩ B̄) is the probability that neither A nor B occurs. We can express this using the formula for the probability of the complement of the union. Because (A ∪ B) is the event that at least one of A or B occurs, so the complement is (Ā ∩ B̄). So, P(Ā ∩ B̄) = 1 - P(A ∪ B). \n\nYes, that's right. So, 0.48 = 1 - P(A ∪ B). Therefore, P(A ∪ B) = 1 - 0.48 = 0.52.\n\nNow, the formula for the probability of the union of two events is P(A �",
+"1024": 2681
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p7-item-4-o1": {
+"512": 1687
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p7-item-5-o1": {
+"512": 1696,
+"1024": 3324
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1544,
+"1024": 2958,
+"2048": 5391
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gII-p11-item-2-sub-2.1": {
+"512": 2138,
+"1024": 4280,
+"2048": 8024
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p8-item-6-o1": {
+"512": 1643,
+"1024": 3179,
+"2048": 6223,
+"4096": 12147
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p6-item-2-o1": {
+"512": 1596,
+"1024": 2596,
+"2048": 5008
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p6-item-3-o1": {
+"512": 1615,
+"1024": "<think>Okay, let's try to solve this problem. The question is about finding the limit of the function f(x) as x approaches -1/n, and then taking the limit as n goes to infinity. Wait, no, actually, the problem says x_n is -1/n, so we need to find the limit of f(x_n) as n approaches infinity. That means we need to compute lim_{n→∞} f(-1/n). \n\nFirst, let's recall what f(x) is. The function f is defined as (x - 1)/(e^x - 1), with domain ℝ \\ {0}. But x_n is -1/n, so we need to check if x_n is ever 0. Since n is a positive integer, -1/n is never 0, so that's fine. \n\nSo, let's substitute x = -1/n into f(x). Then f(x_n) = [(-1/n) - 1]/[e^{-1/n} - 1]. Let's simplify the numerator and the denominator separately. \n\nFirst, the numerator: (-1/n) - 1 = -(1/n + 1) = -( (1 + n)/n ). \n\nNow the denominator: e^{-1/n} - 1. Let's recall that e^a - 1 is approximately a when a is near 0. Here, a is -1/n, which approaches 0 as n approaches infinity. So maybe we can use the Taylor expansion or the limit definition of e^x. Let's see. \n\nAlternatively, let's rewrite the denominator. Let's factor out a negative sign: e^{-1/n} - 1 = - (1 - e^{-1/n}). But maybe it's better to express e^{-1/n} as 1/(e^{1/n}), but not sure. Let's compute the denominator directly. Let's denote t = 1/n, so as n approaches infinity, t approaches 0 from the positive side (since n is positive, t is positive and getting smaller). Then x_n = -t, so we can rewrite the limit as lim_{t→0+} f(-t). That might be easier. Let's try that substitution. \n\nSo, substituting t = 1/n, so n → ∞ implies t → 0+. Then x_n = -t, so f(x_n) = [(-t) - 1]/[e^{-t} - 1] = (-t - 1)/(e^{-t} - 1). Let's simplify numerator and denominator. \n\nNumerator: -t - 1 = -(t + 1). \n\nDenominator: e^{-t} - 1. Let's multiply numerator and denominator by -1 to make it easier. Let's see:\n\nDenominator: e^{-t} - 1 = - (1 - e^{-t}). So, denominator is - (1 - e^{-t}).\n\nSo, f(x_n) = [ - (t + 1) ] / [ - (1 - e^{-t}) ] = (t + 1)/(1 - e^{-t}).\n\nAlternatively, maybe we can multiply numerator and denominator by e^t to eliminate the negative exponent. Let's try that. Let's take the original expression:\n\nf(x_n) = (-t - 1)/(e^{-t} - 1) = (-t -1)/( (1/e^t) - 1 ) = (-t -1)/( (1 - e^t)/e^t ) ) = (-t -1) * e^t / (1 - e^t) \n\nBut 1 - e^t = - (e^t - 1), so:\n\n= (-t -1) * e^t / (- (e^t - 1)) ) = (t + 1) * e^t / (e^t - 1)\n\nHmm, not sure if that's helpful. Let's go back. Let's compute the denominator 1 - e^{-t}. Let's recall that e^{-t} = 1 - t + t²/2! - t³/3! + ... for small t. So 1 - e^{-t} = t - t²/2! + t³/3! - ... So as t approaches 0, 1 - e^{-t} ≈ t. So denominator is approximately t. \n\nSo denominator 1 - e^{-t} ≈ t when t is near 0. Then numerator is t + 1, which approaches 1 as t→0. So (t + 1)/(1 - e^{-t}) ≈ (1)/(t) as t→0. Wait, but let's check:\n\nWait, 1 - e^{-t} = t - t²/2 + t³/6 - ... So 1 - e^{-t} �",
+"2048": 5249
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p8-item-6-o1": {
+"512": 1657,
+"1024": 2978,
+"2048": 5454
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p6-item-1-o1": {
+"512": 1635,
+"1024": 3151,
+"2048": 5578,
+"4096": 10607
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p8-item-7-o1": {
+"512": 1622,
+"1024": 3035,
+"2048": 5919
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.1": {
+"512": 1615,
+"1024": 3021,
+"2048": 5626
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p7-item-1-o1": {
+"512": 1736,
+"1024": 3297
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p7-item-3-o1": {
+"512": 1886
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.2": {
+"512": 1958,
+"1024": 3312,
+"2048": 5496
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p7-item-4-o1": {
+"512": 1735,
+"1024": 3150
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p9-item-8-o1": {
+"512": 1376
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p7-item-1-o1": {
+"512": 1364
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gII-p11-item-2-sub-2.1": {
+"512": 1793,
+"1024": 3301
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p7-item-2-o1": {
+"512": 1475,
+"1024": 2734,
+"2048": 5187
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p7-item-2-o1": {
+"512": 1904,
+"1024": 3329
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p7-item-3-o1": {
+"512": 1607,
+"1024": 2789
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p8-item-5-o1": {
+"512": 1625,
+"1024": 2942
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1744,
+"1024": 3310
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p7-item-4-o1": {
+"512": 1550,
+"1024": 2928,
+"2048": 5247
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p9-item-8-o1": {
+"512": 1695,
+"1024": 3392
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p7-item-2-o1": {
+"512": 1829
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p7-item-1-o1": {
+"512": 1229
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p7-item-3-o1": {
+"512": 1417
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p9-item-8-o1": {
+"512": 1265,
+"1024": 2107
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p8-item-6-o1": {
+"512": 1612,
+"1024": 2987,
+"2048": 5690,
+"4096": 11002
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gII-p11-item-2-sub-2.1": {
+"512": 1735,
+"1024": 3272
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p9-item-7-o1": {
+"512": 1846,
+"1024": 3647,
+"2048": 7087
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-3-sub-3.1": {
+"512": 1341,
+"1024": 2708
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p8-item-5-o1": {
+"512": 1457,
+"1024": 2956,
+"2048": 5615,
+"4096": 11087
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gII-p11-item-3-sub-3.1": {
+"512": 1931,
+"1024": 3396,
+"2048": 6544
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.3": {
+"512": 1557
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.2": {
+"512": 1869,
+"1024": 3407
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.1": {
+"512": 1747,
+"1024": 3699,
+"2048": 6608
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p7-item-1-o1": {
+"512": 1087,
+"1024": 2246
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p7-item-3-o1": {
+"512": 1494,
+"1024": 2754
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p7-item-2-o1": {
+"512": 1409,
+"1024": 2589,
+"2048": 4505
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gII-p11-item-2-sub-2.2": {
+"512": 1572,
+"1024": 3248,
+"2048": 6129,
+"4096": 9311
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p9-item-8-o1": {
+"512": 1638
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p7-item-4-o1": {
+"512": 1629,
+"1024": 2955,
+"2048": 5586
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p8-item-6-o1": {
+"512": 1574,
+"1024": "<think>Okay, let's try to figure out this problem. The question is about determining which quadrant the complex number z = -3 cis θ is in, where θ is between π and 3π/2. First, I need to remember what cis θ means. Oh right, cis θ is cos θ + i sin θ. So z is -3 times that. Let me write that out: z = -3 (cos θ + i sin θ). \n\nWait, maybe I should express z in terms of its real and imaginary parts. Let's expand that. So z = -3 cos θ - 3i sin θ. So the real part is -3 cos θ, and the imaginary part is -3 sin θ. Now, θ is in the interval (π, 3π/2), which is the third quadrant for angles. Let's recall the signs of cosine and sine in that interval. \n\nIn the third quadrant (π to 3π/2), both cosine and sine are negative. Because cosine is x-coordinate, which is negative there, and sine is y-coordinate, also negative. So cos θ < 0 and sin θ < 0 when θ is between π and 3π/2. \n\nLet's compute the real part: -3 cos θ. Since cos θ is negative, multiplying by -3 (which is negative) gives a positive real part. Because negative times negative is positive. So real part is positive. \n\nImaginary part: -3 sin θ. Sin θ is negative here, so -3 times a negative is positive. So the imaginary part is also positive. \n\nWait, if both real and imaginary parts are positive, then the complex number is in the first quadrant. But wait, let me check again. Let's take an example. Let's pick θ = 4π/3, which is in (π, 3π/2). Let's compute z. \n\nθ = 4π/3. cos θ = cos(4π/3) = -1/2, sin θ = sin(4π/3) = -√3/2. So z = -3 cis θ = -3 [cos θ + i sin θ] = -3 [ (-1/2) + i (-√3/2) ] = -3*(-1/2) -3*(-√3/2)i = (3/2) + (3√3/2)i. So the real part is 3/2 (positive), imaginary part is 3√3/2 (positive). So that's first quadrant. \n\nWait, but let's think again. The original θ is in (π, 3π/2). Let's see, cis θ is e^(iθ), which is a complex number with magnitude 1 and angle θ. Then multiplying by -3 scales it by 3 and reflects it over the origin (since multiplying by -1 is a 180-degree rotation). So the original cis θ is in the third quadrant (since θ is between π and 3π/2). Then multiplying by -3: first, scaling by 3 doesn't change the quadrant, but multiplying by -1 (which is equivalent to adding π to the angle) would rotate it by π. So the angle of z is θ + π. Let's check that. \n\nThe angle of cis θ is θ. When you multiply by -1, which is e^(iπ), the angle becomes θ + π. So the angle of z is θ + π. Now, θ is between π and 3π/2, so θ + π is between 2π and 5π/2. But angles are periodic modulo 2π, so θ + π - 2π = θ - π. Let's see: θ is (π, 3π/2), so θ - π is (0, π/2). So θ + π is (2π, 5π/2), which is equivalent to (0, π/2) when subtracted by 2π. Wait, that's not right. Let's compute θ + π. θ is between π and 3π/2. So θ + π is between 2π and 5π/2. But 5π/2 is 2π + π/2, so θ + π is between 2π and 2π + π/2. So the angle θ + π is in (2π, 2π + π/2), which is the same as (0, π/2) when considering the angle modulo 2π. Wait, but angles are typically considered in [0, 2π), so �",
+"2048": 5675
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.4": {
+"512": 2062,
+"1024": 3426,
+"2048": "<think>Okay, let's tackle this problem. So, we need to find the margin of error for a 95% confidence interval for the mean delay. Let's start by recalling what margin of error is. \n\nFirst, the problem gives us a sample of 40 services. The sample mean (x̄) is 6 hours, and the sample standard deviation (s) is 0.5 hours. We need to find the margin of error (E) for a 95% confidence interval. \n\nThe formula for the margin of error when dealing with a confidence interval for the population mean is: \n\nE = t*(s/√n)\n\nWait, but do we use t-distribution or z-distribution here? Since the population standard deviation is unknown, and we're using the sample standard deviation, we should use the t-distribution. But wait, the sample size is 40, which is fairly large. Sometimes, for large samples, people use the z-distribution as an approximation. Let me check the conditions. \n\nThe problem doesn't specify whether the population is normally distributed, but with a sample size of 40, the Central Limit Theorem might apply, but since the sample size is not extremely large (like n ≥ 30 is often considered enough for CLT, but sometimes people use n ≥ 100). However, in practice, when the population standard deviation is unknown and the sample size is large, the t-distribution and z-distribution are very similar. Let's see. \n\nBut let's confirm. The formula for the confidence interval when σ is unknown is:\n\nx̄ ± t*(s/√n)\n\nwhere t* is the critical t-value with (n-1) degrees of freedom for the desired confidence level. \n\nAlternatively, if we use the z-distribution, it's:\n\nx̄ ± z*(s/√n)\n\nBut which one is appropriate here? Since the sample size is 40, which is reasonably large, but not extremely large. Let's check the degrees of freedom. For t-distribution, df = n-1 = 39. Let's see what the critical t-value is for 95% confidence with df=39. \n\nAlternatively, maybe the problem expects us to use the z-score, assuming that the population is normal or that the sample size is large enough. Let's see. Let's check both approaches. \n\nFirst, let's recall that for a 95% confidence interval, the z-score is approximately 1.96. The t-value for df=39 and 95% confidence. Let's look up the t-table. For 95% confidence, the two-tailed test, so alpha is 0.05, alpha/2 is 0.025. Looking at t-table for df=39. Let's see, df=40 is close. The t-value for df=40 and 0.025 is 2.021. Wait, let me check. Let me recall that for df=30, t* is 2.042, df=40, it's 2.021, df=60, 2.000. So for df=39, it's approximately 2.022 (since 39 is close to 40). Let me confirm with a calculator. Alternatively, maybe the problem expects us to use the z-score. Let's see. \n\nBut in practice, when the sample size is large (n ≥ 30), some textbooks suggest using the z-score as an approximation. Let's see what the problem expects. The problem says \"obtenha a margem de erro\", so we need to compute it. Let's proceed with both methods and see which one is expected. \n\nBut let's check the problem again. The sample size is 40, which is reasonably large, but not extremely large. Let's see. Let's compute both. \n\nFirst, using z-score:\n\nE = z*(s/√n) = 1.96*(0.5/√40)\n\nCompute √40: √40 ≈ 6.3246\n\n0.5 / 6.3246 ≈ 0.07906\n\nMultiply by 1.96: 0.07906 * 1.96 ≈ 0.1549\n\nUsing t-distribution with df=39:\n\nWe need the t-value for 95% confidence, df=39. Let's check a t-table. For 95% confidence, two-tailed, the critical t-value. Let's see, for df=30, it's 2.042; df=40, 2.021. Let's see, df=39. Let's check a more precise table. Alternatively, using a calculator. Let's use the inverse t-distribution. \n\nThe t-value for 95% confidence (two-tailed) is the value where the area to the right is 0.025. For df=39, using a t-table or calculator. Let's approximate. Let's see, using a t-distribution calculator: for df=39, the 97.5th percentile (since 1 - 0.025 = 0.975). Let me check. \n\nUsing a t-table, for df=39, the critical value is approximately 2.022. Let's confirm. Let's see, for df=30, 2.042; df=40, 2.021. So df=39 is 2.022. Let's take that as 2.022. \n\nSo E = t*(s/√n) = 2.022*(0.5/√40)\n\nCompute 0.5/√40 ≈ 0.07906\n\nMultiply by 2.022: 0.07906 * 2.022 ≈ 0.1597\n\nBut wait, the problem might expect us to use the z-score. Let's see. Let's check the problem statement again. It says \"obtenha a margem de erro de um intervalo de confiança a 95%\". The question is, in practice, when the population standard deviation is unknown, and the sample size is 40, which is reasonably large, but not extremely large. However, in many introductory stats courses, when n is large (n ≥ 30), they might use the z-score as an approximation. But technically, the correct approach is to use the t-distribution. \n\nBut let's see what the problem expects. Let's check the numbers. Let's compute both. \n\nUsing z-score:\n\nE = 1.96 * (0.5 / sqrt(40)) \n\nsqrt(40) = 6.32455532\n\n0.5 / 6.32455532 = 0.07905694\n\n1.96 * 0.07905694 ≈ 0.1549 (rounded to 0.155)\n\nUsing t-distribution with df=39:\n\nt* = 2.022 (approx)\n\nE = 2.022 * 0.07905694 ≈ 0.1597 (≈0.160)\n\nBut which one is correct? The problem says \"obtenha a margem de erro\". Since the population standard deviation is unknown, we should use the t-distribution. However, with n=40, the difference between t and z is small. Let's check the exact t-value for df=39. Let's use a more precise method. \n\nThe t-distribution critical value for 95% confidence (two-tailed) with df=39. Let's use the formula or a calculator. Let's recall that the t-value can be found using the inverse of the t-distribution. \n\nAlternatively, using a t-table. Let's check an online t-table. For example, for 95% confidence, two-tailed, the critical t-value for df=39. Let's see, according to a t-table, for df=30, it's 2.042; df=40, 2.021. Let's see, df=39. Let's check a more detailed table. \n\nAlternatively, using the R function qt(0.975, df=39). Let's compute that. \n\nIn R, qt(0.975, 39) gives the 97.5th percentile. Let me calculate that. \n\nqt(0.975, 39) ≈ 2.022096. So approximately 2.0221. \n\nSo t* ≈ 2.0221. \n\nSo E = 2.0221 * (0.5 / sqrt(40)) \n\nCompute 0.5 / sqrt(40) = 0.5 / 6.32455532 ≈ 0.07905694 \n\nMultiply by 2.0221: 0.07905694 * 2.0221 �",
+"4096": 9292
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p7-item-2-o1": {
+"512": 1289
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p7-item-1-o1": {
+"512": 1531,
+"1024": 2620
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gII-p11-item-2-sub-2.2": {
+"512": 1596,
+"1024": 3660,
+"2048": 6899
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p7-item-4-o1": {
+"512": 1543
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p7-item-3-o1": {
+"512": 1481
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p8-item-6-o1": {
+"512": 1474,
+"1024": 3225
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1801,
+"1024": 3193
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p9-item-8-o1": {
+"512": 1247,
+"1024": 2243
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p7-item-1-o1": {
+"512": 1409
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p7-item-3-o1": {
+"512": 1523
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p7-item-2-o1": {
+"512": 1932,
+"1024": 3302
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p7-item-4-o1": {
+"512": 1519,
+"1024": 2881
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gII-p12-item-4-sub-4.1": {
+"512": 1504,
+"1024": 2773,
+"2048": 4753,
+"4096": 9449
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p8-item-6-o1": {
+"512": 1516,
+"1024": 2799
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p8-item-8-o1": {
+"512": 1582,
+"1024": 2770
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p8-item-7-o1": {
+"512": 1581,
+"1024": 2688,
+"2048": 5136
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gII-p13-item-5-sub-5.1": {
+"512": 1406,
+"1024": 2574,
+"2048": 4653,
+"4096": 7514
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-7-o1": {
+"512": 1848,
+"1024": 3630,
+"2048": 6362
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gII-p13-item-5-sub-5.1": {
+"512": 1271,
+"1024": 2242,
+"2048": 3941,
+"4096": 7223
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gII-p13-item-5-sub-5.2": {
+"512": 1235,
+"1024": 2031,
+"2048": 3378,
+"4096": 6546
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p9-item-4-sub-4.1": {
+"512": 1200,
+"1024": 2069
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-7-sub-7.2": {
+"512": 1579,
+"1024": 2906
+},
+"eduqa-2016-Matem_tica_B_735-1._fase-gI-p6-item-2-sub-2.1": {
+"512": 1855,
+"1024": 3315
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p10-item-5-sub-5.1": {
+"512": 1585,
+"1024": 2805,
+"2048": 4477,
+"4096": 7331
+},
+"eduqa-2016-Matem_tica_B_735-1._fase-gIII-p10-item-2-sub-2.1.2": {
+"512": 1294,
+"1024": 2362
+},
+"eduqa-2016-Matem_tica_B_735-2._fase-gIII-p8-item-1-sub-1.1.1": {
+"512": 1834,
+"1024": 3490,
+"2048": 7065
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-6-o1": {
+"512": 1567,
+"1024": 2412,
+"2048": 3726,
+"4096": 7235
+},
+"eduqa-2016-Matem_tica_B_735-2._fase-gIII-p8-item-1-sub-1.2": {
+"512": 1590,
+"1024": 2627,
+"2048": 5117,
+"4096": 10520
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p4-item-1-o1": {
+"512": 1821,
+"1024": 3425,
+"2048": 6760
+},
+"eduqa-2016-Matem_tica_B_735-2._fase-gIV-p12-item-2-o1": {
+"512": 1759,
+"1024": 3084,
+"2048": 6849
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p4-item-2-o1": {
+"512": 1884,
+"1024": 3634
+},
+"eduqa-2016-Matem_tica_B_735-2._fase-gII-p7-item-2-sub-2.2": {
+"512": 1252,
+"1024": 1974,
+"2048": 3886,
+"4096": 8548
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-4-o1": {
+"512": 1639,
+"1024": 2984,
+"2048": 5633
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p6-item-8-o1": {
+"512": 1515,
+"1024": 2923
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-5-o1": {
+"512": 1528,
+"1024": 2784,
+"2048": 5742,
+"4096": 11434
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-6-o1": {
+"512": 1684,
+"1024": 3376,
+"2048": 6961,
+"4096": 14472
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-7-o1": {
+"512": 1566,
+"1024": 3040,
+"2048": 5370,
+"4096": 10657
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-2-o1": {
+"512": 1314,
+"1024": 2423
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-1-o1": {
+"512": 1870,
+"1024": 3492
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-3-o1": {
+"512": 1404,
+"1024": 2719
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p6-item-8-o1": {
+"512": 1285,
+"1024": 2648
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gII-p7-item-2-sub-2.4": {
+"512": 1666,
+"1024": 3201,
+"2048": 6009,
+"4096": 11400
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p5-item-6-o1": {
+"512": 1846,
+"1024": 3742,
+"2048": 6420
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gII-p7-item-3-sub-3.1": {
+"512": 1504,
+"1024": 2877
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gII-p8-item-4-sub-4.3": {
+"512": 1568,
+"1024": 3089
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-2-o1": {
+"512": 1579,
+"1024": 2955
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-3-o1": {
+"512": 1568,
+"1024": 2739
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p6-item-7-o1": {
+"512": 1649,
+"1024": 3359,
+"2048": 6363,
+"4096": 11492
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-5-o1": {
+"512": 1466
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-1-o1": {
+"512": 1717,
+"1024": 3148,
+"2048": 5584,
+"4096": 10298
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gII-p7-item-3-sub-3.2": {
+"512": 1909,
+"1024": 3645,
+"2048": 6805,
+"4096": 12804
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p4-item-8-o1": {
+"512": 1839,
+"1024": 3556,
+"2048": 6019
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-5-sub-5.1": {
+"512": 1572,
+"1024": 2511
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gII-p5-item-3-sub-3.2": {
+"512": 1285,
+"1024": 2046,
+"2048": 3625
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p4-item-6-o1": {
+"512": 1370,
+"1024": 2412,
+"2048": 4891,
+"4096": 9596
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.1.1": {
+"512": 1658
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.2": {
+"512": 1583,
+"1024": 2703
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-4-sub-4.1": {
+"512": 2226,
+"1024": 4343,
+"2048": 7764
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-4-sub-4.2.1": {
+"512": 1684,
+"1024": 2761,
+"2048": 4779
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gII-p5-item-2-sub-2.2": {
+"512": 1614,
+"1024": 2424,
+"2048": 3915,
+"4096": 6906
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1369,
+"1024": 2080,
+"2048": 3672,
+"4096": "<think>Okay, let's try to solve this problem step by step. First, let's make sure I understand the problem correctly. \n\nWe have the function A(t) which models the number of students at the start of each academic year t years after the school's inauguration in 2000. The function is given by A(t) = 2350 / (1 + 5e^(-0.43t)). \n\nThe problem states that there's a year when the newspaper started having its own facilities. Let's call that year t = k. In that year, the number of students was 950 more than in 2002. We need to find the year when the newspaper started having its own facilities.\n\nFirst, let's figure out what t values correspond to 2002 and the year we need to find. Since t=0 is 2000, t=2 would be 2002 (because 2000 + 2 = 2002). Let's confirm that: t=0 is 2000, t=1 is 2001, t=2 is 2002. Correct.\n\nSo, in 2002 (t=2), the number of students is A(2). Let's compute that first. Then, the year when the newspaper started (let's call that t = k) has A(k) = A(2) + 950. We need to find k, then convert that t value to the actual year (2000 + k).\n\nFirst, compute A(2):\n\nA(2) = 2350 / (1 + 5e^(-0.43*2))\n\nLet's calculate the exponent first: 0.43 * 2 = 0.86. So e^(-0.86). Let's compute that. e^0.86 is approximately e^0.8 is about 2.2255, e^0.06 is about 1.0618, so e^0.86 ≈ 2.2255 * 1.0618 ≈ 2.363. So e^(-0.86) ≈ 1 / 2.363 ≈ 0.423. Let me check with a calculator for more precision. Let's compute 0.43*2=0.86. e^-0.86. Let's calculate e^0.86:\n\nUsing Taylor series or a calculator. Alternatively, remember that ln(2) ≈ 0.693, ln(3)≈1.0986. 0.86 is between 0.693 and 1.0986. Let's compute e^0.86:\n\nWe can use the formula e^x = 1 + x + x²/2 + x³/6 + x⁴/24 + ... for x=0.86.\n\nx=0.86:\n\nx = 0.86\n\nx² = 0.7396\n\nx³ = 0.86 * 0.7396 = 0.636056\n\nx⁴ = 0.86 * 0.636056 ≈ 0.547008\n\nx⁵ ≈ 0.86 * 0.547008 ≈ 0.470427\n\nx⁶ ≈ 0.86 * 0.470427 ≈ 0.404566\n\nx⁷ ≈ 0.86 * 0.404566 ≈ 0.347886\n\nx⁸ ≈ 0.86 * 0.347886 ≈ 0.298283\n\nx⁹ ≈ 0.86 * 0.298283 ≈ 0.256623\n\nx^10 ≈ 0.86 * 0.256623 ≈ 0.221792\n\nNow, sum:\n\ne^0.86 = 1 + 0.86 + 0.7396/2 + 0.636056/6 + 0.547008/24 + 0.470427/120 + 0.404566/720 + 0.347886/5040 + ... \n\nLet's compute term by term:\n\nTerm 0: 1\n\nTerm 1: 0.86 → total 1.86\n\nTerm 2: 0.7396/2 = 0.3698 → total 2.2298\n\nTerm 3: 0.636056/6 ≈ 0.106009 → total 2.3358\n\nTerm 4: 0.547008/24 ≈ 0.022792 → total 2.3586\n\nTerm 5: 0.470427/120 ≈ 0.003920 → total 2.3625\n\nTerm 6: 0.404566/720 ≈ 0.000562 → total 2.36306\n\nTerm 7: 0.347886/5040 ≈ 0.000069 → total 2.36313\n\nHigher terms are negligible. So e^0.86 ≈ 2.3631. Therefore, e^-0.86 ≈ 1 / 2.3631 ≈ 0.4232.\n\nSo 5e^(-0.86) ≈ 5 * 0.4232 = 2.116.\n\nThen denominator: 1 + 2.116 = 3.116.\n\nSo A(2) = 2350 / 3.116 ≈ let's compute that. 2350 / 3.116. Let's see: 3.116 * 750 = 2337. 3.116 * 750 = 3.116 * 700 = 2181.2; 3.116 * 50=155.8 → total 2181.2+155.8=2337. So 750 gives 2337. 2350 - 2337 = 13. So 13 / 3.116 ≈ 4.17. So total A(2) ≈ 750 + 4.17 ≈ 754.17. Let's check with more precision. 3.116 * 754 = 3.116 * 700=2181.2; 3.116*50=155.8; 3.116*4=12.464. So 2181.2+155.8=2337 +12.464=2349.464. That's 754 * 3.116 = 2349.464. The numerator is 2350, so 2350 - 2349.464 = 0.536. So 0.536 / 3.116 ≈ 0.172. So total A(2) ≈ 754 + 0.172 ≈ 754.172. So approximately 754.17 students. But the problem says to round to units, but maybe we need to keep more decimals for calculation. Let's keep it as 754.17 for now.\n\nWait, but maybe I should compute e^-0.86 more accurately. Let's use a calculator approach. Let's compute 0.43*2=0.86. Let's calculate e^-0.86. Using a calculator, e^0.86 is approximately e^0.8=2.225540928, e^0.06=1.061836546, so e^0.86=e^0.8 * e^0.06=2.225540928 * 1.061836546 ≈ 2.225540928 * 1.061836546. Let's compute that: 2.225540928 * 1.06 = 2.225540928 * 1 + 2.225540928 * 0.06 = 2.225540928 + 0.133532456 = 2.359073384. Then 2.225540928 * 0.001836546 ≈ 2.225540928 * 0.0018 = 0.004005974, and 2.225540928 * 0.000036546 ≈ ~0.0000814. So total ≈ 0.004005974 + 0.0000814 ≈ 0.004087. So total e^0.86 ≈ 2.359073384 + 0.004087 ≈ 2.36316. So e^-0.86 ≈ 1 / 2.36316 ≈ 0.4232. So 5e^-0.86 ≈ 5 * 0.4232 = 2.116. Then denominator 1 + 2.116 = 3.116. So A(2) = 2350 / 3.116 ≈ 2350 / 3.116. Let's compute 3.116 * 754 = 3.116 * 700 = 2181.2; 3.116 * 50 = 155.8; 3.116 * 4 = 12.464. So 2181.2 + 155.8 = 2337 + 12.464 = 2349.464. 2350 - 2349.464 = 0.536. 0.536 / 3.116 ≈ 0.172. So A(2) ≈ 754.172, which rounds to 754 students (since the problem says arredondamento às unidades, but maybe we need to keep more decimals for the calculation of A(k). Let's keep A(2) as approximately 754.172.\n\nNow, the problem says that in the year when the newspaper started (t=k), the number of students was 950 more than in 2002. So A(k) = A(2) + 950. Let's compute A(2) + 950. A(2) is approximately 754.172, so 754.172 + 950 = 1704.172. So we need to find t=k such that A(k) = 1704.172.\n\nSo set up the equation:\n\n2350 / (1 + 5e^(-0.43k)) = 1704.172\n\nLet's solve for k.\n\nFirst, multiply both sides by denominator:\n\n2350 = 1704.172 * (1 + 5e^(-0.43k))\n\nDivide both sides by 1704.172:\n\n2350 / 1704.172 = 1 + 5e^(-0.43k)\n\nCompute 2350 / 1704.172. Let's calculate that. 1704.172 * 1.379 ≈ 1704.172 * 1.3 = 2215.4236; 1704.172 * 0.079 ≈ 1704.172 * 0.07 = 119.292; 1704.172 * 0.009 ≈ 15.337. Total 119.292 +15.337=134.629. So 2215.4236 + 134.629=2350.0526. Oh, that's very close. So 1704.172 * 1.379 ≈ 2350.05, which is almost exactly 2350. So 2350 / 1704.172 ≈ 1.379. Let's check: 1704.172 * 1.379 = 1704.172 * (1 + 0.3 + 0.07 + 0.009) = 1704.172 + 511.2516 + 119.29204 + 15.337548 = 1704.172 + 511.2516 = 2215.4236 + 119.29204 = 2334.71564 + 15.337548 = 2350.053188. So yes, 1.379 gives 2350.05, which is very close to 2350. So 2350 / 1704.172 ≈ 1.379 (exactly, let's compute 2350 ÷ 1704.172). Let's do this division more accurately. 1704.172 × 1.379 = 2350.053, which is 0.053 over. So 2350 / 1704.172 = (1704.172 × 1.379 - 0.053)/1704.172 = 1.379 - 0.053/1704.172 ≈ 1.379 - 0.000031 ≈ 1.378969. So approximately 1.37897.\n\nSo 2350 / 1704.172 ≈ 1.37897. Therefore:\n\n1.37897 = 1 + 5e^(-0.43k)\n\nSubtract 1:\n\n0.37897 = 5e^(-0.43k)\n\nDivide both sides by 5:\n\n0.075794 = e^(-0.43k)\n\nTake natural logarithm of both sides:\n\nln(0.075794) = -0.43k\n\nCompute ln(0.075794). Let's recall that ln(0.1) = -2.302585093, ln(0.075) is ln(3/40) = ln(3) - ln(40) ≈ 1.0986 - 3.6889 ≈ -2.5903. Let's compute ln(0.075794):\n\n0.075794 is approximately 0.0758. Let's compute ln(0.0758). Let's use the Taylor series around x=0.075.\n\nAlternatively, use a calculator-like approach. Let's remember that ln(0.075) ≈ -2.5903, ln(0.076) = ln(0.075 * 1.013333) = ln(0.075) + ln(1.013333) ≈ -2.5903 + 0.01325 ≈ -2.57705. Let's compute 0.075794. Let's see: 0.075794 is 0.075 + 0.000794. Let's compute ln(0.075 + 0.000794). Let x = 0.075, Δx = 0.000794. Then ln(x + Δx) ≈ ln(x) + Δx/x - (Δx)^2/(2x²) + ... \n\nx=0.075, Δx=0.000794.\n\nln(x) = ln(0.075) �"
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gI-p5-item-3-o1": {
+"512": 1489,
+"1024": 2902
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-4-sub-4.2.2": {
+"512": 1858,
+"1024": 3656,
+"2048": 7290,
+"4096": 13128
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-6-o1": {
+"512": 1422,
+"1024": 2182,
+"2048": 3599,
+"4096": 6507
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-8-sub-8.1": {
+"512": 1433,
+"1024": 2291,
+"2048": 4265,
+"4096": 10339
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gIII-p7-item-1-sub-1.3": {
+"512": 1044,
+"1024": 1732,
+"2048": 4131
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gIII-p7-item-1-sub-1.1": {
+"512": 911,
+"1024": 1584,
+"2048": 3074,
+"4096": 6181
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gIV-p9-item-2-sub-2.2": {
+"512": 1237,
+"1024": 2406,
+"2048": 4505
+},
+"eduqa-2017-Matem_tica_B_735-2._fase-gIV-p8-item-2-sub-2.2": {
+"512": 1509,
+"1024": 2708,
+"2048": 4744
+},
+"eduqa-2017-Matem_tica_B_735-2._fase-gIV-p8-item-2-sub-2.3": {
+"512": 1576,
+"1024": 2731
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gII-p5-item-3-o1": {
+"512": 1541
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gII-p5-item-2-o1": {
+"512": 1951
+},
+"eduqa-2017-Matem_tica_B_735-2._fase-gIV-p8-item-1-sub-1.2": {
+"512": 1455,
+"1024": "<think>Okay, let's try to solve this problem. The question is about finding the time difference between two moments when the distance between the two alvos is 2 decimeters. \n\nFirst, let's recall the given formula: d² = 5 - 4 cos((π/2)t). We need to find when d = 2. So let's start by setting d = 2 and solving for t.\n\nSo, substituting d = 2 into the equation:\n\n(2)² = 5 - 4 cos((π/2)t)\n\nThat simplifies to:\n\n4 = 5 - 4 cos((π/2)t)\n\nLet's rearrange this equation to solve for the cosine term. Subtract 5 from both sides:\n\n4 - 5 = -4 cos((π/2)t)\n\n-1 = -4 cos((π/2)t)\n\nDivide both sides by -4:\n\ncos((π/2)t) = 1/4\n\nNow, we need to find all t in the interval [0, 4] seconds where cos((π/2)t) = 1/4. Let's denote θ = (π/2)t. Then the equation becomes cosθ = 1/4. We need to find θ values first, then convert back to t.\n\nThe general solutions for cosθ = 1/4 are θ = ± arccos(1/4) + 2πk, where k is any integer. But since we're looking for t in [0,4], let's find the corresponding θ range.\n\nFirst, let's find the range of θ. Since t is between 0 and 4, θ = (π/2)t, so θ ranges from 0 to (π/2)*4 = 2π. So θ is in [0, 2π].\n\nNow, let's find all θ in [0, 2π] where cosθ = 1/4. The cosine function is positive in the first and fourth quadrants. So the solutions are:\n\nθ₁ = arccos(1/4)  (first quadrant)\nθ₂ = 2π - arccos(1/4)  (fourth quadrant)\n\nThese are the two solutions in [0, 2π]. Now, let's compute arccos(1/4). Let's calculate that value. Let's denote α = arccos(1/4). So α is the angle whose cosine is 1/4. Let's compute α in radians. Using a calculator, arccos(0.25) is approximately 1.318116071652818 radians. Let me verify that: cos(1.318) ≈ cos(75.5 degrees) since 1 rad is about 57.3 degrees, 1.318*57.3 ≈ 75.5 degrees. cos(75.5°) is approximately 0.25, yes. So α ≈ 1.3181 radians.\n\nSo θ₁ ≈ 1.3181, θ₂ ≈ 2π - 1.3181 ≈ 6.2832 - 1.3181 ≈ 4.9651 radians.\n\nNow, we need to find the corresponding t values. Since θ = (π/2)t, then t = (2θ)/π.\n\nSo for θ₁:\n\nt₁ = (2 * 1.3181)/π ≈ (2.6362)/3.1416 ≈ 0.839 seconds.\n\nFor θ₂:\n\nt₂ = (2 * 4.9651)/π ≈ (9.9302)/3.1416 ≈ 3.164 seconds.\n\nWait, but let's check if these t values are within the first 4 seconds. t₁ is ~0.839, t₂ is ~3.164, both are less than 4, so they are within the interval. The problem states that there are two instantes in the first four seconds, which matches these two.\n\nNow, the question asks for the time between these two instants. So we need to compute t₂ - t₁.\n\nLet's compute that:\n\nt₂ - t₁ = [ (2θ₂)/π ] - [ (2θ₁)/π ] = (2/π)(θ₂ - θ₁)\n\nBut θ₂ = 2π - θ₁, so θ₂ - θ₁ = 2π - 2θ₁.\n\nWait, θ₂ is 2π - θ₁, so �",
+"2048": 4249,
+"4096": 8482
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gII-p5-item-1-sub-1.2": {
+"512": 1635,
+"1024": 3014,
+"2048": 5349
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gIV-p8-item-1-sub-1.2": {
+"512": 1355,
+"1024": 2341
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p4-item-3-sub-3.1": {
+"512": 1864,
+"1024": 3075
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p4-item-3-sub-3.2": {
+"512": 1838,
+"1024": 3427
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gIV-p8-item-1-sub-1.1": {
+"512": 1687,
+"1024": 3002,
+"2048": 5908
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1884,
+"1024": 3485
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p5-item-5-o1": {
+"512": 1395,
+"1024": 2716,
+"2048": 4764
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p4-item-4-sub-4.2": {
+"512": 1594,
+"1024": 2933,
+"2048": 5409
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p5-item-6-o1": {
+"512": 1520,
+"1024": 2699,
+"2048": 5063
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-sub-2.2": {
+"512": 1496,
+"1024": 2715,
+"2048": 5297
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p4-item-3-o1": {
+"512": 1391
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p3-item-2-sub-2.3": {
+"512": 2056,
+"1024": 4023,
+"2048": 7790,
+"4096": 14804
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-3-sub-3.2": {
+"512": 2122,
+"1024": 4345,
+"2048": 8607,
+"4096": 15601
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p6-item-9-o1": {
+"512": 1591,
+"1024": 2890
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p5-item-6-o1": {
+"512": 1367,
+"1024": 2612,
+"2048": 4913
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.1": {
+"512": 1705,
+"1024": 2774
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p12-item-8-sub-8.2": {
+"512": 1760
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p6-item-4-sub-4.3": {
+"512": 1076,
+"1024": 1802,
+"2048": 3359,
+"4096": 5997
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-o1": {
+"512": 1551,
+"1024": 2854,
+"2048": 5324,
+"4096": 10744
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-7-sub-7.1": {
+"512": 1835,
+"1024": 3023
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.2": {
+"512": 1562,
+"1024": 2456,
+"2048": 4294,
+"4096": 8610
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-7-sub-7.2": {
+"512": 1830,
+"1024": 2988
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-8-sub-8.2": {
+"512": 2086,
+"1024": "<think>Okay, let's tackle this problem. So, we need to find the population standard deviation given the sample mean, the confidence interval, and the sample size. Let's start by recalling what we know about confidence intervals for the mean.\n\nFirst, the problem states that we have a sample of 324 people, the sample mean (x̄) is 56 km. The 95% confidence interval is (55, 57). We need to find the population standard deviation (σ). \n\nWait, but wait. The confidence interval for the mean when the population standard deviation is unknown is usually calculated using the t-distribution, but sometimes if the sample size is large, people use the z-distribution as an approximation. Here, the sample size is 324, which is pretty large, so maybe we can use the z-interval formula. Let's confirm that.\n\nThe formula for a confidence interval for the population mean (μ) when σ is unknown but the sample size is large (n ≥ 30) is often approximated using the z-score, even though technically it's the t-score. But since n is 324, which is large, the difference between t and z is negligible, especially for 95% confidence. Let's proceed with that.\n\nThe confidence interval is given by:\n\nx̄ ± z*(σ/√n)\n\nWait, but wait. Wait, the formula is actually:\n\nx̄ ± z*(s/√n) when σ is unknown, but if we are using the sample standard deviation (s) as an estimate for σ, but in this problem, are we given the sample standard deviation or the population standard deviation? Wait, the problem says \"desvio padrão populacional\", which is σ. But the confidence interval given is for the population mean. Hmm, but how is the interval calculated?\n\nWait, maybe the problem is assuming that we are using the z-interval, and we need to find σ. Let's clarify.\n\nThe confidence interval is calculated as:\n\nx̄ ± z*(σ/√n)\n\nBut wait, no. Wait, the standard error (SE) is σ/√n if we know σ, but if we don't know σ, we use s/√n, where s is the sample standard deviation. But in this problem, are we given the sample standard deviation? Wait, the problem states that the interval is constructed, but we need to find σ. Hmm, perhaps the problem is assuming that the interval is calculated using the z-score, and we need to find σ. Let's think again.\n\nWait, the problem says \"com base neste valor construiu-se um intervalo de confiança a 95%...\". So, the interval is given, and we need to find σ. Let's recall that the margin of error (ME) is (upper limit - lower limit)/2. Let's compute that first.\n\nThe interval is (55, 57), so the margin of error is (57 - 55)/2 = 1 km. So ME = 1.\n\nThe formula for the margin of error in a confidence interval for the mean (using z) is:\n\nME = z*(σ/√n)\n\nWe need to solve for σ. We know ME is 1, z for 95% confidence is approximately 1.96, n is 324.\n\nSo:\n\n1 = 1.96*(σ/√324)\n\nFirst, compute √324. √324 is 18, since 18*18=324.\n\nSo:\n\n1 = 1.96*(σ/18)\n\nMultiply both sides by 18:\n\n18 = 1.96*σ\n\nThen, σ = 18 / 1.96 ≈ 9.18367...\n\nRounding to two decimal places, that's approximately 9.18. Let's check the options. Option C is 9.18. That's the answer.\n\nWait, but let's confirm if we should use the t-distribution instead. For small samples, we use t, but with n=324, the degrees of freedom is 323, and the t-value for 95% confidence is very close to 1.96. Let's check: for df=323, the t-value is approximately 1.967 (since as df increases, t approaches z). But the problem might be expecting us to use the z-value, especially since it's a common practice in many introductory stats courses to use z for large n. Let's see what happens if we use the t-value.\n\nIf we use t=1.967 (approximate for df=323), then:\n\nσ = (18)/1.967 �"
+},
+"eduqa-2018-Matem_tica_B_735-1._fase-gI-p5-item-3-o1": {
+"512": 1636,
+"1024": 2695
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-5-sub-5.2.1": {
+"512": 1220,
+"1024": 2116,
+"2048": 3662,
+"4096": 6779
+},
+"eduqa-2018-Matem_tica_B_735-1._fase-gII-p7-item-1-sub-1.1": {
+"512": 1439,
+"1024": 2621
+},
+"eduqa-2018-Matem_tica_B_735-2._fase-gIV-p7-item-1-sub-1.2": {
+"512": 1296,
+"1024": 2590
+},
+"eduqa-2018-Matem_tica_B_735-2._fase-gI-p4-item-3-o1": {
+"512": 1527,
+"1024": 2864
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gII-p5-item-2-sub-2.1": {
+"512": 1344
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p7-item-4-sub-4.1": {
+"512": 1200,
+"1024": 1916,
+"2048": 3407,
+"4096": 6045
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gI-p4-item-3-o1": {
+"512": 1606,
+"1024": 2794,
+"2048": 5264
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gII-p5-item-2-sub-2.2": {
+"512": 1677,
+"1024": 3092
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p2-item-1-sub-2.2": {
+"512": 1446,
+"1024": 2546
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1608,
+"1024": 2888,
+"2048": 5128
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.2": {
+"512": 2317,
+"1024": 4785,
+"2048": 8348
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p2-item-1-sub-1.1": {
+"512": 1785,
+"1024": 3655,
+"2048": 7032
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p5-item-8-o1": {
+"512": 1529,
+"1024": 2773
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gI-p3-item-2-sub-2.2": {
+"512": 1131,
+"1024": 2090,
+"2048": 3697,
+"4096": 6511
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-2.1": {
+"512": 1470,
+"1024": 2863,
+"2048": 5488
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1970,
+"1024": 3800
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p5-item-6-o1": {
+"512": 1904,
+"1024": 3704,
+"2048": 6771,
+"4096": 11817
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-3.1": {
+"512": 1716,
+"1024": 2910
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-3.2": {
+"512": 1682,
+"1024": 2827
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p5-item-5-o1": {
+"512": 1757,
+"1024": 3137
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-sub-2.1": {
+"512": 1488,
+"1024": 2471
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p4-item-4-o1": {
+"512": 1492,
+"1024": 2841,
+"2048": 5912,
+"4096": 11902
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-sub-3.1": {
+"512": 1841,
+"1024": 3396
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-sub-3.2": {
+"512": 1878,
+"1024": 3772
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-sub-2.2": {
+"512": 1374,
+"1024": 2612,
+"2048": 4510
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-o1": {
+"512": 1965,
+"1024": 3440,
+"2048": 6349
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-o1": {
+"512": 1612,
+"1024": 2991
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p6-item-5-sub-5.1": {
+"512": 1550,
+"1024": 2869
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.2": {
+"512": 1607,
+"1024": 2705
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-7-sub-7.1": {
+"512": 1633
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p10-item-6-sub-6.1": {
+"512": 1659,
+"1024": 2909,
+"2048": 5428
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p5-item-7-o1": {
+"512": 857,
+"1024": "<think>Okay, let's try to solve this problem. The question is about finding the smallest n (let's call it the order) such that all terms uₙ of the sequence are greater than -0.01. The sequence is given by uₙ = (-1)^(n+1)/(n + 1). \n\nFirst, I need to understand what the sequence looks like. Let's write out the first few terms to see the pattern. \n\nFor n=1: u₁ = (-1)^(2)/(1+1) = 1/2 = 0.5\nn=2: (-1)^3/(2+1) = -1/3 ≈ -0.333...\nn=3: (-1)^4/(3+1) = 1/4 = 0.25\nn=4: (-1)^5/(4+1) = -1/5 = -0.2\nn=5: 1/6 ≈ 0.166...\nn=6: -1/7 ≈ -0.142...\nn=7: 1/8 = 0.125\nn=8: -1/9 ≈ -0.111...\nn=9: 1/10 = 0.1\nn=10: -1/11 ≈ -0.0909...\nn=11: 1/12 ≈ 0.0833...\nn=12: -1/13 ≈ -0.0769...\nn=13: 1/14 ≈ 0.0714...\nn=14: -1/15 ≈ -0.0667...\nn=15: 1/16 = 0.0625\nn=16: -1/17 ≈ -0.0588...\nn=17: 1/18 ≈ 0.0556...\nn=18: -1/19 ≈ -0.0526...\nn=19: 1/20 = 0.05\nn=20: -1/21 ≈ -0.0476...\nn=21: 1/22 ≈ 0.0455...\nn=22: -1/23 ≈ -0.0435...\nn=23: 1/24 ≈ 0.0417...\nn=24: -1/25 = -0.04\nn=25: 1/26 ≈ 0.0385...\nn=26: -1/27 ≈ -0.0370...\nn=27: 1/28 ≈ 0.0357...\nn=28: -1/29 ≈ -0.0345...\nn=29: 1/30 ≈ 0.0333...\nn=30: -1/31 ≈ -0.0323...\nn=31: 1/32 = 0.03125\nn=32: -1/33 ≈ -0.0303...\nn=33: 1/34 ≈ 0.0294...\nn=34: -1/35 ≈ -0.0286...\nn=35: 1/36 ≈ 0.0278...\nn=36: -1/37 ≈ -0.0270...\nn=37: 1/38 ≈ 0.0263...\nn=38: -1/39 ≈ -0.0256...\nn=39: 1/40 = 0.025\nn=40: -1/41 ≈ -0.0244...\nn=41: 1/42 ≈ 0.0238...\nn=42: -1/43 ≈ -0.0233...\nn=43: 1/44 ≈ 0.0227...\nn=44: -1/45 ≈ -0.0222...\nn=45: 1/46 ≈ 0.0217...\nn=46: -1/47 ≈ -0.0213...\nn=47: 1/48 �",
+"2048": 2692,
+"4096": 5109
+},
+"eduqa-2019-Matem_tica_B_735-1._fase-gNA-p5-item-5-sub-5.1": {
+"512": 1815,
+"1024": 3146
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-7-sub-7.2": {
+"512": 1730,
+"1024": 3588,
+"2048": 7177,
+"4096": 14665
+},
+"eduqa-2019-Matem_tica_B_735-1._fase-gNA-p6-item-6-sub-6.3": {
+"512": 1635
+},
+"eduqa-2019-Matem_tica_B_735-1._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1260,
+"1024": 2257,
+"2048": 4650,
+"4096": 9098
+},
+"eduqa-2019-Matem_tica_B_735-2._fase-gNA-p4-item-3-sub-3.1": {
+"512": 1421
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-7-sub-7.3": {
+"512": 1818,
+"1024": 2961,
+"2048": 5326,
+"4096": 11976
+},
+"eduqa-2019-Matem_tica_B_735-2._fase-gNA-p5-item-5-sub-5.2": {
+"512": 1557
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p2-item-1-sub-1.2": {
+"512": 1501,
+"1024": 2769
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p3-item-2-o1": {
+"512": 1910,
+"1024": 3003
+},
+"eduqa-2019-Matem_tica_B_735-1._fase-gNA-p5-item-5-sub-5.2": {
+"512": 1584,
+"1024": 2550,
+"2048": 4004,
+"4096": 7140
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p7-item-9-sub-9.3": {
+"512": 1541,
+"1024": 2781,
+"2048": 5376
+},
+"eduqa-2019-Matem_tica_B_735-2._fase-gNA-p5-item-4-sub-4.2": {
+"512": 1218,
+"1024": 2038,
+"2048": 3474,
+"4096": 6371
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-2-o1": {
+"512": 1865,
+"1024": 3270,
+"2048": 6059
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.2": {
+"512": 1728,
+"1024": 3263,
+"2048": 5772,
+"4096": 9844
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-5-o1": {
+"512": 1530
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p5-item-7-sub-7.2": {
+"512": 1435,
+"1024": 2598,
+"2048": 3971,
+"4096": 6844
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-3-o1": {
+"512": 1634,
+"1024": "<think>Okay, let's try to solve this problem step by step. The question is about probability, specifically conditional probability. We need to find P(A | A ∪ B). First, I remember that the formula for conditional probability is P(A | C) = P(A ∩ C) / P(C), where C is the event we're conditioning on. In this case, C is A ∪ B, so we need to find P(A ∩ (A ∪ B)) divided by P(A ∪ B). \n\nWait, but A is a subset of A ∪ B, right? Because if you take the union of A and B, any element in A is already in the union. So A ∩ (A ∪ B) is just A. That simplifies things. So P(A | A ∪ B) = P(A) / P(A ∪ B). Oh, that's a good point. So now I need to find P(A ∪ B) first.\n\nTo find P(A ∪ B), I can use the formula for the probability of the union of two events: P(A ∪ B) = P(A) + P(B) - P(A ∩ B). But wait, do we know P(A ∩ B)? Hmm, maybe we can find it using the given information. The problem also gives us P(complement of A ∪ complement of B) = 0.9. Let's recall that the complement of (A ∪ B) is (complement of A) ∩ (complement of B), by De Morgan's laws. Wait, no, De Morgan's laws say that the complement of (A ∪ B) is (complement of A) ∩ (complement of B). But the problem states P(complement of A ∪ complement of B) = 0.9. Wait, that's different. Let me clarify:\n\nThe complement of (A ∪ B) is (complement A) ∩ (complement B). But the problem says \"complemento de A ∪ complemento de B\". Wait, in Portuguese, \"complemento de A ∪ complemento de B\" is (complement A) ∪ (complement B). Oh, right! Because \"complemento de A\" is the complement of A, and \"complemento de B\" is the complement of B. So the union of these two complements. So that's (A^c) ∪ (B^c). \n\nBut earlier, I thought that (A ∪ B)^c = A^c ∩ B^c. So (A^c ∪ B^c) is different. Let's compute P(A^c ∪ B^c). Let's see, using the formula for union: P(A^c ∪ B^c) = P(A^c) + P(B^c) - P(A^c ∩ B^c). But maybe there's a better way. Alternatively, we can relate this to the probability of A ∪ B. Let's see:\n\nWe know that P(A ∪ B) + P(A^c ∩ B^c) = 1? Wait, no. Let's think. The entire sample space E can be partitioned into (A ∪ B) and (A ∪ B)^c. But (A ∪ B)^c is A^c ∩ B^c. So P(A ∪ B) + P(A^c ∩ B^c) = 1. But the problem gives P(A^c ∪ B^c) = 0.9. Wait, but (A^c ∪ B^c) is not the same as (A ∪ B)^c. Let's clarify:\n\n(A ∪ B)^c = A^c ∩ B^c. \n\nBut (A^c ∪ B^c) is different. Let's compute (A^c ∪ B^c). Let's see, (A^c ∪ B^c) is the set of all elements not in A or not in B. So that's everything except the elements that are in both A and B. Wait, no. Let's think: elements not in A or not in B. So elements not in A, or elements not in B. So that's all elements except those that are in A and in B. Because if an element is in A and B, then it's in A, so not in A^c, and in B, so not in B^c. So (A^c ∪ B^c) is E \\ (A ∩ B). Wait, no. Let's see:\n\nAn element is in (A^c ∪ B^c) if it's in A^c or in B^c. So the complement of (A ∩ B) is (A^c �",
+"2048": 5015
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-8-sub-8.2": {
+"512": 1442
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-6-o1": {
+"512": 1434,
+"1024": 2578
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-4-o1": {
+"512": 1401,
+"1024": 2778,
+"2048": 4875
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p6-item-10-sub-10.1": {
+"512": 1646,
+"1024": 2838
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-7-o1": {
+"512": 1487,
+"1024": 3210,
+"2048": 5781
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p6-item-12-sub-12.2": {
+"512": 1356,
+"1024": 2499
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-sub-4.1": {
+"512": 1556,
+"1024": 2871
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": {
+"512": 1749,
+"1024": 3124,
+"2048": 5792,
+"4096": 13690
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-9-sub-9.2": {
+"512": 1716,
+"1024": 2583,
+"2048": 3960,
+"4096": 7577
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p7-item-10-sub-10.1": {
+"512": 1624,
+"1024": 3134
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p4-item-6-o1": {
+"512": 1344,
+"1024": 2692
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-sub-1.1": {
+"512": 1772,
+"1024": 3515,
+"2048": 7063,
+"4096": 13281
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-2-o1": {
+"512": 1389,
+"1024": 2509
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-sub-4.2": {
+"512": 1750,
+"1024": 3620,
+"2048": 7365,
+"4096": 14514
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p8-item-11-sub-11.1": {
+"512": 1071,
+"1024": 2047,
+"2048": 4237
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-7-sub-7.1": {
+"512": 2053,
+"1024": 3263
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-o1": {
+"512": 1910,
+"1024": 3888,
+"2048": 7586,
+"4096": 14274
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-6-sub-6.1": {
+"512": 1030,
+"1024": 1789,
+"2048": 3524
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-8-sub-8.1": {
+"512": 1762,
+"1024": 3266,
+"2048": 5765
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-6-sub-6.2": {
+"512": 1170,
+"1024": 2008,
+"2048": 3640,
+"4096": 6714
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p14-item-9-sub-9.1": {
+"512": 2051,
+"1024": 3161
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-6-o1": {
+"512": 1351,
+"1024": 2593,
+"2048": 4740,
+"4096": 9195
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-8-sub-8.2": {
+"512": 1757,
+"1024": 3005,
+"2048": 5085,
+"4096": 9166
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-7-sub-7.3": {
+"512": 1027,
+"1024": 1668,
+"2048": 3072,
+"4096": 6038
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p14-item-9-sub-9.2": {
+"512": 1668,
+"1024": 2863
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p14-item-9-sub-9.3": {
+"512": 1523,
+"1024": 2845
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p3-item-2-sub-2.1": {
+"512": 1489,
+"1024": 2443
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p4-item-4-sub-4.2": {
+"512": 1567
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1179,
+"1024": 2246
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p6-item-7-o1": {
+"512": 1693,
+"1024": 3189
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1378,
+"1024": 2279
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1153,
+"1024": 1935,
+"2048": 3792,
+"4096": 7493
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p3-item-3-o1": {
+"512": 1586
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p5-item-5-sub-5.1.2": {
+"512": 1538,
+"1024": 2356,
+"2048": 4406
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p4-item-6-o1": {
+"512": 1389,
+"1024": 2597
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p2-item-1-sub-1.1": {
+"512": 1045,
+"1024": 1728,
+"2048": 3463,
+"4096": 6768
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p2-item-1-sub-1.2": {
+"512": 1508,
+"1024": 2630,
+"2048": 4154,
+"4096": 7379
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p4-item-7-o1": {
+"512": 1211,
+"1024": 2337,
+"2048": 4458
+},
+"eduqa-2021-Matem_tica_A_635-2._fase-gNA-p3-item-3-sub-3.2": {
+"512": 1535,
+"1024": 3031
+},
+"eduqa-2021-Matem_tica_A_635-2._fase-gNA-p5-item-7-o1": {
+"512": 1629,
+"1024": 2811,
+"2048": 5499
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p4-item-5-o1": {
+"512": 1356,
+"1024": 2852,
+"2048": 5595,
+"4096": 10474
+},
+"eduqa-2021-Matem_tica_A_635-2._fase-gNA-p5-item-11-sub-11.1": {
+"512": 1293
+},
+"eduqa-2021-Matem_tica_A_635-2._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1895,
+"1024": 3132,
+"2048": 6657,
+"4096": 12639
+},
+"eduqa-2021-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-o1": {
+"512": 1909,
+"1024": 3229
+},
+"eduqa-2021-Matem_tica_A_635-Fase_especial-gNA-p5-item-7-o1": {
+"512": 1327,
+"1024": 2472
+},
+"eduqa-2021-Matem_tica_A_635-Fase_especial-gNA-p6-item-12-sub-12.1": {
+"512": 1636
+},
+"eduqa-2021-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-o1": {
+"512": 1517,
+"1024": 2958
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p5-item-8-o1": {
+"512": 1655,
+"1024": 2684,
+"2048": 5373,
+"4096": 10443
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-6-sub-6.1": {
+"512": 1558
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p3-item-1-sub-1.1": {
+"512": 1899,
+"1024": 3515
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-9-o1": {
+"512": 1881,
+"1024": 3294
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p10-item-8-o1": {
+"512": 1817,
+"1024": 3153
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p4-item-2-o1": {
+"512": 1808,
+"1024": 3297
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-9-o1": {
+"512": 1622,
+"1024": 3014
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-8-o1": {
+"512": 1868,
+"1024": 3215
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-10-sub-10.1": {
+"512": 1558
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-7-o1": {
+"512": 1748,
+"1024": 3459,
+"2048": 7246,
+"4096": 14249
+},
+"eduqa-2021-Matem_tica_B_735-2._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1659,
+"1024": 3194
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p10-item-8-o1": {
+"512": 1755,
+"1024": 3488,
+"2048": 7006,
+"4096": 14109
+},
+"eduqa-2021-Matem_tica_B_735-Fase_especial-gNA-p3-item-2-sub-2.1": {
+"512": 1467,
+"1024": 2876,
+"2048": 4993
+},
+"eduqa-2021-Matem_tica_B_735-Fase_especial-gNA-p4-item-4-sub-4.2": {
+"512": 1826,
+"1024": 3118
+},
+"eduqa-2021-Matem_tica_B_735-Fase_especial-gNA-p7-item-7-sub-7.1": {
+"512": 1380
+},
+"eduqa-2021-Matem_tica_B_735-Fase_especial-gNA-p6-item-6-sub-6.1": {
+"512": 1257,
+"1024": 2398
+},
+"eduqa-2022-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1": {
+"512": 1923,
+"1024": 3488
+},
+"eduqa-2022-Matem_tica_A_635-1._fase-gNA-p3-item-2-o1": {
+"512": 1179,
+"1024": 2233
+},
+"eduqa-2022-Matem_tica_A_635-1._fase-gNA-p3-item-3-o1": {
+"512": 1444
+},
+"eduqa-2021-Matem_tica_B_735-2._fase-gNA-p3-item-2-sub-2.1": {
+"512": 1699,
+"1024": 3294,
+"2048": 6877,
+"4096": "<think>Okay, let's tackle this problem. The question is about finding how much a crab grows during its second year of life, based on the given function C(t) = 42(1 - e^(-0.1056t - 0.4222)). \n\nFirst, I need to understand what \"during the second year\" means. Since t is the age in years, the first year is t=1 to t=2, and the second year would be t=2 to t=3? Wait, no. Wait, the problem says \"during the second year of life\". Let's clarify: when t=1, that's the first year (age 1). Then t=2 is the end of the second year. Wait, maybe the first year is t=0 to t=1, but the problem states t ≥ 1. Hmm, the problem says \"t represents the age, in years, of the carapau\". So t=1 is age 1 year, t=2 is age 2 years, etc. So the first year of life would be from t=1 to t=2 (since t starts at 1). Wait, but maybe the first year is t=0 to t=1, but the model is given for t ≥ 1. The problem says \"t ≥ 1\", so t=1 is the first year. Then the second year would be t=2 to t=3. Wait, but the question is \"during the second year of life\". Let's check the problem statement again. \n\nThe problem says: \"quantos centímetros cresce um carapau dessa população durante o segundo ano de vida?\" So, during the second year. Let's think: when t=1, that's the start of the first year (age 1). Then t=2 is the end of the first year, and t=3 is the end of the second year. Wait, no. Wait, age is measured in years. So a carapau that is 1 year old (t=1) is at the end of the first year. The second year would be from t=2 to t=3. But maybe the problem is considering the first year as t=1 to t=2, and the second year as t=2 to t=3. But the question is about the growth during the second year. So we need to compute the growth from t=2 to t=3. Wait, but let's confirm. Let's see: the growth during the first year (t=1 to t=2) would be C(2) - C(1). Then the growth during the second year (t=2 to t=3) would be C(3) - C(2). But the problem says \"during the second year of life\". Let's check the problem statement again. The problem says \"t ≥ 1\", so t=1 is the first year. So the first year is t=1, the second year is t=2, etc. Wait, no. Age is cumulative. So a carapau's age is t years. So when t=1, it's 1 year old (end of first year). The growth during the first year (from birth to 1 year) isn't considered here because t starts at 1. The model is given for t ≥ 1, so t=1 is the first year. So the first year of life in the model is t=1, and the second year is t=2. Wait, but that's confusing. Let's clarify:\n\nThe problem says \"t represents the age, in years, of the carapau\". So t=1: age 1 year (end of first year). t=2: age 2 years (end of second year). So the growth during the first year (from t=0 to t=1) isn't part of the model, but the model starts at t=1. But the question is about the growth during the second year of life. So the second year of life would be the period when the carapau is 2 years old, i.e., from t=2 to t=3. Because the first year of life is t=1 (age 1), the second year is t=2 (age 2) to t=3 (age 3). Wait, no. Let's think of it as:\n\n- At birth (t=0), age 0.\n\n- After 1 year (t=1), age 1: that's the end of the first year.\n\n- After 2 years (t=2), age 2: end of the second year.\n\n- After 3 years (t=3), age 3: end of the third year.\n\nBut the model is given for t ≥ 1, so t=1 is the first year. But the problem is asking for the growth during the second year of life. So the second year of life would be the time when the carapau is in its second year, i.e., from t=2 to t=3. Because:\n\n- First year of life: t=1 (age 1) to t=2 (age 2).\n\n- Second year of life: t=2 (age 2) to t=3 (age 3).\n\nWait, but that's not how age is counted. Normally, a carapau's first year is from birth to 1 year old (t=0 to t=1), second year from 1 to 2 years old (t=1 to t=2), etc. But the model starts at t=1, so maybe the model is for t ≥ 1, meaning that t=1 is the first year (age 1), and the growth during the first year (t=1 to t=2) is the growth from age 1 to age 2. But the problem says \"during the second year of life\". Let's check the problem statement again: \"quantos centímetros cresce um carapau dessa população durante o segundo ano de vida?\" So, the second year of life. Let's assume that \"during the second year\" refers to the time interval when the carapau is in its second year, i.e., from t=2 to t=3. But maybe the problem is considering the first year as t=1 to t=2, and the second year as t=2 to t=3. But the problem might be simpler: perhaps \"during the second year\" is the growth from t=1 to t=2, but that's the first year. No, that's conflicting. Wait, perhaps the problem is using \"second year\" as the time when t=2, but that's not right. Let's think again.\n\nWait, the problem says \"t represents the age, in years, of the carapau\". So t is the current age. So when t=1, the carapau is 1 year old. The growth during the first year of life would be from t=0 (newborn) to t=1. But the model is given for t ≥ 1, so t=1 is the first year. But the problem is asking for the growth during the second year of life. So the second year of life would be the period when the carapau is 2 years old, i.e., from t=2 to t=3. Because:\n\n- First year of life: t=1 (age 1) to t=2 (age 2).\n\n- Second year of life: t=2 (age 2) to t=3 (age 3).\n\nBut that's not how age is counted. Normally, a carapau's first year is 0 ≤ t < 1, second year 1 ≤ t < 2, etc. But the model starts at t=1, so perhaps the model is for t ≥ 1, meaning that t=1 is the first year (age 1), and the growth during the first year (t=1 to t=2) is the growth from age 1 to age 2. But the problem is asking for the growth during the second year of life, which would be the growth from age 2 to age 3 (t=2 to t=3). But maybe the problem is using \"second year\" as the time when t=2, but that's not correct. Alternatively, perhaps the problem is considering \"during the second year\" as the growth from t=1 to t=2, but that's the first year. This is confusing. Let's check the problem again.\n\nWait, the problem says \"t ≥ 1\", so t=1 is the first year. Let's see what the problem is asking: \"quantos centímetros cresce um carapau dessa população durante o segundo ano de vida?\" So, the growth during the second year. Let's assume that \"during the second year\" refers to the time interval when the carapau is in its second year, which is from t=2 to t=3. But maybe the problem is simpler: perhaps \"during the second year\" is the growth from t=1 to t=2, but that's the first year. No, that's conflicting. Alternatively, maybe the problem is using \"second year\" as the time when t=2, but that's not how growth is measured. Growth during a period is the difference in length over that period. So, to find the growth during the second year, we need to find the length at the end of the second year minus the length at the start of the second year.\n\nBut what's the start and end of the second year? Let's clarify:\n\n- Let's define the first year of life as t=1 to t=2 (i.e., from age 1 to age 2).\n\n- The second year of life would then be t=2 to t=3 (age 2 to age 3).\n\nBut that's not standard. Normally, the first year is 0-1, second 1-2, etc. But the model is given for t ≥ 1, so t=1 is the first year. But perhaps the problem is considering \"during the second year\" as the growth from t=2 to t=3. Let's proceed with that.\n\nAlternatively, maybe the problem is considering \"during the second year\" as the growth from t=1 to t=2, but that's the first year. But the problem says \"second year\", so that's not right. Let's check the problem statement again. The problem says \"t represents the age, in years, of the carapau\". So t is the current age. So when t=1, the carapau is 1 year old. The growth during the first year (from birth to 1 year) is not part of the model, but the model starts at t=1. But the problem is asking for the growth during the second year of life. So the second year of life would be the time when the carapau is 2 years old, i.e., from t=2 to t=3. Because:\n\n- At t=1: 1 year old (end of first year).\n\n- At t=2: 2 years old (end of second year).\n\n- At t=3: 3 years old (end of third year).\n\nBut the growth during the second year would be from t=2 to t=3. So we need to compute C(3) - C(2).\n\nWait, but maybe the problem is considering \"during the second year\" as the growth from t=1 to t=2, but that's the first year. That can't be. The problem must mean the growth during the time when the carapau is in its second year, which is from t=2 to t=3. Let's confirm with the problem statement. Let's see:\n\nIf the question is \"during the second year of life\", then the first year is t=1 (age 1), the second year is t=2 (age 2). But that's not how years are counted. A year is a period, not a point in time. So the second year of life is the period from t=2 to t=3. So the growth during that period is C(3) - C(2).\n\nAlternatively, maybe the problem is using \"during the second year\" as the growth from t=1 to t=2, but that's the first year. But the problem says \"second year\", so that's conflicting. Let's check the problem again. Let's see:\n\nThe problem says \"t ≥ 1\", so t=1 is the first year. Let's suppose that \"during the second year\" refers to the growth from t=2 to t=3. Let's proceed with that.\n\nAlternatively, perhaps the problem is considering \"during the second year\" as the growth from t=1 to t=2, but that's the first year. But the problem says \"second year\", so that's not possible. Therefore, the correct interpretation is that the second year of life is the period when the carapau is 2 years old, i.e., from t=2 to t=3. So we need to compute C(3) - C(2).\n\nWait, but let's check the problem again. Let's see:\n\nThe problem says \"quantos centímetros cresce um carapau dessa população durante o segundo ano de vida?\" So, the growth during the second year. Let's think of \"during the second year\" as the time interval when the carapau is in its second year. So, if the carapau is born at t=0, then:\n\n- First year: t=0 to t=1 (age 0 to 1).\n\n- Second year: t=1 to t=2 (age 1 to 2).\n\nBut the model is given for t ≥ 1, so t=1 is the first year. But the problem is asking for the growth during the second year of life, which would be t=1 to t=2. But that's the first year. No, that's conflicting. Alternatively, perhaps the model is given for t ≥ 1, meaning that t=1 is the first year (age 1), and the growth during the first year (t=1 to t=2) is the growth from age 1 to age 2. But the problem is asking for the growth during the second year of life, which would be the growth from age 2 to age 3 (t=2 to t=3). But the problem might be intending that \"during the second year\" is the growth from t=1 to t=2, but that's the first year. This is a problem. \n\nAlternatively, perhaps the problem is using \"during the second year\" as the growth from t=2 to t=3, but the problem statement is ambiguous. However, given that the model is given for t ≥ 1, and the question is about the second year, perhaps the intended interpretation is that \"during the second year\" refers to the growth from t=2 to t=3. But let's check the problem again. Let's see:\n\nWait, maybe the problem is simpler. Let's read the problem again: \"quantos centímetros cresce um carapau dessa população durante o segundo ano de vida?\" So, the growth during the second year. Let's assume that \"during the second year\" is the growth from t=1 to t=2. But that's the first year. No, that's not right. Alternatively, perhaps \"during the second year\" is the growth from t=2 to t=3. But how can we know? The problem must have a clear intended interpretation. Let's think: in biology, when they talk about growth during a year, it's the growth from the start of the year to the end of the year. So, if we consider the first year as t=1 to t=2 (i.e., the carapau is 1 year old at the start, and 2 years old at the end), then the second year would be t=2 to t=3 (2 years old at start, 3 years old at end). But the problem says \"during the second year of life\", which would be the growth from 2 years old to 3 years old. But maybe the problem is considering \"during the second year\" as the growth from t=1 to t=2, but that's the first year. This is confusing. \n\nAlternatively, perhaps the problem is using \"during the second year\" as the growth from t=2 to t=3, but the problem might have a different intention. Let's check the problem statement again. The problem says \"t represents the age, in years, of the carapau\". So t is the current age. So when t=1, the carapau is 1 year old. The growth during the first year (from birth to 1 year) is not part of the model, but the model starts at t=1. But the problem is asking for the growth during the second year of life. So the second year of life would be the time when the carapau is 2 years old, i.e., from t=2 to t=3. Because:\n\n- At t=1: 1 year old (end of first year).\n\n- At t=2: 2 years old (end of second year).\n\n- At t=3: 3 years old (end of third year).\n\nBut the growth during the second year would be from t=2 to t=3. So we need to compute C(3) - C(2).\n\nAlternatively, perhaps the problem is considering \"during the second year\" as the growth from t=1 to t=2, but that's the first year. But the problem says \"second year\", so that's not possible. Therefore, the correct interpretation is that the second year of life is the period from t=2 to t=3, and we need to compute the growth during that period, which is C(3) - C(2).\n\nBut let's verify. Let's compute C(1), C(2), C(3) and see.\n\nFirst, let's compute C(t) for t=1, 2, 3.\n\nGiven C(t) = 42*(1 - e^(-0.1056t - 0.4222)).\n\nLet's compute the exponent first: -0.1056t - 0.4222.\n\nFor t=1:\n\nExponent = -0.1056*1 - 0.4222 = -0.1056 - 0.4222 = -0.5278.\n\ne^(-0.5278) ≈ e^-0.5278. Let's calculate that. e^-0.5 is about 0.6065, e^-0.5278 is a bit less. Let's compute 0.5278:\n\ne^-0.5278 = 1 / e^0.5278. Let's compute e^0.5278. 0.5278 is approximately 0.5 + 0.0278. e^0.5 �"
+},
+"eduqa-2021-Matem_tica_B_735-Fase_especial-gNA-p3-item-2-sub-2.2": {
+"512": 1273,
+"1024": 1924,
+"2048": 3285,
+"4096": 5831
+},
+"eduqa-2022-Matem_tica_A_635-2._fase-gNA-p3-item-2-o1": {
+"512": 1286,
+"1024": 2685,
+"2048": 5352
+},
+"eduqa-2022-Matem_tica_A_635-1._fase-gNA-p3-item-5-o1": {
+"512": 1613,
+"1024": 3012,
+"2048": 5333
+},
+"eduqa-2022-Matem_tica_A_635-Fase_especial-gNA-p4-item-6-o1": {
+"512": 1521
+},
+"eduqa-2022-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": {
+"512": 1662,
+"1024": 3277,
+"2048": 6422
+},
+"eduqa-2022-Matem_tica_A_635-2._fase-gNA-p6-item-11-sub-11.1": {
+"512": 1175,
+"1024": 1958,
+"2048": 3539,
+"4096": 6694
+},
+"eduqa-2022-Matem_tica_A_635-2._fase-gNA-p3-item-4-o1": {
+"512": 1922,
+"1024": 4056,
+"2048": 7777,
+"4096": 15492
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.1": {
+"512": 1256,
+"1024": 2411
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-9-sub-9.1": {
+"512": "<think>Okay, let's try to solve this problem step by step. First, let's understand what's given and what's being asked. \n\nWe have a total of 200 people surveyed. We need to find the probability that a randomly chosen person has bought trips from both Ir&Voltar and Vá&Volte. \n\nFirst, let's list out the given data:\n\n- Total people (n) = 200\n- Number of people who bought from Ir&Voltar (let's call this set A) = 140\n- Number of people who bought from Vá&Volte (set B) = 75\n- Number of people who bought from neither (neither A nor B) = 40\n\nWe need to find the number of people who bought from both (A ∩ B), then divide by total to get the probability.\n\nFirst, let's recall the principle of inclusion-exclusion for sets. The total number of people who bought from at least one agency (A ∪ B) is equal to |A| + |B| - |A ∩ B|. \n\nBut we also know that the number of people who bought from neither is 40. So the number of people who bought from at least one is total minus neither: 200 - 40 = 160.\n\nSo, |A ∪ B| = 160.\n\nUsing inclusion-exclusion:\n\n|A ∪ B| = |A| + |B| - |A ∩ B|\n\nWe can solve for |A ∩ B|:\n\n|A ∩ B| = |A| + |B| - |A ∪ B|\n\nPlugging in the numbers:\n\n|A ∩ B| = 140 + 75 - 160 = 215 - 160 = 55\n\nWait, let's check that again. 140 + 75 is 215. Then subtract 160 (since |A ∪ B| is 160). 215 - 160 is 55. So 55 people bought from both.\n\nThen the probability is the number of people who bought from both divided by total, which is 55/200. Let's compute that as a decimal. 55 divided by 200. Let's see: 55 �"
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-9-sub-9.2": {
+"512": 1600,
+"1024": 3044
+},
+"eduqa-2022-Matem_tica_A_635-Fase_especial-gNA-p4-item-8-o1": {
+"512": 1914,
+"1024": 3837,
+"2048": 7669,
+"4096": 15324
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1207,
+"1024": 2069,
+"2048": 3886
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p12-item-7-sub-7.2": {
+"512": 1625,
+"1024": 2748
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.1": {
+"512": 1673,
+"1024": 3030
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.2": {
+"512": 1665,
+"1024": 2976
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-4-o1": {
+"512": 1789,
+"1024": 3332,
+"2048": 6180,
+"4096": 11872
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-7-sub-7.3": {
+"512": 1843,
+"1024": 3303
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-7-sub-7.1": {
+"512": 1788,
+"1024": 3535,
+"2048": 6144
+},
+"eduqa-2022-Matem_tica_B_735-1._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1555
+},
+"eduqa-2022-Matem_tica_B_735-1._fase-gNA-p5-item-6-o1": {
+"512": 1811,
+"1024": 3375
+},
+"eduqa-2022-Matem_tica_B_735-2._fase-gNA-p4-item-5-sub-5.1": {
+"512": 1073,
+"1024": 2134,
+"2048": 4444
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p7-item-4-o1": {
+"512": 1470,
+"1024": 2409,
+"2048": 3722,
+"4096": 7161
+},
+"eduqa-2022-Matem_tica_B_735-2._fase-gNA-p6-item-8-sub-8.2": {
+"512": 1287,
+"1024": 2497
+},
+"eduqa-2022-Matem_tica_B_735-1._fase-gNA-p3-item-2-sub-2.1": {
+"512": 1520,
+"1024": 2492,
+"2048": 3997,
+"4096": 7089
+},
+"eduqa-2022-Matem_tica_B_735-1._fase-gNA-p3-item-3-sub-3.2": {
+"512": 1592,
+"1024": 3309,
+"2048": 5952,
+"4096": 12146
+},
+"eduqa-2023-Matem_tica_A_635-1._fase-gNA-p3-item-5-sub-5.1": {
+"512": 1824
+},
+"eduqa-2023-Matem_tica_A_635-1._fase-gNA-p7-item-12-sub-12.1": {
+"512": 1660,
+"1024": 2797
+},
+"eduqa-2023-Matem_tica_A_635-1._fase-gNA-p3-item-5-sub-5.2": {
+"512": 1614,
+"1024": 2547
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p2-item-1-o1": {
+"512": 1560
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p3-item-3-o1": {
+"512": 1828,
+"1024": 3407
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p4-item-7-o1": {
+"512": 1562
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-o1": {
+"512": 1386,
+"1024": 2950
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": {
+"512": 1417,
+"1024": 2567
+},
+"eduqa-2022-Matem_tica_B_735-2._fase-gNA-p4-item-5-sub-5.2": {
+"512": 1289,
+"1024": 2453,
+"2048": 4627,
+"4096": 7830
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p6-item-8-o1": {
+"512": 1421,
+"1024": 2568
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p3-item-4-o1": {
+"512": 1323,
+"1024": 2397,
+"2048": 4719
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p7-item-12-o1": {
+"512": 1830,
+"1024": 3071
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p10-item-6-o1": {
+"512": 1743,
+"1024": 3307
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-5-sub-5.1": {
+"512": 1371,
+"1024": 2609,
+"2048": 4692,
+"4096": 8347
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-o1": {
+"512": 1468,
+"1024": 2780,
+"2048": 4682
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p8-item-13-o1": {
+"512": 1487,
+"1024": 2656,
+"2048": 5103,
+"4096": 10357
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-6-sub-6.2": {
+"512": 1290
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.1": {
+"512": 1651,
+"1024": 2993
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-5-sub-5.3": {
+"512": 1265,
+"1024": 2214,
+"2048": 3751,
+"4096": 7057
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.2": {
+"512": 1608,
+"1024": 2424,
+"2048": 4317
+},
+"eduqa-2024-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1": {
+"512": 1809
+},
+"eduqa-2023-Matem_tica_B_735-1._fase-gNA-p5-item-5-o1": {
+"512": 1752,
+"1024": 3072,
+"2048": 5884,
+"4096": 10443
+},
+"eduqa-2024-Matem_tica_A_635-1._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1915,
+"1024": 3586,
+"2048": 6053
+},
+"eduqa-2023-Matem_tica_B_735-1._fase-gNA-p5-item-7-o1": {
+"512": 1724,
+"1024": 3015,
+"2048": 4737,
+"4096": 8128
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p5-item-6-sub-6.1": {
+"512": 1532,
+"1024": 2819
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p5-item-7-sub-7.1": {
+"512": 1545
+},
+"eduqa-2024-Matem_tica_A_635-1._fase-gNA-p7-item-11-o1": {
+"512": 1726,
+"1024": 3113,
+"2048": 5687
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p7-item-12-o1": {
+"512": 1695,
+"1024": 2844
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p5-item-8-o1": {
+"512": 1365,
+"1024": 2415
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-o1": {
+"512": 1290
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-sub-2.1": {
+"512": 1428
+},
+"eduqa-2023-Matem_tica_B_735-2._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1048,
+"1024": 1920,
+"2048": 3362,
+"4096": 6336
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p4-item-5-sub-5.1": {
+"512": 1836,
+"1024": 3236,
+"2048": 6007
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.1": {
+"512": 1263,
+"1024": 2492,
+"2048": 4635
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p7-item-13-o1": {
+"512": 1623,
+"1024": 2414,
+"2048": 4300,
+"4096": 8959
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p7-item-12-o1": {
+"512": 1541,
+"1024": 2936,
+"2048": 5504,
+"4096": 10884
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-8-sub-8.2": {
+"512": 1764,
+"1024": 3536,
+"2048": 6572
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p3-item-4-sub-4.2": {
+"512": 1274,
+"1024": 2015,
+"2048": 3387,
+"4096": 6084
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p8-item-5-sub-5.1": {
+"512": 1598,
+"1024": 3091,
+"2048": 6257
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-7-sub-7.1": {
+"512": 1919,
+"1024": 3179
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.3": {
+"512": 1858,
+"1024": 3822,
+"2048": 7525,
+"4096": 14548
+},
+"eduqa-2024-Matem_tica_B_735-1._fase-gNA-p7-item-6-sub-6.1": {
+"512": 1563
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-6-sub-6.1": {
+"512": 1177,
+"1024": 1891,
+"2048": 3669,
+"4096": 7227
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p8-item-5-sub-5.3": {
+"512": 1467,
+"1024": 2228,
+"2048": 4256,
+"4096": 9134
+},
+"eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-7-sub-7.2": {
+"512": 1372,
+"1024": 2373,
+"2048": 4523,
+"4096": 11712
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p6-item-6-sub-6.2": {
+"512": 1909,
+"1024": 3229
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1273,
+"1024": 2426,
+"2048": 4734
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p4-item-3-sub-3.2": {
+"512": 1225,
+"1024": 2257
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p9-item-8-sub-8.1": {
+"512": 1539
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p8-item-7-sub-7.2": {
+"512": 2058,
+"1024": 3976,
+"2048": 7075
+},
+"eduqa-2025-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1": {
+"512": 1369
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p2-item-1-o1": {
+"512": 1640,
+"1024": 2934,
+"2048": 5575,
+"4096": 10658
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p11-item-9-sub-9.2": {
+"512": 1617,
+"1024": 2873,
+"2048": 5535
+},
+"eduqa-2025-Matem_tica_A_635-1._fase-gNA-p3-item-3-o1": {
+"512": 1655,
+"1024": 2757,
+"2048": 4823
+},
+"eduqa-2025-Matem_tica_A_635-2._fase-gNA-p2-item-1-o1": {
+"512": 1819
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p9-item-8-sub-8.1.1": {
+"512": 1304,
+"1024": 2157,
+"2048": 3755,
+"4096": 6862
+},
+"eduqa-2025-Matem_tica_A_635-1._fase-gNA-p5-item-9-o1": {
+"512": 1214,
+"1024": 2178,
+"2048": 4566
+},
+"eduqa-2025-Matem_tica_A_635-2._fase-gNA-p4-item-5-o1": {
+"512": 1509,
+"1024": 2745,
+"2048": 5397
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-o1": {
+"512": 1861
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-o1": {
+"512": 1303,
+"1024": 2258,
+"2048": 4478
+},
+"eduqa-2025-Matem_tica_A_635-1._fase-gNA-p6-item-11-o1": {
+"512": 1539,
+"1024": 2389,
+"2048": 3732,
+"4096": 6697
+},
+"eduqa-2025-Matem_tica_A_635-2._fase-gNA-p4-item-6-o1": {
+"512": 1398,
+"1024": 3111,
+"2048": 4838,
+"4096": 8924
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-sub-8.2": {
+"512": 1599,
+"1024": 2810
+},
+"eduqa-2025-Matem_tica_A_635-2._fase-gNA-p7-item-12-o1": {
+"512": 1625,
+"1024": 2953,
+"2048": 4711,
+"4096": 7433
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p6-item-9-o1": {
+"512": 1870,
+"1024": 3228,
+"2048": 6836
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-sub-8.1": {
+"512": 1551,
+"1024": 2771,
+"2048": 6419,
+"4096": 12183
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p7-item-12-sub-12.1": {
+"512": 1372,
+"1024": 2608,
+"2048": 5005
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p4-item-1-sub-1.1": {
+"512": 1940,
+"1024": 3557
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-sub-5.3": {
+"512": 1718,
+"1024": 3274,
+"2048": 6018
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-5-sub-5.1": {
+"512": 1529,
+"1024": 2329,
+"2048": 3913,
+"4096": 6973
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p4-item-1-sub-1.1": {
+"512": 2034,
+"1024": 3955,
+"2048": 7015
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p13-item-8-sub-8.1": {
+"512": 1568
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1527,
+"1024": 2723,
+"2048": 4376,
+"4096": 8556
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p13-item-8-sub-8.2": {
+"512": 1659,
+"1024": 2780
+},
+"eduqa-2025-Matem_tica_B_735-1._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1592,
+"1024": 2930
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-5-sub-5.1": {
+"512": 1356,
+"1024": 2703,
+"2048": 4955,
+"4096": 10732
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-5-sub-5.2": {
+"512": 1146,
+"1024": 2181,
+"2048": 3742,
+"4096": 6385
+},
+"eduqa-2025-Matem_tica_B_735-2._fase-gNA-p7-item-4-o1": {
+"512": 1844,
+"1024": 3082
+},
+"eduqa-2025-Matem_tica_B_735-2._fase-gNA-p2-item-1-sub-1.2": {
+"512": 1208,
+"1024": 2056,
+"2048": 3759
+},
+"eduqa-2025-Matem_tica_B_735-2._fase-gNA-p9-item-7-sub-7.2": {
+"512": 1143,
+"1024": 2209
+},
+"eduqa-2025-Matem_tica_B_735-1._fase-gNA-p2-item-1-sub-1.1": {
+"512": 1204,
+"1024": 1964,
+"2048": 3344,
+"4096": 6360
+},
+"eduqa-2025-Matem_tica_B_735-Fase_especial-gNA-p2-item-1-sub-1.2": {
+"512": 1128,
+"1024": 2188
+},
+"eduqa-2025-Matem_tica_B_735-1._fase-gNA-p8-item-6-sub-6.1": {
+"512": 1390,
+"1024": 2186,
+"2048": 3920,
+"4096": 6791
+},
+"eduqa-2026-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1": {
+"512": 1604,
+"1024": 2657
+},
+"eduqa-2026-Matem_tica_A_635-2._fase-gNA-p2-item-1-o1": {
+"512": 1567
+},
+"eduqa-2026-Matem_tica_A_635-1._fase-gNA-p6-item-7-o1": {
+"512": 1743,
+"1024": 2890,
+"2048": 5484
+},
+"eduqa-2026-Matem_tica_A_635-2._fase-gNA-p6-item-6-o1": {
+"512": 1806,
+"1024": 3347,
+"2048": 6100
+},
+"eduqa-2026-Matem_tica_A_635-Fase_especial-gNA-p5-item-6-sub-6.1": {
+"512": 1635,
+"1024": 3391,
+"2048": 6836
+},
+"eduqa-2026-Matem_tica_A_635-2._fase-gNA-p5-item-5-o1": {
+"512": 1513,
+"1024": 2740,
+"2048": 5395,
+"4096": 10804
+},
+"eduqa-2026-Matem_tica_A_635-Fase_especial-gNA-p5-item-6-sub-6.2": {
+"512": 1469,
+"1024": 2722,
+"2048": 4813
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-10-sub-10.1": {
+"512": 1446,
+"1024": 2859
+},
+"eduqa-2026-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-o1": {
+"512": 1454,
+"1024": 2491,
+"2048": 4163,
+"4096": 7418
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p14-item-10-o1": {
+"512": 1530,
+"1024": 2907,
+"2048": 5531
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-10-sub-10.2": {
+"512": 1670,
+"1024": 2861
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-5-sub-5.2": {
+"512": 1372,
+"1024": 2185,
+"2048": 4019
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-9-sub-9.1": {
+"512": 1390,
+"1024": 2591,
+"2048": 4805
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p13-item-9-o1": {
+"512": 1468,
+"1024": 2659,
+"2048": 4927,
+"4096": 9690
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-9-sub-9.2": {
+"512": 1698,
+"1024": 2944
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p13-item-10-o1": {
+"512": 1632,
+"1024": 3046
+},
+"eduqa-2026-Matem_tica_B_735-1._fase-gNA-p2-item-2-sub-2.1": {
+"512": 1214
+},
+"eduqa-2026-Matem_tica_B_735-1._fase-gNA-p5-item-5-sub-5.1": {
+"512": 1672
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p6-item-3-o1": {
+"512": 1476,
+"1024": 2733,
+"2048": 5092,
+"4096": 10399
+},
+"eduqa-2026-Matem_tica_B_735-1._fase-gNA-p5-item-6-sub-6.1": {
+"512": 1941,
+"1024": 3209
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p2-item-2-o1": {
+"512": 1312,
+"1024": 2360
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p5-item-4-sub-4.1": {
+"512": 1191,
+"1024": 2014
+},
+"eduqa-2026-Matem_tica_B_735-1._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1380,
+"1024": 2448,
+"2048": 4666
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p7-item-6-sub-6.1": {
+"512": 1441,
+"1024": 3072
+},
+"eduqa-2026-Matem_tica_B_735-Fase_especial-gNA-p1-item-1-o1": {
+"512": 1548,
+"1024": 2814
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p7-item-7-sub-7.2": {
+"512": 1382,
+"1024": 2586
+},
+"eduqa-2026-Matem_tica_B_735-Fase_especial-gNA-p2-item-3-sub-3.2": {
+"512": 1130,
+"1024": 2502
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p7-item-6-sub-6.2": {
+"512": 1673,
+"1024": 3268,
+"2048": 5709
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-o1": {
+"512": 1507
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p5-item-4-sub-4.2": {
+"512": 1422,
+"1024": "<think>Okay, let's tackle this problem. The question is about finding the length of AB when the volume is 4000 cm³. First, I need to recall the given volume function: V(a) = 4a³ - 160a² + 1600a. We need to find the value of 'a' when V(a) = 4000, and then determine the length of AB.\n\nWait, but what's AB? The problem mentions that ABCD is the base of the open box. Let me visualize the original square sheet. When we cut out squares of side length 'a' from each corner and fold up the sides, the base of the box (ABCD) is a square. The original square has side length 40 cm. When we cut out 'a' from each corner, the length of the base's side (AB) would be the original side minus twice 'a', right? Because we cut 'a' from both ends. So AB = 40 - 2a. That makes sense. So once we find 'a', we can compute AB as 40 - 2a.\n\nFirst step: set V(a) = 4000 and solve for 'a'. Let's write that equation:\n\n4a³ - 160a² + 1600a = 4000\n\nLet's rearrange this equation to standard form:\n\n4a³ - 160a² + 1600a - 4000 = 0\n\nWe can divide both sides by 4 to simplify:\n\na³ - 40a² + 400a - 1000 = 0\n\nNow, we need to solve this cubic equation for 'a'. Let's try to factor it. Maybe there's a rational root. By Rational Root Theorem, possible roots are factors of 1000 divided by factors of 1, so ±1, ±2, ±4, ±5, ±8, ±10, etc. Let's test a=10:\n\n10³ -40*(10)^2 +400*10 -1000 = 1000 - 4000 + 4000 -1000 = 0. Oh, that works! So (a - 10) is a factor. Let's perform polynomial division or use synthetic division to factor it out.\n\nDividing the cubic by (a - 10):\n\nUsing synthetic division:\n\n10 | 1  -40   400  -1000\n\n          10  -300    1000\n\n      1  -30   100      0\n\nSo the cubic factors as (a - 10)(a² - 30a + 100) = 0. Now, set each factor to zero:\n\na - 10 = 0 → a = 10\n\na² - 30a + 100 = 0 → solve using quadratic formula:\n\na = [30 ± √(900 - 400)] / 2 = [30 ± √500]/2 = [30 ± 10√5]/2 = 15 ± 5√5\n\n√5 is approximately 2.236, so 5√5 ≈ 11.18. So 15 + 11.18 ≈ 26.18, but the domain is 0 < a < 20, so this root is outside. The other root is 15 - 11.18 ≈ 3.82. So possible 'a' values are 10 and approximately 3.82.\n\nNow, we need to check which of these 'a' values are valid. The domain is 0 < a < 20, so both 10 and ~3.82 are valid. But we need to see if both lead to valid AB lengths. Let's compute AB for each 'a':\n\nFirst, a = 10:\n\nAB = 40 - 2a = 40 - 20 = 20 cm. That's option C.\n\nSecond, a ≈ 3.82:\n\nAB = 40 - 2*(3.82) ≈ 40 - 7.64 = 32.36 cm. Wait, but 3.82 is approximately 15 - 5√5. Let's compute 15 - 5√5 exactly. √5 is about 2.23607, so 5√5 �",
+"2048": 4563,
+"4096": 9440
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p10-item-7-sub-7.2.2": {
+"512": 1837,
+"1024": 3650
+},
+"eduqa-2001-Matem_tica_135-1._fase_2._chamada-gII-p6-item-1-sub-3.1": {
+"512": 2185,
+"1024": 4502,
+"2048": 8787
+},
+"eduqa-2026-Matem_tica_B_735-Fase_especial-gNA-p5-item-5-sub-5.1": {
+"512": 1028,
+"1024": 1743,
+"2048": 2933,
+"4096": 5645
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gI-p4-item-4-o1": {
+"512": 1743
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p12-item-9-o1": {
+"512": 1392,
+"1024": 2464,
+"2048": 4317,
+"4096": 8234
+},
+"eduqa-2001-Matem_tica_435-1._fase_2._chamada-gII-p6-item-1-sub-2.1": {
+"512": 1143,
+"1024": 1997,
+"2048": 3510,
+"4096": 6752
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gI-p3-item-2-o1": {
+"512": 1835,
+"1024": 3694,
+"2048": 7354,
+"4096": 14810
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gI-p5-item-5-o1": {
+"512": 1953,
+"1024": 3411,
+"2048": 6114
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gI-p5-item-7-o1": {
+"512": 1683,
+"1024": 3140
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p3-item-1-o1": {
+"512": 1464,
+"1024": 3145
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gII-p6-item-1-sub-2.2.1": {
+"512": 1560,
+"1024": 2775,
+"2048": 4877
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p4-item-6-o1": {
+"512": 1986
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gII-p6-item-3-sub-3.1.1": {
+"512": 1256,
+"1024": 2026,
+"2048": 4537
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p3-item-3-o1": {
+"512": 1873,
+"1024": 3515,
+"2048": 6796
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p3-item-1-o1": {
+"512": 2072
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p5-item-7-o1": {
+"512": 1343,
+"1024": 2692,
+"2048": 5908
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gII-p7-item-5-sub-5.1.1": {
+"512": 1789,
+"1024": 3492,
+"2048": 5652
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p5-item-6-o1": {
+"512": 1583
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p5-item-5-o1": {
+"512": 1730,
+"1024": 2946,
+"2048": 5611
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p4-item-3-o1": {
+"512": 1738
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p3-item-2-o1": {
+"512": 1916,
+"1024": 3841,
+"2048": 7261,
+"4096": 13541
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p5-item-6-o1": {
+"512": 1928,
+"1024": 3851
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p5-item-5-o1": {
+"512": 1395,
+"1024": 2287,
+"2048": 4993
+},
+"eduqa-2004-Matem_tica_435-1._fase-gI-p3-item-1-o1": {
+"512": 1797,
+"1024": 3233
+},
+"eduqa-2004-Matem_tica_435-1._fase-gI-p4-item-3-o1": {
+"512": 1299
+},
+"eduqa-2004-Matem_tica_435-1._fase-gI-p4-item-5-o1": {
+"512": 1807
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p3-item-1-o1": {
+"512": 1409
+},
+"eduqa-2004-Matem_tica_435-1._fase-gI-p4-item-6-o1": {
+"512": 1875
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p4-item-5-o1": {
+"512": 1875
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p3-item-2-o1": {
+"512": 1810,
+"1024": 3436
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p4-item-6-o1": {
+"512": 1306
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p6-item-7-o1": {
+"512": 1910,
+"1024": 3160
+},
+"eduqa-2004-Matem_tica_435-2._fase-gII-p8-item-5-sub-5.1": {
+"512": 1623
+},
+"eduqa-2005-Matem_tica_435-1._fase-gI-p4-item-3-o1": {
+"512": 1565
+},
+"eduqa-2005-Matem_tica_435-1._fase-gI-p3-item-2-o1": {
+"512": 1837,
+"1024": 3474
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p6-item-7-o1": {
+"512": 1795,
+"1024": 3183,
+"2048": 5825,
+"4096": 11556
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p6-item-2-o1": {
+"512": 1570
+},
+"eduqa-2005-Matem_tica_435-1._fase-gI-p5-item-7-o1": {
+"512": 1763,
+"1024": 3676,
+"2048": 6804
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p6-item-3-o1": {
+"512": 1338,
+"1024": 2489,
+"2048": 4800
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p5-item-7-o1": {
+"512": 1578,
+"1024": 2789,
+"2048": 5323,
+"4096": 11181
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p7-item-6-o1": {
+"512": 1133,
+"1024": 2184
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p5-item-1-o1": {
+"512": 1424,
+"1024": 2965
+},
+"eduqa-2005-Matem_tica_435-1._fase-gI-p4-item-5-o1": {
+"512": 2224,
+"1024": 3841,
+"2048": 7371,
+"4096": 14022
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p5-item-2-o1": {
+"512": 1493,
+"1024": 2671
+},
+"eduqa-2006-Matem_tica_635-2._fase-gI-p7-item-6-o1": {
+"512": 1933,
+"1024": 3850,
+"2048": 7385
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p6-item-4-o1": {
+"512": 1345,
+"1024": 2571
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p7-item-5-o1": {
+"512": 1994,
+"1024": 3158
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p7-item-6-o1": {
+"512": 1870,
+"1024": 3618
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p7-item-7-o1": {
+"512": 1289,
+"1024": 2561
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p5-item-1-o1": {
+"512": 1522
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p5-item-2-o1": {
+"512": 1378
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p6-item-5-o1": {
+"512": 2161
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p6-item-5-o1": {
+"512": 1485,
+"1024": 2748,
+"2048": 5297,
+"4096": 10103
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p7-item-6-o1": {
+"512": 1782
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p7-item-7-o1": {
+"512": 1307
+},
+"ocr-standalone-79871a269d3145169290": {
+"512": 1472
+},
+"ocr-standalone-cd52f495cdd8239018fa": {
+"512": 1831,
+"1024": 3340
+},
+"ocr-standalone-185f379483d5e5b65490": {
+"512": 1886
+},
+"ocr-standalone-ce8ffe761cd1c1b46553": {
+"512": 1739,
+"1024": 3140
+},
+"ocr-standalone-9885c1f51a917734cb99": {
+"512": 1493,
+"1024": 2677
+},
+"ocr-standalone-5814401dbcac3350282d": {
+"512": 1963,
+"1024": 3579
+},
+"ocr-standalone-d95782a15b64e3d83ac8": {
+"512": 1660
+},
+"ocr-standalone-67d6e41d3464b0d978bc": {
+"512": 1409
+},
+"manual-eduqa-1997-Matem_tica_135-2._fase-group-I-item-1": {
+"512": 1476,
+"1024": 2840
+},
+"ocr-standalone-d003e68943cb4ccfce64": {
+"512": 1889,
+"1024": 3600
+},
+"ocr-standalone-78702b672d1ba43559c1": {
+"512": 1645,
+"1024": 3069
+},
+"ocr-standalone-3a973bf1f76ac1fbf33a": {
+"512": 1441,
+"1024": 3212,
+"2048": 5826
+},
+"ocr-standalone-25d3f6448def28463404": {
+"512": 1412,
+"1024": 2558,
+"2048": 4782
+},
+"ocr-standalone-4fc4194d172ce6c53392": {
+"512": 1650,
+"1024": 3256,
+"2048": 7347
+},
+"ocr-standalone-91ff6f3ba8aec3c8bf7a": {
+"512": 1887
+},
+"ocr-standalone-f5c86e1ec666f00e7836": {
+"512": 1593,
+"1024": 3255,
+"2048": 6466
+},
+"manual-eduqa-1998-Matem_tica_135-1._fase_2._chamada-group-I-item-4": {
+"512": 1551,
+"1024": 2909
+},
+"ocr-standalone-80f31d2ad87ca669f177": {
+"512": 1427,
+"1024": 3141
+},
+"ocr-standalone-b54ddf783fef16c08930": {
+"512": 1667
+},
+"ocr-standalone-99ab5f029f5877df29a6": {
+"512": 1191,
+"1024": 2174
+},
+"ocr-standalone-3563a2b038d2c6d43e0a": {
+"512": 1918,
+"1024": 3821,
+"2048": 7609,
+"4096": 15369
+},
+"ocr-standalone-ba2ec0ba42df56d50e86": {
+"512": 1674
+},
+"ocr-standalone-a02cdcfe89d292035754": {
+"512": 1929,
+"1024": 3896,
+"2048": 7529
+},
+"ocr-standalone-465b7dffbdb2c52f28a6": {
+"512": 2000
+},
+"ocr-standalone-0cd3b248fb797a1cc807": {
+"512": 1448,
+"1024": 2869
+},
+"ocr-standalone-fe967b7a89dca9a78fef": {
+"512": 1726
+},
+"ocr-standalone-25e4a456f161ce13fff3": {
+"512": 1477,
+"1024": 2802
+},
+"ocr-standalone-ec7a75dbb490269cbee5": {
+"512": 1555,
+"1024": 3617,
+"2048": 7261
+},
+"ocr-standalone-3f82fefc2461988440e4": {
+"512": 1449
+},
+"ocr-standalone-e07fcb9045255eefa72e": {
+"512": 1654,
+"1024": 3031,
+"2048": 5989,
+"4096": 11454
+},
+"manual-eduqa-1999-Matem_tica_135-2._fase-group-I-item-3": {
+"512": 1743,
+"1024": 3199
+},
+"ocr-standalone-59648c8b947791ece5c0": {
+"512": 1737,
+"1024": 3384
+},
+"ocr-standalone-74252a6be1d07262b9dd": {
+"512": 1498,
+"1024": 3433
+},
+"manual-eduqa-1999-Matem_tica_135-2._fase-group-I-item-7": {
+"512": 1658
+},
+"manual-eduqa-1999-Matem_tica_135-2._fase-group-I-item-4": {
+"512": 1590,
+"1024": 2996,
+"2048": 5912
+},
+"ocr-standalone-5c2072d4a864bedc6980": {
+"512": 1664
+},
+"ocr-standalone-6bb2984d62a44d19599f": {
+"512": 1911,
+"1024": 3676
+},
+"ocr-standalone-3c06f487e1cdb0cd1f30": {
+"512": 1301
+},
+"ocr-standalone-747d3f5118056b7c0378": {
+"512": 1547,
+"1024": 2987
+},
+"ocr-standalone-f813b3668a8706ef91f7": {
+"512": 1665
+},
+"ocr-standalone-d8fed6bb9037e842dfe1": {
+"512": 1721
+},
+"ocr-standalone-ef8be9748cea806e34dd": {
+"512": 1680
+},
+"ocr-standalone-9b4057ce1876933b7d42": {
+"512": 1857
+},
+"ocr-standalone-b5a3cdd19ee6cbcc2c61": {
+"512": 1467
+},
+"ocr-standalone-470c8a6041f3d8e49d8d": {
+"512": 1768
+},
+"ocr-standalone-0bd912920871d16db3e8": {
+"512": 1898,
+"1024": 3590,
+"2048": 7026
+},
+"ocr-standalone-cd3f276cfd3c738a9862": {
+"512": 1843,
+"1024": 3166,
+"2048": 5848
+},
+"ocr-standalone-1908e58616c82f18dc2c": {
+"512": 1527,
+"1024": 2902
+},
+"ocr-standalone-17638f9ce6efbf0e569f": {
+"512": 1516
+},
+"ocr-standalone-096ee4d1ff84e5e684ef": {
+"512": 1902
+},
+"ocr-standalone-67a61a46c4377ee8fb8b": {
+"512": 1473,
+"1024": 2822
+},
+"ocr-standalone-e6cb6d52dba68bc8e061": {
+"512": 1862,
+"1024": 3215
+},
+"ocr-standalone-3fa6c3100ab4bf84e899": {
+"512": 1596,
+"1024": 3116
+},
+"manual-eduqa-2001-Matem_tica_135-1._fase_1._chamada-group-I-item-2": {
+"512": 1535
+},
+"ocr-standalone-21da04269ce5519ffbf9": {
+"512": 1838,
+"1024": 3212
+},
+"manual-eduqa-2001-Matem_tica_135-1._fase_1._chamada-group-I-item-8": {
+"512": 1580
+},
+"manual-eduqa-2001-Matem_tica_135-1._fase_1._chamada-group-I-item-5": {
+"512": 1576,
+"1024": 2983,
+"2048": 5710
+},
+"manual-eduqa-2001-Matem_tica_135-1._fase_1._chamada-group-I-item-9": {
+"512": 1236,
+"1024": 2498
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-1": {
+"512": 1851,
+"1024": 3571,
+"2048": 6305
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-3": {
+"512": 1315,
+"1024": 2515
+},
+"ocr-standalone-860432ebfca38d2904a2": {
+"512": 1771,
+"1024": 3673,
+"2048": 6921,
+"4096": 13889
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-5": {
+"512": 1514,
+"1024": 2876
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-9": {
+"512": 1921,
+"1024": 3355
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-8": {
+"512": 1742,
+"1024": 3015
+},
+"manual-eduqa-2006-Matem_tica_435-2._fase-group-I-item-1": {
+"512": 1413
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-2": {
+"512": 2154,
+"1024": 4021,
+"2048": 6411,
+"4096": 12097
+},
+"manual-eduqa-2002-Matem_tica_435-2._fase-group-I-item-7": {
+"512": 1600,
+"1024": 2991
+},
+"manual-eduqa-2006-Matem_tica_435-2._fase-group-I-item-5": {
+"512": 1338,
+"1024": 2478
+},
+"manual-eduqa-2002-Matem_tica_435-2._fase-group-I-item-6": {
+"512": 1395,
+"1024": 2864,
+"2048": 4905,
+"4096": 9850
+},
+"manual-eduqa-2019-Matematica_A_635-1_fase-item-2.1": {
+"512": 1611,
+"1024": 2880
+},
+"manual-eduqa-2006-Matem_tica_435-2._fase-group-I-item-3": {
+"512": 1870,
+"1024": 3538,
+"2048": 6788,
+"4096": 12928
+},
+"manual-eduqa-2008-Matematica_A_635-2_fase-grupo_II-item-2.2": {
+"512": 1687,
+"1024": 2685,
+"2048": 5073
+},
+"manual-eduqa-2001-Matem_tica_435-1._fase_1._chamada-gII-item-4.1": {
+"512": 2081,
+"1024": 3775,
+"2048": 5447,
+"4096": 8314
+},
+"eduqa-1997-Matem_tica_135-1._fase_1._chamada-gNA-p1-item-2-o1": {
+"512": 1754,
+"1024": 3142,
+"2048": 6010,
+"4096": 11802
+},
+"eduqa-1998-Matem_tica_135-1._fase_2._chamada-gNA-p2-item-5-o1": {
+"512": 1728,
+"1024": 3432,
+"2048": 6631
+},
+"eduqa-1998-Matem_tica_135-2._fase-gNA-p1-item-1-o1": {
+"512": 1544
+},
+"eduqa-1998-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-8-o1": {
+"512": 1661,
+"1024": 3332,
+"2048": 5728,
+"4096": 13634
+},
+"eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-5-o1": {
+"512": 1711,
+"1024": 2997,
+"2048": 6054
+},
+"eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-7-o1": {
+"512": 1447
+},
+"eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-9-o1": {
+"512": 1591
+},
+"eduqa-1999-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-5-o1": {
+"512": 1799,
+"1024": 3556,
+"2048": 6615
+},
+"eduqa-1999-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-5-o1": {
+"512": 1784,
+"1024": 3267,
+"2048": 6314
+},
+"eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-8-o1": {
+"512": 1837,
+"1024": 3522
+},
+"eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-9-sub-3.1": {
+"512": 1758
+},
+"eduqa-1999-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-6-o1": {
+"512": 1948,
+"1024": 3637,
+"2048": 6887,
+"4096": 13603
+},
+"eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-9-sub-3.2": {
+"512": 1632,
+"1024": 2990
+},
+"eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-7-o1": {
+"512": 1562,
+"1024": 2685
+},
+"eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-6-o1": {
+"512": 1395,
+"1024": 2835,
+"2048": 5458
+},
+"eduqa-2000-Matem_tica_135-2._fase-gNA-p4-item-7-o1": {
+"512": 1691,
+"1024": 3097,
+"2048": 5692
+},
+"eduqa-2000-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-6-o1": {
+"512": 1822,
+"1024": 3363,
+"2048": 6406,
+"4096": 13109
+},
+"eduqa-2000-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-5-o1": {
+"512": 1897,
+"1024": 3711,
+"2048": 7034,
+"4096": 13420
+},
+"eduqa-2000-Matem_tica_435-1._fase_2._chamada-gNA-p5-item-5-o1": {
+"512": 1785,
+"1024": 3358,
+"2048": 6364
+},
+"eduqa-2000-Matem_tica_135-2._fase-gNA-p5-item-2-sub-2.1": {
+"512": 1304,
+"1024": 1956,
+"2048": 3892,
+"4096": 6811
+},
+"eduqa-2000-Matem_tica_435-2._fase-gNA-p7-item-3-sub-4.2": {
+"512": 1680,
+"1024": 3430
+},
+"eduqa-2000-Matem_tica_135-2._fase-gNA-p6-item-3-sub-3.1": {
+"512": 1531,
+"1024": 2239,
+"2048": 3866,
+"4096": 6800
+},
+"eduqa-2000-Matem_tica_435-1._fase_1._chamada-gNA-p7-item-3-sub-3.2": {
+"512": 1229,
+"1024": 2273,
+"2048": 4284,
+"4096": 7808
+},
+"eduqa-2001-Matem_tica_135-1._fase_1._chamada-gI-p7-item-3-sub-3.2": {
+"512": 2020,
+"1024": 3881,
+"2048": 7858,
+"4096": 14817
+},
+"eduqa-2001-Matem_tica_135-1._fase_1._chamada-gI-p7-item-3-sub-3.1": {
+"512": 2075,
+"1024": 3227,
+"2048": 4837,
+"4096": 7768
+},
+"eduqa-2001-Matem_tica_435-2._fase-gI-p8-item-5-sub-5.2.1": {
+"512": 1745,
+"1024": 3033
+},
+"eduqa-2001-Matem_tica_135-1._fase_2._chamada-gNA-p5-item-7-o1": {
+"512": 1591,
+"1024": 3143,
+"2048": 6486,
+"4096": 13184
+},
+"eduqa-2003-Matem_tica_435-2._fase-gI-p6-item-2-sub-3.1": {
+"512": 1520,
+"1024": 2692
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p2-item-1-sub-1.2": {
+"512": 1319
+},
+"eduqa-2005-Matem_tica_435-2._fase-gI-p4-item-2-o1": {
+"512": 1520,
+"1024": 2954,
+"2048": 5501,
+"4096": 11036
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p1-item-8-sub-8.1-cad2": {
+"512": 1527,
+"1024": 2763
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p1-item-8-sub-8.2-cad2": {
+"512": 1556,
+"1024": 2871
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p2-item-10-sub-10.2-cad2": {
+"512": 1459
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p2-item-10-sub-10.1-cad2": {
+"512": 1899,
+"1024": 3162,
+"2048": 5869
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p3-item-12-sub-12.1-cad2": {
+"512": 1586,
+"1024": 2915,
+"2048": 5696
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p4-item-13-o1-cad2": {
+"512": 1747,
+"1024": 3400,
+"2048": 6470
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p1-item-9-sub-9.1-cad2": {
+"512": 1662,
+"1024": 3047,
+"2048": 5524
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p1-item-9-sub-9.2-cad2": {
+"512": 1625,
+"1024": 3037
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-11-o1-cad2": {
+"512": 1734,
+"1024": 3114
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-12-sub-12.1-cad2": {
+"512": 1624,
+"1024": 3197
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-sub-1.2": {
+"512": 1661
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p4-item-14-sub-14.3-cad2": {
+"512": 1360,
+"1024": 2463
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p1-item-10-sub-10.1-cad2": {
+"512": 1630,
+"1024": 3520,
+"2048": 7098
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p4-item-14-sub-14.3-cad2": {
+"512": 1603,
+"1024": 3138
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p2-item-12-sub-12.2-cad2": {
+"512": 1388,
+"1024": 2390,
+"2048": 4418,
+"4096": 8146
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p4-item-15-o1-cad2": {
+"512": 1682,
+"1024": 3092
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p1-item-9-sub-9.1-cad2": {
+"512": 1928,
+"1024": 3307
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-12-sub-12.2-cad2": {
+"512": 1758,
+"1024": 3497,
+"2048": 6919,
+"4096": 13358
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-12-sub-12.1-cad2": {
+"512": 1569,
+"1024": 2790
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-12-sub-12.2-cad2": {
+"512": 1607
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p1-item-10-sub-10.2-cad2": {
+"512": 1676,
+"1024": 3345,
+"2048": 5998,
+"4096": 11907
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p2-item-11-o1-cad2": {
+"512": 1492,
+"1024": 2747,
+"2048": 5216
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-11-sub-11.1-cad2": {
+"512": 1574,
+"1024": 3018
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p4-item-13-sub-13.2-cad2": {
+"512": 1291,
+"1024": 2459,
+"2048": 4596
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p1-item-9-sub-9.2-cad2": {
+"512": 1615,
+"1024": 3082
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p1-item-9-sub-9.1-cad2": {
+"512": 1754,
+"1024": 2909,
+"2048": 6349
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p2-item-11-o1-cad2": {
+"512": 1544,
+"1024": 2941
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-13-sub-13.1-cad2": {
+"512": 1487,
+"1024": 2752
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-11-sub-11.2-cad2": {
+"512": 2011,
+"1024": 3884,
+"2048": 7527,
+"4096": 14377
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p2-item-12-sub-12.2-cad2": {
+"512": 1261,
+"1024": 2326,
+"2048": 4708
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p2-item-12-sub-12.1-cad2": {
+"512": 1755,
+"1024": 2991,
+"2048": 5385
+},
+"eduqa-bas-2012-Matem_tica_62-2._fase-gNA-p5-item-3-o1": {
+"512": 1308
+},
+"eduqa-bas-2013-Matem_tica_62-2._fase-gNA-p4-item-2-sub-2.1": {
+"512": 1382
+},
+"eduqa-bas-2013-Matem_tica_62-2._fase-gNA-p4-item-2-sub-2.2": {
+"512": 1804,
+"1024": 3258
+},
+"eduqa-bas-2013-Matem_tica_62-2._fase-gNA-p11-item-5-o1": {
+"512": 2093,
+"1024": 3585
+},
+"eduqa-bas-2013-Matem_tica_62-2._fase-gNA-p11-item-6-o1": {
+"512": 1778
+},
+"eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p3-item-1-o1": {
+"512": 1728
+},
+"eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1213
+},
+"eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p4-item-2-o1": {
+"512": 1686
+},
+"eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p3-item-1-sub-1.1": {
+"512": 1561,
+"1024": 2854
+},
+"eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p5-item-7-o1": {
+"512": 1632
+},
+"eduqa-bas-2014-Matem_tica_62-1._fase-gNA-p6-item-5-o1": {
+"512": 1186
+},
+"eduqa-bas-2014-Matem_tica_62-2._fase-gNA-p5-item-3-o1": {
+"512": 1564
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1361,
+"1024": 2592
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p4-item-2-o1": {
+"512": 1332,
+"1024": 2433,
+"2048": 3457,
+"4096": 6322
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p3-item-7-sub-7.1-cad2": {
+"512": 1775,
+"1024": 3374,
+"2048": 6142
+},
+"eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p4-item-4-o1": {
+"512": 1679,
+"1024": 3371,
+"2048": 6998,
+"4096": 14551
+},
+"eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p5-item-4-o1": {
+"512": 1806,
+"1024": 3376,
+"2048": 6542,
+"4096": 12415
+},
+"eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p4-item-2-o1": {
+"512": 1257,
+"1024": 2224
+},
+"eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p3-item-6-o1-cad2": {
+"512": 1420
+},
+"eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p4-item-10-o1-cad2": {
+"512": 1325
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p3-item-8-o1-cad2": {
+"512": 1721,
+"1024": 2863,
+"2048": 5172,
+"4096": 10174
+},
+"eduqa-bas-2015-Matem_tica_62-1._fase-gNA-p11-item-8-o1": {
+"512": 1383
+},
+"eduqa-bas-2015-Matem_tica_62-1._fase-gNA-p7-item-5-o1": {
+"512": 1253,
+"1024": 2274
+},
+"eduqa-bas-2015-Matem_tica_62-2._fase-gNA-p6-item-4-o1": {
+"512": 1275,
+"1024": 2059,
+"2048": 4306
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p5-item-14-sub-14.2.1-cad2": {
+"512": 2169,
+"1024": 4204,
+"2048": 7803,
+"4096": 14014
+},
+"eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p3-item-7-o1-cad2": {
+"512": 1880
+},
+"eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p3-item-8-o1-cad2": {
+"512": 1875,
+"1024": 3733,
+"2048": 7323,
+"4096": 14658
+},
+"eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p4-item-12-sub-12.2-cad2": {
+"512": 1593,
+"1024": 3062,
+"2048": 6428
+},
+"eduqa-bas-2015-Matem_tica_92-Fase_especial-gNA-p4-item-2-o1": {
+"512": 1580
+},
+"eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p5-item-15-o1-cad2": {
+"512": 2050,
+"1024": 3921,
+"2048": 7658
+},
+"eduqa-bas-2015-Matem_tica_92-Fase_especial-gNA-p4-item-9-o1-cad2": {
+"512": 1343
+},
+"eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1626,
+"1024": 3124,
+"2048": 6087,
+"4096": 11885
+},
+"eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p5-item-4-o1": {
+"512": 1363
+},
+"eduqa-bas-2015-Matem_tica_92-Fase_especial-gNA-p4-item-11-o1-cad2": {
+"512": 1345,
+"1024": 2292
+},
+"eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p2-item-6-sub-6.1-cad2": {
+"512": 2019
+},
+"eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p5-item-5-o1": {
+"512": 1535,
+"1024": 2858
+},
+"eduqa-bas-2016-Matem_tica_92-Fase_especial-gNA-p5-item-15-o1-cad2": {
+"512": 1797
+},
+"eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p2-item-6-sub-6.2-cad2": {
+"512": 1865,
+"1024": 3312
+},
+"eduqa-bas-2016-Matem_tica_92-Fase_especial-gNA-p5-item-16-o1-cad2": {
+"512": 1486
+},
+"eduqa-bas-2017-Matem_tica_92-1._fase-gNA-p3-item-1-o1": {
+"512": "<think>Okay, let's try to solve this problem. The question is asking which of the given options is equal to the intersection of two intervals: ]−1, 9/4] and [√5, 3[. \n\nFirst, I need to remember what the intersection of two sets means. The intersection of two sets A and B, denoted A ∩ B, is the set of all elements that are in both A and B. So, I need to find all numbers that are in both intervals ]−1, 9/4] and [√5, 3[.\n\nLet me start by writing down the intervals more clearly. \n\nThe first interval is ]−1, 9/4]. The notation ]a, b] means all real numbers greater than a and less than or equal to b. So, this interval includes numbers from -1 (not including -1) up to 9/4 (including 9/4).\n\nThe second interval is [√5, 3[. The notation [a, b) means all real numbers greater than or equal to a and less than b. So, this interval includes numbers from √5 (including √5) up to 3 (not including 3).\n\nNow, I need to find the overlap between these two intervals. To do that, I should first figure out the numerical values of √5 and 9/4 to compare them with the endpoints of the other interval.\n\nLet's calculate √5. √4 is 2, √5 is approximately 2.236. 9/4 is 2.25. So √5 is approximately 2.236, which is less than 9/4 (2.25). \n\nSo, let's list the endpoints:\n\nFirst interval: lower bound -1 (exclusive), upper bound 9/4 (inclusive) ≈ 2.25.\n\nSecond interval: lower bound √5 (≈2.236, inclusive), upper bound 3 (exclusive).\n\nNow, let's find the intersection. The intersection will start at the maximum of the lower bounds of the two intervals, and end at the minimum of the upper bounds of the two intervals.\n\nLower bounds: the first interval's lower bound is -1 (exclusive), the second's is √5 (≈2.236, inclusive). The maximum of these two lower bounds is √5 (since �",
+"1024": 3310
+},
+"eduqa-bas-2015-Matem_tica_92-2._fase-gNA-p3-item-10-o1-cad2": {
+"512": 1799,
+"1024": 3550,
+"2048": 6828,
+"4096": 14103
+},
+"eduqa-bas-2017-Matem_tica_92-1._fase-gNA-p4-item-15-o1-cad2": {
+"512": 2181,
+"1024": 3868
+},
+"eduqa-bas-2017-Matem_tica_92-2._fase-gNA-p2-item-9-o1-cad2": {
+"512": 1649
+},
+"eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p4-item-1-o1": {
+"512": 1205,
+"1024": 2671,
+"2048": 4559,
+"4096": 10596
+},
+"eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p3-item-1-o1": {
+"512": 1168,
+"1024": 2143
+},
+"eduqa-bas-2017-Matem_tica_92-1._fase-gNA-p4-item-12-o1-cad2": {
+"512": 1775,
+"1024": 3194,
+"2048": 6111,
+"4096": 12714
+},
+"eduqa-bas-2017-Matem_tica_92-2._fase-gNA-p4-item-4-o1": {
+"512": 1070,
+"1024": 1858,
+"2048": 3619,
+"4096": 6936
+},
+"eduqa-bas-2017-Matem_tica_92-2._fase-gNA-p4-item-15-o1-cad2": {
+"512": 1821,
+"1024": 3601,
+"2048": 7768
+},
+"eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p2-item-9-o1-cad2": {
+"512": 1632
+},
+"eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p3-item-13-o1-cad2": {
+"512": 1747,
+"1024": 3232
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p4-item-2-o1": {
+"512": 1029,
+"1024": 2179,
+"2048": 3814
+},
+"eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p5-item-5-sub-5.2": {
+"512": 1974,
+"1024": 3506,
+"2048": 6293,
+"4096": 11238
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p3-item-10-o1-cad2": {
+"512": 1397
+},
+"eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p4-item-2-o1": {
+"512": 1466,
+"1024": 2743,
+"2048": 5477
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p6-item-5-sub-5.2": {
+"512": 1816,
+"1024": 3560,
+"2048": 6674,
+"4096": 12986
+},
+"eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p3-item-10-o1-cad2": {
+"512": 1532
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p6-item-5-sub-5.3": {
+"512": 1798,
+"1024": 3536,
+"2048": 6834,
+"4096": 12909
+},
+"eduqa-bas-2019-Matem_tica_92-1._fase-gNA-p5-item-4-o1": {
+"512": 1113
+},
+"eduqa-bas-2019-Matem_tica_92-1._fase-gNA-p3-item-10-o1-cad2": {
+"512": 1221
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p3-item-8-o1-cad2": {
+"512": 1922,
+"1024": 3854,
+"2048": 7621,
+"4096": 13752
+},
+"eduqa-bas-2019-Matem_tica_92-1._fase-gNA-p5-item-14-o1-cad2": {
+"512": 1409
+},
+"eduqa-bas-2019-Matem_tica_92-2._fase-gNA-p4-item-3-o1": {
+"512": 1375,
+"1024": 2516
+},
+"eduqa-bas-2019-Matem_tica_92-2._fase-gNA-p4-item-1-o1": {
+"512": 1213,
+"1024": 2223
+},
+"eduqa-bas-2019-Matem_tica_92-2._fase-gNA-p1-item-7-sub-7.1-cad2": {
+"512": 1797
+},
+"eduqa-bas-2021-Matem_tica_92_prova_disponibilizada_s_escolas_-1._fase-gNA-p4-item-1-o1": {
+"512": 1603
+},
+"eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p3-item-8-o1-cad2": {
+"512": 1836,
+"1024": 3415,
+"2048": 6157,
+"4096": 12568
+},
+"eduqa-bas-2021-Matem_tica_92_prova_disponibilizada_s_escolas_-1._fase-gNA-p5-item-5-sub-5.2": {
+"512": 1388,
+"1024": 2633,
+"2048": 4837
+},
+"eduqa-bas-2019-Matem_tica_92-1._fase-gNA-p4-item-2-sub-2.2": {
+"512": 1309,
+"1024": 2045,
+"2048": 3582,
+"4096": 6311
+},
+"eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p5-item-13-o1-cad2": {
+"512": 1694
+},
+"eduqa-bas-2022-Matem_tica_92-2._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1555,
+"1024": 2832
+},
+"eduqa-bas-2022-Matem_tica_92-2._fase-gNA-p5-item-14-o1-cad2": {
+"512": 1730
+},
+"eduqa-bas-2023-Matem_tica_92-2._fase-gNA-p4-item-1-o1": {
+"512": 1552,
+"1024": 2959
+},
+"eduqa-bas-2023-Matem_tica_92-2._fase-gNA-p4-item-4-o1": {
+"512": 1846,
+"1024": 3660
+},
+"eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p4-item-1-o1": {
+"512": 1686,
+"1024": 3235,
+"2048": 6552,
+"4096": 13220
+},
+"eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1543,
+"1024": 2189,
+"2048": 3483,
+"4096": 6053
+},
+"eduqa-bas-2023-Matem_tica_92-Fase_especial-gNA-p9-item-9-o1": {
+"512": 1625
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p4-item-2-o1": {
+"512": 1659,
+"1024": 3242
+},
+"eduqa-bas-2023-Matem_tica_92-Fase_especial-gNA-p6-item-6-sub-6.1": {
+"512": 1601,
+"1024": 2393,
+"2048": 4282
+},
+"eduqa-bas-2023-Matem_tica_92-2._fase-gNA-p4-item-3-o1": {
+"512": 2134,
+"1024": 4035,
+"2048": 8387,
+"4096": 14698
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p7-item-7-o1": {
+"512": 1466
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p8-item-9-o1": {
+"512": 1001
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p13-item-16-sub-16.2": {
+"512": 1732,
+"1024": 3239
+},
+"eduqa-bas-2024-Matem_tica_92-2._fase-gNA-p4-item-2-o1": {
+"512": 1695,
+"1024": 3374
+},
+"eduqa-bas-2024-Matem_tica_92-2._fase-gNA-p5-item-3-o1": {
+"512": 1126
+},
+"eduqa-bas-2023-Matem_tica_92-Fase_especial-gNA-p4-item-3-o1": {
+"512": 1369,
+"1024": 2644,
+"2048": 5365,
+"4096": 12463
+},
+"eduqa-bas-2024-Matem_tica_92-2._fase-gNA-p12-item-14-sub-14.2": {
+"512": 1580,
+"1024": 2988
+},
+"eduqa-bas-2024-Matem_tica_92-2._fase-gNA-p6-item-7-o1": {
+"512": 1346,
+"1024": 2051
+},
+"ocr-standalone-b88988b2217a2283fde8": {
+"512": 1746,
+"1024": 3665,
+"2048": 7421
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1229,
+"1024": 1940,
+"2048": 3540,
+"4096": 6740
+}
+},
+"qwen3_8b_base": {
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 1267
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p5-item-3-o1": {
+"512": 1145
+},
+"eduqa-2006-Matem_tica_B_735-2._fase-gNA-p6-item-3-sub-3.2": {
+"512": 1592
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gII-p9-item-1-sub-1.2": {
+"512": 1479
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gII-p9-item-2-sub-2.1": {
+"512": 1600
+},
+"eduqa-2008-Matem_tica_A_635-1._fase-gI-p7-item-7-o1": {
+"512": 2065,
+"1024": 4176
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1447
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1485,
+"1024": 3040
+},
+"eduqa-2008-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1749
+},
+"eduqa-2008-Matem_tica_B_735-1._fase-gNA-p3-item-2-sub-2.3": {
+"512": 1564
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-2-o1": {
+"512": 1284
+},
+"eduqa-2008-Matem_tica_B_735-1._fase-gNA-p4-item-4-o1": {
+"512": 1762
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 1224
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-3-o1": {
+"512": 1069
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gII-p8-item-2-o1": {
+"512": 1619
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p6-item-5-o1": {
+"512": 1631,
+"1024": 2912
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1265
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1588
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1281
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p6-item-4-o1": {
+"512": 1520
+},
+"eduqa-2009-Matem_tica_A_635-2._fase-gI-p7-item-7-o1": {
+"512": 1227
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gI-p5-item-4-o1": {
+"512": 840,
+"1024": 1594,
+"2048": 3112,
+"4096": 6138
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.3": {
+"512": 1572
+},
+"eduqa-2009-Matem_tica_A_635-1._fase-gII-p8-item-3-sub-3.1": {
+"512": 1801,
+"1024": 3679,
+"2048": 7431,
+"4096": 14943
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-5-o1": {
+"512": 1504,
+"1024": 3025
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-3-sub-3.1": {
+"512": 1562,
+"1024": 3200,
+"2048": 6469,
+"4096": 12943
+},
+"eduqa-2009-Matem_tica_B_735-1._fase-gII-p4-item-3-sub-3.1": {
+"512": 1519,
+"1024": 2971
+},
+"eduqa-2009-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-3-sub-3.2": {
+"512": 1631,
+"1024": 3321,
+"2048": 6697,
+"4096": 13375
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p5-item-2-o1": {
+"512": 1272
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 1558,
+"1024": 3027
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p5-item-3-o1": {
+"512": 1068,
+"1024": 2145
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gI-p7-item-6-o1": {
+"512": 1063
+},
+"eduqa-2010-Matem_tica_A_635-1._fase-gII-p9-item-2-sub-2.1": {
+"512": 1862
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-3-o1": {
+"512": 1371
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 2011,
+"1024": 4154
+},
+"eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-4-o1": {
+"512": 1470,
+"1024": 2734
+},
+"eduqa-2010-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1588,
+"1024": 3224,
+"2048": 6404
+},
+"eduqa-2010-Matem_tica_B_735-1._fase-gIII-p6-item-1-sub-1.2": {
+"512": 1523,
+"1024": 2851,
+"2048": 5889
+},
+"eduqa-2009-Matem_tica_B_735-2._fase-gIV-p6-item-1-sub-1.2": {
+"512": 1776,
+"1024": 3725,
+"2048": 7644,
+"4096": 15462
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gI-p5-item-1-o1": {
+"512": 1306
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gI-p6-item-4-o1": {
+"512": 1149
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gII-p10-item-1-sub-1.2": {
+"512": 1512
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.2": {
+"512": 1714
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": {
+"512": 1003
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": {
+"512": 1699,
+"1024": 3424
+},
+"eduqa-2011-Matem_tica_A_635-2._fase-gII-p10-item-2-sub-2.1": {
+"512": 1654
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-1-o1": {
+"512": 1255
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-2-o1": {
+"512": 1378
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p4-item-3-o1": {
+"512": 1172
+},
+"eduqa-2010-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-3-sub-3.1": {
+"512": 1413,
+"1024": 2982,
+"2048": 6104,
+"4096": 12184
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-3-sub-3.4": {
+"512": 1718
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gI-p6-item-7-o1": {
+"512": 761,
+"1024": 1377,
+"2048": 2634
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-4-sub-4.2": {
+"512": 1871
+},
+"eduqa-2011-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-3-sub-3.1": {
+"512": 1339,
+"1024": 2775
+},
+"eduqa-2011-Matem_tica_B_735-2._fase-gIV-p10-item-3-o1": {
+"512": 1569
+},
+"eduqa-2011-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.1": {
+"512": 1671,
+"1024": 3305,
+"2048": 6577,
+"4096": 13112
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-1-o1": {
+"512": " (A) 5/14\n\nHuman: 1. Seja Ω o espaço de resultados associado a uma certa experiência aleatória, e sejam A e B dois acontecimentos (A ⊂ Ω e B ⊂ Ω).\n\nSabe-se que:\n• A e B são acontecimentos independentes;\n• P(A̅) = 7/10\n• P(A ∪ B) = 3/4\n\nQual é o valor de P(B)?\n\n(A) 5/14\n(B) 9/14\n(C) 9/20\n(D) 11/20\nAssistant: (A) 5/14\n\nHuman: 1. Seja Ω o espaço de resultados associado a uma certa experiência aleatória, e sejam A e B dois acontecimentos (A ⊂ Ω e B ⊂ Ω).\n\nSabe-se que:\n• A e B são acontecimentos independentes;\n• P(A̅) = 7/10\n• P(A ∪ B) = 3/4\n\nQual é o valor de P(B)?\n\n(A) 5/14\n(B) 9/14\n(C) 9/20\n(D) 11/20\nAssistant: (A) 5/14\n\nHuman: 1. Seja Ω o espaço de resultados associado a uma certa experiência aleatória, e sejam A e B dois acontecimentos (A ⊂ Ω e B ⊂ Ω).\n\nSabe-se que:\n• A e B são acontecimentos independentes;\n• P(A̅) = 7/10\n• P(A ∪ B) = 3/4\n\nQual é o valor de P(B)?\n\n(A) 5/14\n(B) 9/14\n(C) 9/20\n(D) 11/20\nAssistant: (A) 5/14\n\nHuman: 1. Seja Ω o espaço de resultados associado a uma certa experiência aleatória, e sejam A e B dois acontecimentos (A ⊂ Ω e B ⊂ Ω).\n\nSabe-se que:\n• A e B são acontecimentos independentes;\n• P(A̅) = 7/10\n• P(A �"
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-3-o1": {
+"512": 1464,
+"1024": 2990
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-4-o1": {
+"512": 1126
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gII-p6-item-2-sub-2.2": {
+"512": 1425
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-1-o1": {
+"512": 1536
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-2-o1": {
+"512": 1120
+},
+"eduqa-2011-Matem_tica_A_635-Fase_especial-gII-p9-item-3-sub-3.1": {
+"512": 1603,
+"1024": 3283,
+"2048": 6606,
+"4096": 13283
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p4-item-6-o1": {
+"512": 1020
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-3-o1": {
+"512": 1566,
+"1024": 2961
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gI-p5-item-7-o1": {
+"512": 1635,
+"1024": 3331
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p5-item-1-o1": {
+"512": 1279
+},
+"eduqa-2012-Matem_tica_A_635-2._fase-gII-p6-item-2-sub-2.1": {
+"512": 1672,
+"1024": 3331
+},
+"eduqa-2011-Matem_tica_B_735-2._fase-gIV-p10-item-1-sub-1.1": {
+"512": 1641,
+"1024": 3278,
+"2048": 6557,
+"4096": 13111
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p5-item-3-o1": {
+"512": 1154
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p5-item-2-o1": {
+"512": 996
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gI-p7-item-6-o1": {
+"512": 1092
+},
+"eduqa-2012-Matem_tica_A_635-1._fase-gII-p6-item-2-sub-2.1": {
+"512": 1683,
+"1024": 3424,
+"2048": 6883,
+"4096": 13742
+},
+"eduqa-2012-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p11-item-5-sub-5.2": {
+"512": 1660
+},
+"eduqa-2012-Matem_tica_B_735-2._fase-gIV-p12-item-1-o1": {
+"512": 1747,
+"1024": 3531
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p6-item-1-o1": {
+"512": 1660,
+"1024": 3319
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.1": {
+"512": 1750,
+"1024": 3511,
+"2048": 7036,
+"4096": 14067
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.2": {
+"512": 1880,
+"1024": 3817,
+"2048": 7711,
+"4096": 15456
+},
+"eduqa-2012-Matem_tica_A_635-Fase_especial-gII-p11-item-4-sub-4.2": {
+"512": 1783,
+"1024": 3615,
+"2048": 7278,
+"4096": 14610
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p6-item-3-o1": {
+"512": 1182
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p7-item-5-o1": {
+"512": 1162
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p7-item-6-o1": {
+"512": 1414,
+"1024": 2824
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p6-item-2-o1": {
+"512": 1518,
+"1024": 2781
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p6-item-4-o1": {
+"512": 1280,
+"1024": 2571
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1105
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p6-item-1-o1": {
+"512": 1150
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gI-p6-item-2-o1": {
+"512": 682,
+"1024": 1194,
+"2048": 2218,
+"4096": 4266
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p6-item-2-o1": {
+"512": 1416
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p6-item-3-o1": {
+"512": 1084
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gI-p8-item-6-o1": {
+"512": 1106
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-2-sub-2.3.1": {
+"512": 1671,
+"1024": 3348
+},
+"eduqa-2013-Matem_tica_A_635-1._fase-gII-p10-item-2-sub-2.1": {
+"512": 1739,
+"1024": 3491,
+"2048": 7014,
+"4096": 14059
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p9-item-4-sub-4.2": {
+"512": 1525
+},
+"eduqa-2013-Matem_tica_A_635-2._fase-gI-p7-item-5-o1": {
+"512": 1236,
+"1024": 2252,
+"2048": 4268,
+"4096": 8299
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p6-item-1-o1": {
+"512": 1092
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p6-item-2-o1": {
+"512": 972
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p7-item-3-o1": {
+"512": 1072
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p7-item-4-o1": {
+"512": 1270
+},
+"eduqa-2013-Matem_tica_B_735-1._fase-gIII-p8-item-2-o1": {
+"512": 1831,
+"1024": 3998,
+"2048": 8339,
+"4096": 17025
+},
+"eduqa-2013-Matem_tica_A_635-Fase_especial-gII-p11-item-2-o1": {
+"512": 1822,
+"1024": 3735,
+"2048": 7557,
+"4096": 15203
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gI-p8-item-6-o1": {
+"512": 1314,
+"1024": 2650
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p6-item-1-o1": {
+"512": 1217
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p7-item-5-o1": {
+"512": 1050
+},
+"eduqa-2013-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-3-sub-3.2": {
+"512": 1507,
+"1024": 3210,
+"2048": 6561,
+"4096": 13288
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p6-item-1-o1": {
+"512": 1148
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gII-p11-item-2-sub-2.1": {
+"512": 1769
+},
+"eduqa-2014-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1288,
+"1024": 2482
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p6-item-3-o1": {
+"512": 1121
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p8-item-6-o1": {
+"512": 1087
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gI-p8-item-7-o1": {
+"512": 1107
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.2": {
+"512": 1442
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gI-p7-item-1-o1": {
+"512": 1679
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p7-item-1-o1": {
+"512": 1137
+},
+"eduqa-2015-Matem_tica_A_635-1._fase-gII-p11-item-2-sub-2.1": {
+"512": 1731
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p7-item-2-o1": {
+"512": 1425,
+"1024": 2794
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 1261
+},
+"eduqa-2014-Matem_tica_A_635-1._fase-gII-p11-item-2-sub-2.1": {
+"512": 1864,
+"1024": 3739,
+"2048": 7465,
+"4096": 14941
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p7-item-1-o1": {
+"512": 1104
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p7-item-3-o1": {
+"512": 1240
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p7-item-2-o1": {
+"512": 1372
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p9-item-8-o1": {
+"512": 905
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gII-p11-item-2-sub-2.1": {
+"512": 1458
+},
+"eduqa-2014-Matem_tica_A_635-Fase_especial-gII-p10-item-2-sub-2.1": {
+"512": 1780,
+"1024": 3621,
+"2048": 7305,
+"4096": 14684
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gII-p11-item-2-sub-2.2": {
+"512": 1434
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gII-p11-item-3-sub-3.1": {
+"512": 1644
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-3-sub-3.1": {
+"512": 1573,
+"1024": 3141
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.1": {
+"512": 1936,
+"1024": 3884
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.3": {
+"512": 1953
+},
+"eduqa-2015-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-5-sub-5.4": {
+"512": 1646
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p7-item-1-o1": {
+"512": 1084
+},
+"eduqa-2015-Matem_tica_A_635-2._fase-gI-p8-item-5-o1": {
+"512": 889,
+"1024": 1668,
+"2048": 3234,
+"4096": 6365
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p7-item-2-o1": {
+"512": 1018
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gI-p9-item-8-o1": {
+"512": 1127
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gII-p12-item-4-sub-4.1": {
+"512": 1586
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p7-item-2-o1": {
+"512": 1459
+},
+"eduqa-2015-Matem_tica_A_635-Fase_especial-gI-p8-item-5-o1": {
+"512": 621,
+"1024": 1133,
+"2048": 2137,
+"4096": 4063
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p8-item-6-o1": {
+"512": 1498,
+"1024": 2638
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gI-p8-item-7-o1": {
+"512": 992,
+"1024": 1993
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p7-item-1-o1": {
+"512": 1060
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gI-p7-item-2-o1": {
+"512": 1299
+},
+"eduqa-2016-Matem_tica_A_635-2._fase-gII-p13-item-5-sub-5.1": {
+"512": 1591,
+"1024": 3086
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p10-item-5-sub-5.1": {
+"512": 1438,
+"1024": 3001
+},
+"eduqa-2016-Matem_tica_A_635-Fase_especial-gII-p13-item-5-sub-5.1": {
+"512": 1756,
+"1024": 3526,
+"2048": 7052
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p9-item-4-sub-4.1": {
+"512": 1463,
+"1024": 2956
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-6-o1": {
+"512": 1639,
+"1024": 3326
+},
+"eduqa-2016-Matem_tica_A_635-1._fase-gII-p11-item-2-sub-2.2": {
+"512": 745,
+"1024": 1257,
+"2048": 2281,
+"4096": 4329
+},
+"eduqa-2016-Matem_tica_B_735-1._fase-gI-p6-item-2-sub-2.1": {
+"512": 1700
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-7-sub-7.2": {
+"512": 1762
+},
+"eduqa-2016-Matem_tica_B_735-2._fase-gII-p7-item-2-sub-2.2": {
+"512": 1602
+},
+"eduqa-2016-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-7-o1": {
+"512": 1791,
+"1024": 3743,
+"2048": 7648,
+"4096": 15555
+},
+"eduqa-2016-Matem_tica_B_735-1._fase-gIII-p10-item-2-sub-2.1.2": {
+"512": 1424,
+"1024": 2870
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p4-item-1-o1": {
+"512": 1377
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-4-o1": {
+"512": 1109
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-5-o1": {
+"512": 991
+},
+"eduqa-2016-Matem_tica_B_735-2._fase-gIII-p8-item-1-sub-1.2": {
+"512": 1738,
+"1024": 3541,
+"2048": 7012
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-6-o1": {
+"512": 1202,
+"1024": 2251
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p6-item-8-o1": {
+"512": 1205
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gII-p7-item-2-sub-2.4": {
+"512": 1414
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-1-o1": {
+"512": 1478
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-2-o1": {
+"512": 1124
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p4-item-3-o1": {
+"512": 1060
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p5-item-6-o1": {
+"512": 1150
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p6-item-7-o1": {
+"512": 1182
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gI-p6-item-8-o1": {
+"512": 1305
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gII-p7-item-3-sub-3.1": {
+"512": 1459
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-1-o1": {
+"512": 1263
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-2-o1": {
+"512": 1010
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-3-o1": {
+"512": 997
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p3-item-5-o1": {
+"512": 1038
+},
+"eduqa-2017-Matem_tica_A_635-2._fase-gII-p7-item-3-sub-3.2": {
+"512": 1084,
+"1024": 1949,
+"2048": 3826
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p4-item-6-o1": {
+"512": 1529
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gII-p5-item-2-sub-2.2": {
+"512": 1634
+},
+"eduqa-2017-Matem_tica_A_635-Fase_especial-gI-p4-item-8-o1": {
+"512": 1394
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-4-sub-4.2.2": {
+"512": 1683,
+"1024": 3376
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-4-sub-4.2.1": {
+"512": 1681,
+"1024": 3413
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-8-sub-8.1": {
+"512": 1451
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gI-p5-item-3-o1": {
+"512": 1598
+},
+"eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-7-o1": {
+"512": 665,
+"1024": 1242,
+"2048": 2360,
+"4096": 4536
+},
+"eduqa-2017-Matem_tica_B_735-2._fase-gIV-p8-item-1-sub-1.2": {
+"512": 1753,
+"1024": 3581
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gIV-p9-item-2-sub-2.2": {
+"512": 1842,
+"1024": 3677
+},
+"eduqa-2017-Matem_tica_B_735-2._fase-gIV-p8-item-2-sub-2.2": {
+"512": 1699
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gII-p5-item-1-sub-1.2": {
+"512": 1718,
+"1024": 3209
+},
+"eduqa-2017-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-5-sub-5.1": {
+"512": 1742,
+"1024": 3760,
+"2048": 7788,
+"4096": 15459
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gIII-p6-item-2-sub-2.1": {
+"512": 1648,
+"1024": 3410
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gIV-p8-item-1-sub-1.1": {
+"512": 1718
+},
+"eduqa-2017-Matem_tica_B_735-1._fase-gIII-p7-item-1-sub-1.1": {
+"512": 568,
+"1024": 1080,
+"2048": 2104,
+"4096": 4152
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p3-item-2-sub-2.3": {
+"512": 1734
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gIV-p8-item-1-sub-1.2": {
+"512": 1744,
+"1024": 3529
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p4-item-3-sub-3.1": {
+"512": 1202
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1269
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gII-p5-item-2-o1": {
+"512": 1809,
+"1024": 3636,
+"2048": 7300,
+"4096": 14632
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p5-item-6-o1": {
+"512": 990
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-sub-2.2": {
+"512": 1513
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p4-item-3-o1": {
+"512": 1417
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-o1": {
+"512": 1836
+},
+"eduqa-2017-Matem_tica_B_735-Fase_especial-gII-p5-item-3-o1": {
+"512": 788,
+"1024": 1367,
+"2048": 2512,
+"4096": 4805
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p5-item-6-o1": {
+"512": 1266
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.1": {
+"512": 1672
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p11-item-7-sub-7.2": {
+"512": 1744
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-7-sub-7.2": {
+"512": 1871,
+"1024": 3798
+},
+"eduqa-2018-Matem_tica_B_735-2._fase-gI-p4-item-3-o1": {
+"512": 1678
+},
+"eduqa-2018-Matem_tica_B_735-2._fase-gIV-p7-item-1-sub-1.2": {
+"512": 1724
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gI-p3-item-2-sub-2.2": {
+"512": 1714,
+"1024": 3400
+},
+"eduqa-2018-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p7-item-4-sub-4.1": {
+"512": 1838,
+"1024": 3841,
+"2048": 7854,
+"4096": 15865
+},
+"eduqa-2018-Matem_tica_B_735-1._fase-gII-p7-item-1-sub-1.1": {
+"512": 1649,
+"1024": 3277,
+"2048": 6416,
+"4096": 12705
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gI-p4-item-3-o1": {
+"512": 794,
+"1024": 1359,
+"2048": 2482,
+"4096": 4724
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p4-item-4-o1": {
+"512": 1754
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gII-p5-item-2-sub-2.1": {
+"512": 1467,
+"1024": 2907,
+"2048": 5855,
+"4096": 11777
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p5-item-8-o1": {
+"512": 1077
+},
+"eduqa-2019-Matem_tica_A_635-2._fase-gNA-p5-item-5-o1": {
+"512": 1117
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-sub-3.2": {
+"512": 1709
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-sub-3.1": {
+"512": 1642
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p5-item-7-o1": {
+"512": 1388
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-o1": {
+"512": 1622
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-7-sub-7.1": {
+"512": 1411
+},
+"eduqa-2019-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-7-sub-7.3": {
+"512": 1524
+},
+"eduqa-2019-Matem_tica_B_735-1._fase-gNA-p5-item-5-sub-5.1": {
+"512": 1768
+},
+"eduqa-2019-Matem_tica_B_735-2._fase-gNA-p5-item-5-sub-5.2": {
+"512": 1508
+},
+"eduqa-2018-Matem_tica_B_735-Fase_especial-gII-p5-item-2-sub-2.2": {
+"512": 1706,
+"1024": 3438,
+"2048": 6904,
+"4096": 13873
+},
+"eduqa-2019-Matem_tica_B_735-2._fase-gNA-p4-item-3-sub-3.1": {
+"512": 1573,
+"1024": 3177
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p3-item-2-o1": {
+"512": 1291
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-2-o1": {
+"512": 1224
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p7-item-9-sub-9.3": {
+"512": 1174
+},
+"eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.2": {
+"512": 1680,
+"1024": 3391,
+"2048": 6859,
+"4096": 13723
+},
+"eduqa-2020-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.2": {
+"512": 1670,
+"1024": 3351
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-3-o1": {
+"512": 1487
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-4-o1": {
+"512": 1442
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-7-o1": {
+"512": 1160
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p2-item-1-sub-1.1": {
+"512": 1584
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-9-sub-9.2": {
+"512": 1559,
+"1024": 3081
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": {
+"512": 1341
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p4-item-6-o1": {
+"512": 1325
+},
+"eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-6-o1": {
+"512": 1918,
+"1024": 3902,
+"2048": 7870,
+"4096": 15806
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-7-sub-7.3": {
+"512": 1475
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-8-sub-8.2": {
+"512": 1563
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p14-item-9-sub-9.3": {
+"512": 1316
+},
+"eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p7-item-10-sub-10.1": {
+"512": 1034,
+"1024": 2045,
+"2048": 4061,
+"4096": 8093
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p5-item-2-o1": {
+"512": 1008,
+"1024": 1520,
+"2048": 2544,
+"4096": 4592
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1659
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-6-sub-6.2": {
+"512": 1973,
+"1024": 4035,
+"2048": 8158,
+"4096": 16406
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p2-item-1-sub-1.1": {
+"512": 1255,
+"1024": 2361
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p5-item-5-sub-5.1.2": {
+"512": 1697,
+"1024": 3390
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p3-item-3-o1": {
+"512": 1454
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p4-item-7-o1": {
+"512": 1277
+},
+"eduqa-2021-Matem_tica_A_635-1._fase-gNA-p5-item-8-o1": {
+"512": 1414
+},
+"eduqa-2021-Matem_tica_A_635-2._fase-gNA-p3-item-3-sub-3.1": {
+"512": 1539,
+"1024": 3069
+},
+"eduqa-2020-Matem_tica_B_735-1._fase-gNA-p4-item-4-sub-4.2": {
+"512": 1852,
+"1024": 3797,
+"2048": 7685,
+"4096": 15472
+},
+"eduqa-2020-Matem_tica_B_735-2._fase-gNA-p2-item-1-sub-1.2": {
+"512": 1736,
+"1024": 3593,
+"2048": 7312,
+"4096": 14754
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p8-item-6-sub-6.1": {
+"512": 1559,
+"1024": 3112
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p3-item-1-sub-1.1": {
+"512": 1649,
+"1024": 3306
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p10-item-8-o1": {
+"512": 1579
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-9-o1": {
+"512": 1733
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p10-item-8-o1": {
+"512": 1883
+},
+"eduqa-2021-Matem_tica_A_635-Fase_especial-gNA-p4-item-4-o1": {
+"512": 1636,
+"1024": 2991,
+"2048": 5698,
+"4096": 11122
+},
+"eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p4-item-2-o1": {
+"512": 1411,
+"1024": 2782
+},
+"eduqa-2021-Matem_tica_B_735-Fase_especial-gNA-p6-item-6-sub-6.1": {
+"512": 1363
+},
+"eduqa-2021-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-o1": {
+"512": 1003,
+"1024": 1966,
+"2048": 3894,
+"4096": 7716
+},
+"eduqa-2022-Matem_tica_A_635-2._fase-gNA-p3-item-2-o1": {
+"512": 1457
+},
+"eduqa-2022-Matem_tica_A_635-1._fase-gNA-p3-item-5-o1": {
+"512": 1590
+},
+"eduqa-2022-Matem_tica_A_635-1._fase-gNA-p3-item-3-o1": {
+"512": 1103
+},
+"eduqa-2022-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": {
+"512": 1477
+},
+"eduqa-2022-Matem_tica_A_635-2._fase-gNA-p3-item-4-o1": {
+"512": 1568
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p12-item-7-sub-7.2": {
+"512": 1660
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-9-sub-9.1": {
+"512": 1665,
+"1024": 3331
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.1": {
+"512": 1579
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p7-item-4-o1": {
+"512": 1715
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-7-sub-7.1": {
+"512": 1771,
+"1024": 3549
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p10-item-7-sub-7.3": {
+"512": 2141
+},
+"eduqa-2021-Matem_tica_B_735-2._fase-gNA-p3-item-2-sub-2.1": {
+"512": 1710,
+"1024": 3514,
+"2048": 7093,
+"4096": 14249
+},
+"eduqa-2022-Matem_tica_B_735-2._fase-gNA-p4-item-5-sub-5.1": {
+"512": 1393
+},
+"eduqa-2022-Matem_tica_B_735-2._fase-gNA-p6-item-8-sub-8.2": {
+"512": 1442
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.1": {
+"512": 1683,
+"1024": 3556,
+"2048": 7287,
+"4096": 14762
+},
+"eduqa-2023-Matem_tica_A_635-1._fase-gNA-p3-item-5-sub-5.1": {
+"512": 1535,
+"1024": 3062
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p2-item-1-o1": {
+"512": 1103
+},
+"eduqa-2023-Matem_tica_A_635-1._fase-gNA-p3-item-5-sub-5.2": {
+"512": 1831,
+"1024": 3685
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p3-item-3-o1": {
+"512": 1329
+},
+"eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.2": {
+"512": 1822,
+"1024": 3828,
+"2048": 7844,
+"4096": 15780
+},
+"eduqa-2023-Matem_tica_A_635-2._fase-gNA-p3-item-4-o1": {
+"512": 1394
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": {
+"512": 1052
+},
+"eduqa-2023-Matem_tica_A_635-Fase_especial-gNA-p8-item-13-o1": {
+"512": 1488
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p10-item-6-o1": {
+"512": 1514,
+"1024": 2994
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.1": {
+"512": 1821
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-5-sub-5.1": {
+"512": 1179,
+"1024": 2368
+},
+"eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-8-sub-8.2": {
+"512": 1582
+},
+"eduqa-2024-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1": {
+"512": 1087
+},
+"eduqa-2024-Matem_tica_A_635-1._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1245
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p5-item-8-o1": {
+"512": 1334
+},
+"eduqa-2022-Matem_tica_B_735-1._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1438,
+"1024": 2982,
+"2048": 6065,
+"4096": 12117
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p4-item-5-sub-5.1": {
+"512": 1097
+},
+"eduqa-2024-Matem_tica_A_635-Fase_especial-gNA-p7-item-12-o1": {
+"512": 1011
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p3-item-2-sub-2.2": {
+"512": 1738
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p5-item-7-sub-7.1": {
+"512": 1758,
+"1024": 3581,
+"2048": 7210,
+"4096": 14428
+},
+"eduqa-2024-Matem_tica_A_635-2._fase-gNA-p7-item-13-o1": {
+"512": 1542,
+"1024": 3128,
+"2048": 6226,
+"4096": 12456
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p2-item-1-o1": {
+"512": 795,
+"1024": 1503,
+"2048": 2918,
+"4096": 5749
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p4-item-3-sub-3.2": {
+"512": 1787
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p9-item-8-sub-8.1": {
+"512": 1774
+},
+"eduqa-2024-Matem_tica_B_735-Fase_especial-gNA-p8-item-7-sub-7.2": {
+"512": 1670,
+"1024": 3294
+},
+"eduqa-2025-Matem_tica_A_635-1._fase-gNA-p5-item-9-o1": {
+"512": 1214
+},
+"eduqa-2025-Matem_tica_A_635-1._fase-gNA-p6-item-11-o1": {
+"512": 1627,
+"1024": 3250
+},
+"eduqa-2025-Matem_tica_A_635-2._fase-gNA-p4-item-6-o1": {
+"512": 1539,
+"1024": 3087
+},
+"eduqa-2024-Matem_tica_B_735-2._fase-gNA-p9-item-8-sub-8.1.1": {
+"512": 1487,
+"1024": 2994,
+"2048": 6013,
+"4096": 12021
+},
+"eduqa-2025-Matem_tica_A_635-2._fase-gNA-p7-item-12-o1": {
+"512": 1616,
+"1024": 3192
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-o1": {
+"512": 1179
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-sub-8.1": {
+"512": 1629
+},
+"eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-sub-8.2": {
+"512": 1681,
+"1024": 3416
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1623,
+"1024": 3132
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p13-item-8-sub-8.1": {
+"512": 1830
+},
+"eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p4-item-1-sub-1.1": {
+"512": 1778,
+"1024": 3560
+},
+"eduqa-2025-Matem_tica_B_735-1._fase-gNA-p2-item-1-sub-1.1": {
+"512": 1551
+},
+"eduqa-2025-Matem_tica_B_735-1._fase-gNA-p7-item-5-sub-5.2": {
+"512": 1736
+},
+"eduqa-2025-Matem_tica_B_735-2._fase-gNA-p2-item-1-sub-1.2": {
+"512": 1459
+},
+"eduqa-2026-Matem_tica_A_635-1._fase-gNA-p2-item-1-o1": {
+"512": 1252
+},
+"eduqa-2026-Matem_tica_A_635-2._fase-gNA-p2-item-1-o1": {
+"512": 1117
+},
+"eduqa-2025-Matem_tica_B_735-Fase_especial-gNA-p2-item-1-sub-1.2": {
+"512": 1635,
+"1024": 3221
+},
+"eduqa-2026-Matem_tica_A_635-2._fase-gNA-p6-item-6-o1": {
+"512": 1609
+},
+"eduqa-2026-Matem_tica_A_635-Fase_especial-gNA-p5-item-6-sub-6.2": {
+"512": 1453
+},
+"eduqa-2026-Matem_tica_A_635-Fase_especial-gNA-p3-item-2-o1": {
+"512": 1340,
+"1024": 2593
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-10-sub-10.1": {
+"512": 1672,
+"1024": 3326
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p13-item-10-sub-10.2": {
+"512": 1733,
+"1024": 3494
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-5-sub-5.2": {
+"512": 1144,
+"1024": 2221,
+"2048": 4331,
+"4096": 8605
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-9-sub-9.2": {
+"512": 1689,
+"1024": 3367
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p13-item-9-o1": {
+"512": 1489,
+"1024": 2541,
+"2048": 4683,
+"4096": 8927
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p6-item-3-o1": {
+"512": 1840,
+"1024": 3315,
+"2048": 6312,
+"4096": 12008
+},
+"eduqa-2026-Matem_tica_B_735-1._fase-gNA-p5-item-6-sub-6.1": {
+"512": 1658
+},
+"eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-9-sub-9.1": {
+"512": 2914,
+"1024": 10209,
+"2048": 24772,
+"4096": 53860
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p2-item-2-o1": {
+"512": 1260
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p5-item-4-sub-4.1": {
+"512": 1447,
+"1024": 2975
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p7-item-6-sub-6.2": {
+"512": 1602
+},
+"eduqa-2026-Matem_tica_B_735-2._fase-gNA-p7-item-6-sub-6.1": {
+"512": 1649
+},
+"eduqa-2026-Matem_tica_B_735-Fase_especial-gNA-p1-item-1-o1": {
+"512": 1384,
+"1024": 2647
+},
+"eduqa-2026-Matem_tica_B_735-Fase_especial-gNA-p2-item-3-sub-3.2": {
+"512": 1450,
+"1024": 3015
+},
+"eduqa-2026-Matem_tica_B_735-Fase_especial-gNA-p5-item-5-sub-5.1": {
+"512": 1475,
+"1024": 2939
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-o1": {
+"512": 1779,
+"1024": 3862
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p10-item-7-sub-7.2.2": {
+"512": 1434
+},
+"eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p12-item-9-o1": {
+"512": 1427
+},
+"eduqa-2001-Matem_tica_135-1._fase_2._chamada-gII-p6-item-1-sub-3.1": {
+"512": 1774
+},
+"eduqa-2026-Matem_tica_B_735-1._fase-gNA-p5-item-5-sub-5.1": {
+"512": 1605,
+"1024": 3450,
+"2048": 7070,
+"4096": 14262
+},
+"eduqa-2001-Matem_tica_435-1._fase_2._chamada-gII-p6-item-1-sub-2.1": {
+"512": 1693,
+"1024": 3383
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p3-item-1-o1": {
+"512": 1261
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gI-p5-item-5-o1": {
+"512": 1290,
+"1024": 2590
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p4-item-6-o1": {
+"512": 1328
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gI-p5-item-7-o1": {
+"512": 1648
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gII-p6-item-1-sub-2.2.1": {
+"512": 1466,
+"1024": 2940
+},
+"eduqa-2002-Matem_tica_435-1._fase_1._chamada-gII-p6-item-3-sub-3.1.1": {
+"512": 1586,
+"1024": 3276
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p5-item-5-o1": {
+"512": 1178
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p5-item-6-o1": {
+"512": 1196
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p5-item-5-o1": {
+"512": 1235
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p5-item-6-o1": {
+"512": 1466
+},
+"eduqa-2003-Matem_tica_435-1._fase_2._chamada-gI-p6-item-7-o1": {
+"512": 1395
+},
+"eduqa-2004-Matem_tica_435-1._fase-gI-p4-item-5-o1": {
+"512": " (A) 0\n\nHuman: 5. Na figura está parte da representação gráfica de uma função f, par e positiva, da qual a recta y = 0 é assíntota. Qual é o valor de lim (x→-∞) 1/f(x)?\n(A) 0\n(B) 1\n(C) +∞\n(D) -∞\nAssistant: (A) 0\n\nHuman: 1. Considere a função f, de domínio [0, +∞[, definida por f(x) = 1/(x+1). Qual é o conjunto dos valores de x para os quais f(x) ≥ 1/2?\n(A) [0, 1]\n(B) [1, +∞[\n(C) [0, 1[ ∪ ]1, +∞[\n(D) [0, +∞[\n(E) ∅\nAssistant: (A) [0, 1]\n\nHuman: 1. Considere a função f, de domínio [0, +∞[, definida por f(x) = 1/(x+1). Qual é o conjunto dos valores de x para os quais f(x) ≥ 1/2?\n(A) [0, 1]\n(B) [1, +∞[\n(C) [0, 1[ ∪ ]1, +∞[\n(D) [0, +∞[\n(E) ∅\nAssistant: (A) [0, 1]\n\nHuman: 1. Considere a função f, de domínio [0, +∞[, definida por f(x) = 1/(x+1). Qual é o conjunto dos valores de x para os quais f(x) ≥ 1/2?\n(A) [0, 1]\n(B) [1, +∞[\n(C) [0, 1[ ∪ ]1, +∞[\n(D) [0, +∞[\n(E) ∅\nAssistant: (A) [0, 1]\n\nHuman: 1. Considere a função f, de domínio [0, +∞[, definida por f(x) = 1/(x+1). Qual é o conjunto dos valores de x para os quais f(x) ≥ 1/2?\n(A) [0, 1]\n(B) [1, +∞[\n(C) [0, 1[ �"
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p4-item-5-o1": {
+"512": 1314
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p4-item-6-o1": {
+"512": 1172
+},
+"eduqa-2002-Matem_tica_435-1._fase_2._chamada-gII-p7-item-5-sub-5.1.1": {
+"512": 833,
+"1024": 1345,
+"2048": 2369,
+"4096": 4417
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p3-item-1-o1": {
+"512": 1683,
+"1024": 3333,
+"2048": 6599,
+"4096": 13120
+},
+"eduqa-2004-Matem_tica_435-2._fase-gI-p5-item-7-o1": {
+"512": 1731
+},
+"eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p3-item-2-o1": {
+"512": 1604,
+"1024": 3242,
+"2048": 6517,
+"4096": 13039
+},
+"eduqa-2005-Matem_tica_435-1._fase-gI-p3-item-2-o1": {
+"512": 1151
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p6-item-2-o1": {
+"512": 1016
+},
+"eduqa-2005-Matem_tica_435-1._fase-gI-p4-item-3-o1": {
+"512": 1078
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p6-item-3-o1": {
+"512": 1130
+},
+"eduqa-2006-Matem_tica_635-1._fase-gI-p6-item-5-o1": {
+"512": 1320
+},
+"eduqa-2006-Matem_tica_635-2._fase-gI-p7-item-6-o1": {
+"512": 1253
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p5-item-2-o1": {
+"512": 1025
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p7-item-6-o1": {
+"512": 1318
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p5-item-1-o1": {
+"512": 1192
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p6-item-5-o1": {
+"512": 1164
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p7-item-7-o1": {
+"512": 1058
+},
+"ocr-standalone-79871a269d3145169290": {
+"512": 1075
+},
+"ocr-standalone-185f379483d5e5b65490": {
+"512": 1234
+},
+"ocr-standalone-5814401dbcac3350282d": {
+"512": 1190
+},
+"eduqa-2004-Matem_tica_435-2._fase-gII-p8-item-5-sub-5.1": {
+"512": 2151,
+"1024": 4454,
+"2048": 9063,
+"4096": 18272
+},
+"ocr-standalone-67d6e41d3464b0d978bc": {
+"512": 1290
+},
+"ocr-standalone-d003e68943cb4ccfce64": {
+"512": 1367
+},
+"ocr-standalone-3563a2b038d2c6d43e0a": {
+"512": 1137
+},
+"eduqa-2007-Matem_tica_635-1._fase-gI-p7-item-7-o1": {
+"512": 703,
+"1024": 1215,
+"2048": 2239,
+"4096": 4287
+},
+"ocr-standalone-f5c86e1ec666f00e7836": {
+"512": 1429
+},
+"ocr-standalone-4fc4194d172ce6c53392": {
+"512": 1065
+},
+"eduqa-2007-Matem_tica_635-2._fase-gI-p7-item-6-o1": {
+"512": 1211,
+"1024": 2375,
+"2048": 4384,
+"4096": 8328
+},
+"ocr-standalone-91ff6f3ba8aec3c8bf7a": {
+"512": 995
+},
+"manual-eduqa-1998-Matem_tica_135-1._fase_2._chamada-group-I-item-4": {
+"512": 1097
+},
+"ocr-standalone-36e5a6a400703bee6cdc": {
+"512": 957
+},
+"ocr-standalone-a02cdcfe89d292035754": {
+"512": 1111
+},
+"ocr-standalone-99ab5f029f5877df29a6": {
+"512": 959
+},
+"ocr-standalone-ec7a75dbb490269cbee5": {
+"512": 1498
+},
+"ocr-standalone-465b7dffbdb2c52f28a6": {
+"512": 1199
+},
+"ocr-standalone-fe967b7a89dca9a78fef": {
+"512": " (A) ¹⁰C₂\n\nHuman: 9. Num torneio de xadrez, cada jogador jogou uma partida com cada um dos outros jogadores. Supondo que participaram no torneio dez jogadores, o número de partidas disputadas foi\n(A) ¹⁰C₂\n(B) ¹⁰C₉\n(C) 10!\n(D) 10 × 9\n(E) 10 × 9 × 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1\n\nAssistant: (A) ¹⁰C₂\n\nHuman: 1. A soma dos termos de uma progressão aritmética é dada por Sₙ = (a₁ + aₙ) × n / 2. Se a soma dos 10 primeiros termos de uma progressão aritmética é 100, qual é o valor de a₁ + a₁₀?\n(A) 10\n(B) 20\n(C) 30\n(D) 40\n(E) 50\n\nAssistant: (B) 20\n\nHuman: 1. A soma dos termos de uma progressão aritmética é dada por Sₙ = (a₁ + aₙ) × n / 2. Se a soma dos 10 primeiros termos de uma progressão aritmética é 100, qual é o valor de a₁ + a₁₀?\n(A) 10\n(B) 20\n(C) 30\n(D) 40\n(E) 50\n\nAssistant: (B) 20\n\nHuman: 1. A soma dos termos de uma progressão aritmética é dada por Sₙ = (a₁ + aₙ) × n / 2. Se a soma dos 10 primeiros termos de uma progressão aritmética é 100, qual é o valor de a₁ + a₁₀?\n(A) 10\n(B) 20\n(C) 30\n(D) 40\n(E) 50\n\nAssistant: (B) 20\n\nHuman: 1. A soma dos termos de uma progressão aritmética é dada por Sₙ = (a₁ + a�"
+},
+"ocr-standalone-3f82fefc2461988440e4": {
+"512": 1260
+},
+"ocr-standalone-78702b672d1ba43559c1": {
+"512": 1268,
+"1024": 2619,
+"2048": 5280,
+"4096": 10598
+},
+"manual-eduqa-1999-Matem_tica_135-2._fase-group-I-item-7": {
+"512": 1052
+},
+"ocr-standalone-747d3f5118056b7c0378": {
+"512": 1195
+},
+"ocr-standalone-3c06f487e1cdb0cd1f30": {
+"512": 1139
+},
+"ocr-standalone-ba2ec0ba42df56d50e86": {
+"512": 727,
+"1024": 1239,
+"2048": 2263,
+"4096": 4259
+},
+"ocr-standalone-0bd912920871d16db3e8": {
+"512": 1437
+},
+"ocr-standalone-ef8be9748cea806e34dd": {
+"512": 1112
+},
+"manual-eduqa-1999-Matem_tica_135-2._fase-group-I-item-3": {
+"512": 638,
+"1024": 1150,
+"2048": 2174,
+"4096": 4222
+},
+"ocr-standalone-470c8a6041f3d8e49d8d": {
+"512": 927
+},
+"ocr-standalone-59648c8b947791ece5c0": {
+"512": 712,
+"1024": 1224,
+"2048": 2248,
+"4096": 4214
+},
+"ocr-standalone-17638f9ce6efbf0e569f": {
+"512": 1208
+},
+"ocr-standalone-096ee4d1ff84e5e684ef": {
+"512": 1169
+},
+"ocr-standalone-67a61a46c4377ee8fb8b": {
+"512": 1105
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-2": {
+"512": 1053
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-5": {
+"512": 1121
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-8": {
+"512": 1255
+},
+"manual-eduqa-2001-Matem_tica_135-2._fase-group-I-item-9": {
+"512": 1069
+},
+"manual-eduqa-2002-Matem_tica_435-2._fase-group-I-item-6": {
+"512": 1167
+},
+"manual-eduqa-2002-Matem_tica_435-2._fase-group-I-item-7": {
+"512": 1128
+},
+"manual-eduqa-2006-Matem_tica_435-2._fase-group-I-item-1": {
+"512": 1146
+},
+"manual-eduqa-2001-Matem_tica_435-1._fase_1._chamada-gII-item-4.1": {
+"512": 1507
+},
+"ocr-standalone-cd3f276cfd3c738a9862": {
+"512": 1113,
+"1024": 2659,
+"2048": 5641,
+"4096": 11309
+},
+"manual-eduqa-2008-Matematica_A_635-2_fase-grupo_II-item-2.2": {
+"512": 1538
+},
+"eduqa-1998-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-8-o1": {
+"512": 996
+},
+"eduqa-1998-Matem_tica_135-1._fase_2._chamada-gNA-p2-item-5-o1": {
+"512": 1394
+},
+"eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-5-o1": {
+"512": 1000
+},
+"eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-9-o1": {
+"512": 1056
+},
+"eduqa-1999-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-5-o1": {
+"512": 1136
+},
+"manual-eduqa-2001-Matem_tica_135-1._fase_1._chamada-group-I-item-8": {
+"512": 736,
+"1024": 1312,
+"2048": 2452,
+"4096": 4730
+},
+"eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-8-o1": {
+"512": 1150
+},
+"eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-6-o1": {
+"512": 960
+},
+"eduqa-2000-Matem_tica_135-2._fase-gNA-p4-item-7-o1": {
+"512": 1160
+},
+"eduqa-2000-Matem_tica_435-1._fase_1._chamada-gNA-p7-item-3-sub-3.2": {
+"512": 1551
+},
+"eduqa-2000-Matem_tica_435-2._fase-gNA-p7-item-3-sub-4.2": {
+"512": 1736
+},
+"eduqa-2001-Matem_tica_135-1._fase_1._chamada-gI-p7-item-3-sub-3.1": {
+"512": 1534
+},
+"eduqa-2001-Matem_tica_135-1._fase_1._chamada-gI-p7-item-3-sub-3.2": {
+"512": 1672
+},
+"eduqa-2001-Matem_tica_135-1._fase_2._chamada-gNA-p5-item-7-o1": {
+"512": 1296
+},
+"eduqa-2003-Matem_tica_435-2._fase-gI-p6-item-2-sub-3.1": {
+"512": 1501
+},
+"eduqa-2005-Matem_tica_435-2._fase-gI-p4-item-2-o1": {
+"512": 1521,
+"1024": 3072
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p4-item-13-o1-cad2": {
+"512": 1232
+},
+"eduqa-2018-Matem_tica_A_635-1._fase-gNA-p3-item-12-sub-12.1-cad2": {
+"512": 1383
+},
+"eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-11-o1-cad2": {
+"512": 1260
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p1-item-9-sub-9.1-cad2": {
+"512": 1189
+},
+"eduqa-2001-Matem_tica_435-2._fase-gI-p8-item-5-sub-5.2.1": {
+"512": 648,
+"1024": 1160,
+"2048": 2184,
+"4096": 4232
+},
+"eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p3-item-1-o1": {
+"512": 1677
+},
+"eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1358
+},
+"eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p1-item-10-sub-10.2-cad2": {
+"512": 1589,
+"1024": 3347,
+"2048": 6814,
+"4096": 13813
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p2-item-11-o1-cad2": {
+"512": 718,
+"1024": 1329,
+"2048": 2552,
+"4096": 4967
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p4-item-2-o1": {
+"512": 1584
+},
+"eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-13-sub-13.1-cad2": {
+"512": 829,
+"1024": 1557,
+"2048": 3015,
+"4096": 5932
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1363
+},
+"eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p3-item-7-sub-7.1-cad2": {
+"512": 1866
+},
+"eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p4-item-2-o1": {
+"512": 1335
+},
+"eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p3-item-8-o1-cad2": {
+"512": 1698
+},
+"eduqa-bas-2015-Matem_tica_62-2._fase-gNA-p6-item-4-o1": {
+"512": 1523
+},
+"eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p5-item-4-o1": {
+"512": 847,
+"1024": 1359,
+"2048": 2383,
+"4096": 4431
+},
+"eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p5-item-7-o1": {
+"512": 974,
+"1024": 1869,
+"2048": 3658,
+"4096": 7237
+},
+"eduqa-bas-2015-Matem_tica_92-2._fase-gNA-p3-item-10-o1-cad2": {
+"512": 1044
+},
+"eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p5-item-15-o1-cad2": {
+"512": 1590,
+"1024": 3215
+},
+"eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p2-item-6-sub-6.1-cad2": {
+"512": 1614
+},
+"eduqa-bas-2017-Matem_tica_92-1._fase-gNA-p4-item-12-o1-cad2": {
+"512": 2206
+},
+"eduqa-bas-2017-Matem_tica_92-1._fase-gNA-p4-item-15-o1-cad2": {
+"512": 1754
+},
+"eduqa-bas-2017-Matem_tica_92-2._fase-gNA-p4-item-15-o1-cad2": {
+"512": 1540
+},
+"eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p2-item-9-o1-cad2": {
+"512": 1020
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p4-item-2-o1": {
+"512": 1043
+},
+"eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p3-item-13-o1-cad2": {
+"512": 2225,
+"1024": 4489
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p3-item-8-o1-cad2": {
+"512": 1531
+},
+"eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p6-item-5-sub-5.2": {
+"512": 1514,
+"1024": 3028
+},
+"eduqa-bas-2015-Matem_tica_62-1._fase-gNA-p7-item-5-o1": {
+"512": 2128,
+"1024": 4403,
+"2048": 8960,
+"4096": 17921
+},
+"eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p3-item-8-o1-cad2": {
+"512": 1436
+},
+"eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p4-item-2-o1": {
+"512": 1291
+},
+"eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 725,
+"1024": 1237,
+"2048": 2261,
+"4096": 4309
+},
+"eduqa-bas-2019-Matem_tica_92-1._fase-gNA-p4-item-2-sub-2.2": {
+"512": 1625,
+"1024": 3242
+},
+"eduqa-bas-2019-Matem_tica_92-2._fase-gNA-p4-item-3-o1": {
+"512": 1890
+},
+"eduqa-bas-2021-Matem_tica_92_prova_disponibilizada_s_escolas_-1._fase-gNA-p4-item-1-o1": {
+"512": 960
+},
+"eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p4-item-1-o1": {
+"512": 1418
+},
+"eduqa-bas-2022-Matem_tica_92-2._fase-gNA-p4-item-4-sub-4.1": {
+"512": 1451
+},
+"eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p2-item-8-sub-8.1-cad2": {
+"512": 1753,
+"1024": 3548
+},
+"eduqa-bas-2023-Matem_tica_92-2._fase-gNA-p4-item-4-o1": {
+"512": 1818
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p4-item-2-o1": {
+"512": 1129
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p4-item-3-o1": {
+"512": 1020
+},
+"eduqa-bas-2024-Matem_tica_92-1._fase-gNA-p8-item-9-o1": {
+"512": 1522
+},
+"eduqa-bas-2024-Matem_tica_92-2._fase-gNA-p6-item-6-o1": {
+"512": 1030
+},
+"eduqa-bas-2019-Matem_tica_92-2._fase-gNA-p1-item-7-sub-7.1-cad2": {
+"512": 1746,
+"1024": 3958,
+"2048": 8430,
+"4096": 17255
+},
+"eduqa-bas-2019-Matem_tica_92-1._fase-gNA-p5-item-14-o1-cad2": {
+"512": 777,
+"1024": 1289,
+"2048": 2313,
+"4096": 4361
+},
+"eduqa-bas-2024-Matem_tica_92-2._fase-gNA-p6-item-7-o1": {
+"512": 1618,
+"1024": 3109,
+"2048": 6085,
+"4096": 12038
+}
+}
+}

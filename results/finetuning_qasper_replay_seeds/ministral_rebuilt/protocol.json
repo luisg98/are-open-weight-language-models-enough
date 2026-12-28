@@ -1,0 +1,24 @@
+{
+  "study": "ministral_v2_replay_rebuilt_20261222",
+  "amends": "../protocol.json",
+  "model": "Ministral 3 3B Instruct 2512",
+  "training_seeds": [42, 43, 44],
+  "historical_seed_42": "Separate historical reference only. Excluded from all three-seed statistics.",
+  "original_replay_sha256": "e88563278445114d4b7e3c4aecd16410c65fb3a46da1c953a4756e270685115a",
+  "reason": "The original replay file was lost. Reconstruction retained 1147 examples from each source but required 1278 GSM8K and 1365 No Robots attempts, compared with 1268 and 1362 originally. All three training runs use the same frozen reconstruction.",
+  "input_sha256": {
+    "work_ministral/replay.jsonl": "122ed712b993f8ad79f9dc82188d1367fc69464edc1a4fa3d924b7f8b9e645ed",
+    "work_ministral/replay_generations.jsonl": "6f91cd9ade95c25493d98ac52b2e7286bd2fb973ae5bc828247b43f3bd542962",
+    "work_ministral_v2/train_full.jsonl": "c0c8c60b757fef34b9354ca2ebd8e73721e03a715b2ac879ae53a6395a97fe0e",
+    "work_ministral_v2/val_full.jsonl": "6dbac4029cf92e1a7e4d1b9bd3a8cb580e832ebd176ede25d4735239ef7f02d4",
+    "work_ministral/eval_prompts.jsonl": "c5a0d7b50b2d98774a967bd9565fb8237f07c22f8520f8b798cc9facbd534a47",
+    "work_ministral/test_prompts.jsonl": "23c11568382938c16edb3388890361f2629a0358fbc30488ecf509e33509263d",
+    "work_ministral/multinews_fit.jsonl": "ad80b6d60b182e0f5d29c408d746d95612bf82ce2bb72389c8517126a2ff733c"
+  },
+  "training": "Reuse the archived v2 paired-batch replay training arguments with a separate output directory per seed. Run 144 optimizer steps and save checkpoints at 72 and 144 steps.",
+  "selection": "Evaluate both F16 checkpoints on the same 299 validation questions. Take the higher unrounded mean F1. Break exact ties by the smaller absolute gap between predicted and gold unanswerable counts, then by earlier checkpoint. Record calibration and select before test inference.",
+  "evaluation": "Repeat the seven original v2 tasks for each selected checkpoint with the same prompts, generation settings and scorers. Keep decoding seeds unchanged. Report per-seed scores, sample standard deviation, mean and range over the three new runs.",
+  "ollama": "0.40.22",
+  "parallel_requests": 4,
+  "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c"
+}

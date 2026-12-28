@@ -1,0 +1,86 @@
+{
+  "items": 6643,
+  "generation": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 512,
+    "top_k": 0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0
+  },
+  "reasoning": "disabled where supported; every prompt asks for the final answer only",
+  "request_timeout_seconds": 240,
+  "models": {
+    "amalia_dpo": {
+      "label": "AMALIA 9B DPO, official conversion",
+      "tag": "amalia-official:q4_K_M",
+      "think": null,
+      "digest": "cad5fc30df8f201d85d500d7eedaf5b0aa9af3c4e135ddcf780e1af0eee800cb",
+      "family": "llama",
+      "parameter_size": "9.2B",
+      "quantization": "Q4_K_M",
+      "runtime_version": "0.40.19",
+      "template_sha256": "851f97a94f51a5ba757bdf826b32c5124f00c4b00666d9a947a3a3d98e23ac0d"
+    },
+    "eurollm9": {
+      "label": "EuroLLM 9B Instruct 2512, official conversion",
+      "tag": "eurollm-official:q4_K_M",
+      "think": null,
+      "digest": "e7e4961e6b2b22e6fa88892666038ca812e8113a487a37529ab1e8ab58f8f685",
+      "family": "llama",
+      "parameter_size": "9.2B",
+      "quantization": "Q4_K_M",
+      "runtime_version": "0.40.19",
+      "template_sha256": "851f97a94f51a5ba757bdf826b32c5124f00c4b00666d9a947a3a3d98e23ac0d"
+    },
+    "qwen35_9b": {
+      "label": "Qwen3.5 9B, thinking disabled",
+      "tag": "qwen3.5:9b-q4_K_M",
+      "think": false,
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "family": "qwen35",
+      "parameter_size": "9.0B",
+      "quantization": "Q4_K_M",
+      "runtime_version": "0.40.19",
+      "template_sha256": "c4969f14670a6ca872b648940e0f94e2561a3748a18eb86ccdcccf356d5cac28"
+    },
+    "ministral3_8b": {
+      "label": "Ministral 3 8B Instruct 2512",
+      "tag": "hf.co/mistralai/Ministral-3-8B-Instruct-2512-GGUF:Q4_K_M",
+      "think": null,
+      "digest": "e8294492472089284eff74350fbd8f076baee56577a125dd6f32205feba144e8",
+      "family": "mistral3",
+      "parameter_size": "8.49B",
+      "quantization": "Q4_K_M",
+      "runtime_version": "0.40.19",
+      "template_sha256": "b99c62d502c889b31b823a7187bf66923dec1164085b7546a77190405216183f"
+    },
+    "nemotron9b": {
+      "label": "Nemotron Nano 9B v2, thinking disabled",
+      "tag": "hf.co/bartowski/nvidia_NVIDIA-Nemotron-Nano-9B-v2-GGUF:Q4_K_M",
+      "think": false,
+      "system_control": "/no_think",
+      "digest": "b1066467b580f048ef2b3f15890c78f3a1907c8a283f80c6933bc4836aa66ebe",
+      "family": "nemotron_h",
+      "parameter_size": "8.89B",
+      "quantization": "Q4_K_M",
+      "runtime_version": "0.40.19",
+      "template_sha256": "fa365a16a9a749a617293ed019969b1669fe5886a5e89171732cba7dafff9b47"
+    },
+    "llama31_8b": {
+      "label": "Llama 3.1 8B Instruct",
+      "tag": "llama3.1:8b-instruct-q4_K_M",
+      "think": null,
+      "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+      "family": "llama",
+      "parameter_size": "8.0B",
+      "quantization": "Q4_K_M",
+      "runtime_version": "0.40.19",
+      "template_sha256": "d6fbcfa4425446c7cbe78c1e4c3a7ccc13a44521e681fd81cdec852324769c3f"
+    }
+  }
+}

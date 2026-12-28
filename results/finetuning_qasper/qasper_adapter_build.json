@@ -1,0 +1,11 @@
+{
+  "adapter_dir": "work/lora/epoch_2",
+  "adapter_sha256": "b0c6fbd7e665546dfd83c44f7eaffab65ea0cc2f17855d7cf99e28a0099a7118",
+  "lora_gguf_sha256": "be47e7bd5c16ee8b438f4ff71c9fca845977a57f71c01e25428446e8e6cc8860",
+  "base_gguf_sha256": "0f0fca16e6b2f47fadebf3ef29473c4a04b0139faab497f14992fc2a56e90763",
+  "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+  "tag": "lfm3-qasper-adapter:f16",
+  "ollama": "0.40.19",
+  "created_utc": "2026-12-04T01:11:51.883049+00:00",
+  "ollama_create_error": "Error: LoRA adapters are no longer supported"
+}

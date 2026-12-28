@@ -1,0 +1,35 @@
+{
+  "model_key": "gptoss_20b",
+  "model": "gpt-oss:20b",
+  "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+  "runtime": "0.40.21",
+  "num_ctx": 131072,
+  "num_predict": 16384,
+  "think": "medium",
+  "temperature": 0,
+  "seed": 42,
+  "calibration": [
+    {
+      "think": "low",
+      "correct": 10,
+      "capped": 0,
+      "mean_seconds": 2.3652107916617147
+    },
+    {
+      "think": "medium",
+      "correct": 12,
+      "capped": 0,
+      "mean_seconds": 3.3920802416784377
+    },
+    {
+      "think": "high",
+      "correct": 10,
+      "capped": 0,
+      "mean_seconds": 5.779093391650046
+    }
+  ],
+  "calibration_scope": "12 held-out GSM8K items only; not a global optimum",
+  "context_scope": "largest tested load with memory reserve; full-context stress not established",
+  "original_protocol_sha256": "9439df676c9e85d2bb598d91ceff336990fe34fa01c520042d2eaafb1be20bf7",
+  "created_utc": "2026-12-06T23:48:39.657562+00:00"
+}

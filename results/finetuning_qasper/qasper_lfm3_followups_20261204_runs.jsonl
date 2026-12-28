@@ -1,0 +1,12 @@
+{"arm": "cropped_own_base", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-04T01:30:37.586119+00:00"}
+{"arm": "cropped_ft", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-04T02:04:15.624653+00:00"}
+{"arm": "multinews_own_base", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-04T02:05:18.635144+00:00"}
+{"arm": "multinews_ft", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-04T02:20:54.686310+00:00"}
+{"arm": "euroifeval_own_base", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-04T02:28:22.650274+00:00"}
+{"arm": "euroifeval_ft", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-04T03:02:21.553743+00:00"}
+{"arm": "eummlu_own_base", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-04T03:17:19.028699+00:00"}
+{"arm": "eummlu_ft", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-04T03:19:10.053525+00:00"}
+{"arm": "test_own_base_full", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-04T08:31:07.103365+00:00"}
+{"arm": "test_own_base_rag", "model": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743", "ollama": "0.40.19", "started_utc": "2026-12-04T11:35:02.678167+00:00"}
+{"arm": "test_ft_full", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-04T15:40:38.885768+00:00"}
+{"arm": "test_ft_rag", "model": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42", "ollama": "0.40.19", "started_utc": "2026-12-04T15:49:31.165598+00:00"}

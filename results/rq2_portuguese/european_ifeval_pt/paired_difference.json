@@ -1,0 +1,48 @@
+{
+  "reference": "qwen3_4b_inst",
+  "n": 541,
+  "draws": 10000,
+  "seed": 42,
+  "comparisons": {
+    "amalia_dpo_hf_sys": {
+      "difference": -0.36968576709796674,
+      "ci95": [
+        -4.251386321626617,
+        3.512014787430684
+      ],
+      "only_amalia_passed": 57,
+      "only_reference_passed": 59,
+      "mcnemar_p": 0.9260777633148565
+    },
+    "amalia": {
+      "difference": -5.360443622920517,
+      "ci95": [
+        -9.242144177449168,
+        -1.2939001848428837
+      ],
+      "only_amalia_passed": 45,
+      "only_reference_passed": 74,
+      "mcnemar_p": 0.00996632433799527
+    },
+    "amalia_official_q4_hf_sys": {
+      "difference": -0.9242144177449169,
+      "ci95": [
+        -4.805914972273567,
+        2.957486136783734
+      ],
+      "only_amalia_passed": 57,
+      "only_reference_passed": 62,
+      "mcnemar_p": 0.7140263124847867
+    },
+    "amalia_official_q8_hf_sys": {
+      "difference": -0.5545286506469501,
+      "ci95": [
+        -4.436229205175601,
+        3.1423290203327174
+      ],
+      "only_amalia_passed": 53,
+      "only_reference_passed": 56,
+      "mcnemar_p": 0.8481947835965659
+    }
+  }
+}

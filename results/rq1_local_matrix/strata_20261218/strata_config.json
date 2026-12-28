@@ -1,0 +1,49 @@
+{
+  "exe": "~\\AppData\\Local\\Strata\\components\\shapes\\q4_lite\\engine\\0.1.84-windows-x86_64-cuda-cuda13\\strata.exe",
+  "args": [
+    "--pack",
+    "~\\AppData\\Local\\Strata-rq1-20261218\\prepared-q4km\\pack",
+    "--native",
+    "~\\AppData\\Local\\Strata-rq1-20261218\\prepared-q4km\\trunk40.gguf",
+    "--native-dense-gguf",
+    "~\\AppData\\Local\\Strata-rq1-20261218\\prepared-q4km\\trunk40.gguf",
+    "--ple-gguf",
+    "~\\AppData\\Local\\Strata-rq1-20261218\\reference\\Qwen4-35B-A3B-Q4_K_M.gguf",
+    "--expert-profile",
+    "~\\AppData\\Local\\Strata-rq1-20261218\\prepared-q4km\\expert-profile.bin",
+    "--expert-cache",
+    "auto",
+    "--prefill",
+    "4096",
+    "--vram-reserve-mib",
+    "1280",
+    "--kv",
+    "fp16",
+    "--spec",
+    "2",
+    "--max-context",
+    "8192"
+  ],
+  "cwd": "~\\AppData\\Local\\Strata-rq1-20261218\\terminal\\current",
+  "tokenizer": "~\\AppData\\Local\\Strata-rq1-20261218\\prepared-q4km\\pack\\tokenizer",
+  "model_name": "qwen4-35b-a3b-ollama-q4-k-m",
+  "arch": "qwen4exp_q4_lite",
+  "port": 8080,
+  "gpu": [
+    0
+  ],
+  "parallel": 1,
+  "drafting": "off",
+  "host": "127.0.0.1",
+  "env": {
+    "STRATA_DETERMINISTIC": "1",
+    "STRATA_ADAPT_FETCH": "0",
+    "STRATA_RAM_KEEP_GIB": "7"
+  },
+  "log": "~\\AppData\\Local\\Strata-rq1-20261218\\strata-engine.log",
+  "fit_max_tokens": true,
+  "answer_room": false,
+  "effort": "high",
+  "thinking": "on",
+  "ui_thinking_written": "on"
+}

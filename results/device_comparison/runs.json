@@ -1,0 +1,1008 @@
+{
+  "rtx/amalia": {
+    "tag": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+    "digest": "10012c2e84134e5f979d7ca64435fbaa1275d20216b1c9a973d27afc77f28fe9",
+    "weights": "sha256:86b8e576153638b3bb638dd1e774f64750226deab6f86ddc4307e95c0236bcad",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/eurollm9": {
+    "tag": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+    "digest": "6c3989a047a7f46a0b5c241e4b6a8c7ce1f3381390f7ce9b91afb40ebd40d3d2",
+    "weights": "sha256:fe9b50d4ba67eb0131f1ceeaab2e56ea8fb6b2bbc37391d3219c791c3b140a28",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/llama31_8b": {
+    "tag": "llama3.1:8b-instruct-q4_K_M",
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "weights": "sha256:667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+    "template_sha256": "948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/qwen25_7b": {
+    "tag": "qwen2.5:7b-instruct",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "weights": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/llama32_3b_q4_k_m": {
+    "tag": "llama3.2:3b-instruct-q4_K_M",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "weights": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+    "template_sha256": "966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/llama32_3b_q8_0": {
+    "tag": "llama3.2:3b-instruct-q8_0",
+    "digest": "e410b836fe6132b8c5e09bd83156dab0ce2c19f371e0bce2d77e993f8a65241a",
+    "weights": "sha256:ed5cd7dbde6e2b5fb2d9926857ecf0f73ae3509ac1efd119ee54584d7a724688",
+    "template_sha256": "966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/qwen25_3b_q4_k_m": {
+    "tag": "qwen2.5:3b-instruct-q4_K_M",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "weights": "sha256:5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/qwen25_3b_q8_0": {
+    "tag": "qwen2.5:3b-instruct-q8_0",
+    "digest": "cd6aa8b25d7af6e11b3d06e0b5f318ab1cd6c9da19813f4bf21a33e1e278ce9a",
+    "weights": "sha256:4420ccb0f1d9e12811d04ae2a28ec881469305f813c62d86c10e595ef8e0111d",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/lfm25_12b_q4_k_m": {
+    "tag": "hf.co/LiquidAI/LFM2.5-1.2B-Instruct-GGUF:Q4_K_M",
+    "digest": "5791ac70d52d5f30f115beed78283c13f5715b262bd33da417f545b7259fb1e2",
+    "weights": "sha256:b1b3de114215d9507409a662a501a631095a479a419584e8a2ded6304b19b4f5",
+    "template_sha256": "f05bf4b967dc993bdc7a2fe6e43759ee218eb0eb340d68b063e1c4f8ad148176",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/lfm25_26b_q4_k_m": {
+    "tag": "hf.co/LiquidAI/LFM2.5-2.6B-GGUF:Q4_K_M",
+    "digest": "26d07caa2ddb76ed45e54f71deb656b7ff5b9c8978feabfa84407d69022c9198",
+    "weights": "sha256:02a8b7e17487d326e46d68ce0ba24211e1b80a14c4cd0597fa73c1cd697f52ed",
+    "template_sha256": "ea663864491de7ade391839479860ca95541f892f72665c73251fbd4643b1bef",
+    "think": false,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/lfm3_17b_q4_k_m": {
+    "tag": "hf.co/LiquidAI/LFM3-1.7B-GGUF:Q4_K_M",
+    "digest": "6adbd51f10db2d188766dcf4b8c61ee965ae59070bff81da33f5e3da19de0391",
+    "weights": "sha256:3793e1e6e2266919d6e015287221b41100175a98eddaba92e111aed3b05c93c4",
+    "template_sha256": "f45005c50cd2a97329722bf3a2dee9f16c04cdf825a589b280fb7e99e6827818",
+    "think": false,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/llama32_1b_q4_k_m": {
+    "tag": "llama3.2:1b-instruct-q4_K_M",
+    "digest": "22bc6b92eb0160c4629782fca05a9032c59d306ab2058b7dacc8a4644fbafa02",
+    "weights": "sha256:84fffd9ce0ecc7e0a36ec7a3c3aa21bb888213f8bf3db9408d5520a26412f06e",
+    "template_sha256": "966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx/qwen25_15b_q4_k_m": {
+    "tag": "qwen2.5:1.5b-instruct-q4_K_M",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "weights": "sha256:183715c435899236895da3869489cc30ac241476b4971a20285b1a462818a5b4",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx_repeat/amalia": {
+    "tag": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+    "digest": "10012c2e84134e5f979d7ca64435fbaa1275d20216b1c9a973d27afc77f28fe9",
+    "weights": "sha256:86b8e576153638b3bb638dd1e774f64750226deab6f86ddc4307e95c0236bcad",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx_repeat/eurollm9": {
+    "tag": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+    "digest": "6c3989a047a7f46a0b5c241e4b6a8c7ce1f3381390f7ce9b91afb40ebd40d3d2",
+    "weights": "sha256:fe9b50d4ba67eb0131f1ceeaab2e56ea8fb6b2bbc37391d3219c791c3b140a28",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx_repeat/llama31_8b": {
+    "tag": "llama3.1:8b-instruct-q4_K_M",
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "weights": "sha256:667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+    "template_sha256": "948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "rtx_repeat/qwen25_7b": {
+    "tag": "qwen2.5:7b-instruct",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "weights": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/amalia": {
+    "tag": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+    "digest": "10012c2e84134e5f979d7ca64435fbaa1275d20216b1c9a973d27afc77f28fe9",
+    "weights": "sha256:86b8e576153638b3bb638dd1e774f64750226deab6f86ddc4307e95c0236bcad",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/eurollm9": {
+    "tag": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+    "digest": "6c3989a047a7f46a0b5c241e4b6a8c7ce1f3381390f7ce9b91afb40ebd40d3d2",
+    "weights": "sha256:fe9b50d4ba67eb0131f1ceeaab2e56ea8fb6b2bbc37391d3219c791c3b140a28",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/llama31_8b": {
+    "tag": "llama3.1:8b-instruct-q4_K_M",
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "weights": "sha256:667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+    "template_sha256": "948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/qwen25_7b": {
+    "tag": "qwen2.5:7b-instruct",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "weights": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac_mlc/lfm25_12b": {
+    "model_id": "LFM2.5-1.2B-Instruct-q4f16_1-MLC",
+    "hf_revision": "5ee9872852480fda71940dbc384ef11bd48347d1",
+    "weights_sha256": "4849dea47f09bf08ff5018442fdb2f4b3a45d55a45670557d9588bcf923f06c4",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc/lfm25_26b": {
+    "model_id": "LFM2.5-2.6B-q4f16_1-MLC",
+    "hf_revision": "7141b56cd4650af95c7c7b86983443aed050c96a",
+    "weights_sha256": "025b5a9933d6c51524e9d9246a0e618b5c7fba0eaa48fba4880e875ba3bc1a77",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc/lfm3_17b": {
+    "model_id": "LFM3-1.7B-q4f16_1-MLC",
+    "hf_revision": "074e7321aa0dc70440396d9c31e145c9e51de12a",
+    "weights_sha256": "4141951c1b680a7fa1559e26adc2fbaed0bb62a29fc4ec231ff9745ff2045903",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc/llama32_1b": {
+    "model_id": "Llama-3.2-1B-Instruct-q4f16_1-MLC",
+    "hf_revision": "2a37b0a5ecb622d51ddc2fac74de0b95872affd7",
+    "weights_sha256": "a1e1781c7ea4b604a40d27b00effe9f1e9dab9681f816f40057d3fbf89424aac",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc/llama32_3b": {
+    "model_id": "Llama-3.2-3B-Instruct-q4f16_1-MLC",
+    "hf_revision": "1e80abf71e3d17cd564e2d2b63caa15cb226018e",
+    "weights_sha256": "6a17becab6e7140117d93bf7fbce7ab7ad96577d17f1e1ee4112b742b39b1d34",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc/qwen25_15b": {
+    "model_id": "Qwen2.5-1.5B-Instruct-q4f16_1-MLC",
+    "hf_revision": "9bd564b064631febf14deadcac492efb761d60c3",
+    "weights_sha256": "36696d6d10afedad669e2c0943c04628cab24a1fa440f154632428041a0dd379",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc/qwen25_3b": {
+    "model_id": "Qwen2.5-3B-Instruct-q4f16_1-MLC",
+    "hf_revision": "7690aaaa46df36b1be0fe93b9c9abac0497eff6c",
+    "weights_sha256": "ca5998ad7b8a96cf99b7cdff344e7742a8153c6e5abc75b947eb7788e4830f9d",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac/llama32_3b_q4_k_m": {
+    "tag": "llama3.2:3b-instruct-q4_K_M",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "weights": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+    "template_sha256": "966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/llama32_3b_q8_0": {
+    "tag": "llama3.2:3b-instruct-q8_0",
+    "digest": "e410b836fe6132b8c5e09bd83156dab0ce2c19f371e0bce2d77e993f8a65241a",
+    "weights": "sha256:ed5cd7dbde6e2b5fb2d9926857ecf0f73ae3509ac1efd119ee54584d7a724688",
+    "template_sha256": "966de95ca8a62200913e3f8bfbf84c8494536f1b94b49166851e76644e966396",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/qwen25_3b_q4_k_m": {
+    "tag": "qwen2.5:3b-instruct-q4_K_M",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "weights": "sha256:5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac/qwen25_3b_q8_0": {
+    "tag": "qwen2.5:3b-instruct-q8_0",
+    "digest": "cd6aa8b25d7af6e11b3d06e0b5f318ab1cd6c9da19813f4bf21a33e1e278ce9a",
+    "weights": "sha256:4420ccb0f1d9e12811d04ae2a28ec881469305f813c62d86c10e595ef8e0111d",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4608,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac_repeat/amalia": {
+    "tag": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+    "digest": "10012c2e84134e5f979d7ca64435fbaa1275d20216b1c9a973d27afc77f28fe9",
+    "weights": "sha256:86b8e576153638b3bb638dd1e774f64750226deab6f86ddc4307e95c0236bcad",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac_repeat/eurollm9": {
+    "tag": "hf.co/mradermacher/EuroLLM-9B-Instruct-2512-GGUF:Q4_K_M",
+    "digest": "6c3989a047a7f46a0b5c241e4b6a8c7ce1f3381390f7ce9b91afb40ebd40d3d2",
+    "weights": "sha256:fe9b50d4ba67eb0131f1ceeaab2e56ea8fb6b2bbc37391d3219c791c3b140a28",
+    "template_sha256": "62fbfd9ed093d6e5ac83190c86eec5369317919f4b149598d2dbb38900e9faef",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac_mlc_repeat/lfm25_12b": {
+    "model_id": "LFM2.5-1.2B-Instruct-q4f16_1-MLC",
+    "hf_revision": "5ee9872852480fda71940dbc384ef11bd48347d1",
+    "weights_sha256": "4849dea47f09bf08ff5018442fdb2f4b3a45d55a45670557d9588bcf923f06c4",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc_repeat/lfm25_26b": {
+    "model_id": "LFM2.5-2.6B-q4f16_1-MLC",
+    "hf_revision": "7141b56cd4650af95c7c7b86983443aed050c96a",
+    "weights_sha256": "025b5a9933d6c51524e9d9246a0e618b5c7fba0eaa48fba4880e875ba3bc1a77",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc_repeat/lfm3_17b": {
+    "model_id": "LFM3-1.7B-q4f16_1-MLC",
+    "hf_revision": "074e7321aa0dc70440396d9c31e145c9e51de12a",
+    "weights_sha256": "4141951c1b680a7fa1559e26adc2fbaed0bb62a29fc4ec231ff9745ff2045903",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc_repeat/llama32_1b": {
+    "model_id": "Llama-3.2-1B-Instruct-q4f16_1-MLC",
+    "hf_revision": "2a37b0a5ecb622d51ddc2fac74de0b95872affd7",
+    "weights_sha256": "a1e1781c7ea4b604a40d27b00effe9f1e9dab9681f816f40057d3fbf89424aac",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc_repeat/llama32_3b": {
+    "model_id": "Llama-3.2-3B-Instruct-q4f16_1-MLC",
+    "hf_revision": "1e80abf71e3d17cd564e2d2b63caa15cb226018e",
+    "weights_sha256": "6a17becab6e7140117d93bf7fbce7ab7ad96577d17f1e1ee4112b742b39b1d34",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_repeat/llama31_8b": {
+    "tag": "llama3.1:8b-instruct-q4_K_M",
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "weights": "sha256:667b0c1932bc6ffc593ed1d03f895bf2dc8dc6df21db3042284a6f4416b06a29",
+    "template_sha256": "948af2743fc78a328dcb3b0f5a31b3d75f415840fdb699e8b1235978392ecf85",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  },
+  "mac_mlc_repeat/qwen25_15b": {
+    "model_id": "Qwen2.5-1.5B-Instruct-q4f16_1-MLC",
+    "hf_revision": "9bd564b064631febf14deadcac492efb761d60c3",
+    "weights_sha256": "36696d6d10afedad669e2c0943c04628cab24a1fa440f154632428041a0dd379",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_mlc_repeat/qwen25_3b": {
+    "model_id": "Qwen2.5-3B-Instruct-q4f16_1-MLC",
+    "hf_revision": "7690aaaa46df36b1be0fe93b9c9abac0497eff6c",
+    "weights_sha256": "ca5998ad7b8a96cf99b7cdff344e7742a8153c6e5abc75b947eb7788e4830f9d",
+    "mlc_llm_commit": "ca6274826acda36fc87c9f40218a8819318ff6bb",
+    "tvm_commit": "45221f26736e3dae91b973adf842e1950e2dcf3e",
+    "engine_config": {
+      "mode": "interactive",
+      "max_num_sequence": 1,
+      "max_total_sequence_length": 4608,
+      "max_single_sequence_length": 4608,
+      "prefill_chunk_size": 32,
+      "prefix_cache_mode": "disable"
+    },
+    "request_extra": {},
+    "macos": "27.2.1",
+    "cpu": "Apple M1 Pro"
+  },
+  "mac_repeat/qwen25_7b": {
+    "tag": "qwen2.5:7b-instruct",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "weights": "sha256:2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+    "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+    "think": null,
+    "settings": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 512,
+      "top_k": 0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    },
+    "server_environment": {
+      "OLLAMA_FLASH_ATTENTION": "1",
+      "OLLAMA_KV_CACHE_TYPE": "q8_0"
+    },
+    "ollama_versions": [
+      "0.40.22"
+    ]
+  }
+}

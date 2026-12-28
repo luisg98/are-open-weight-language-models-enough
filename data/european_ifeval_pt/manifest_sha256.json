@@ -1,0 +1,13 @@
+{
+  "DATA_LICENSES.md": "c0f2554d77087635e750e0e18e39cd2703df9b4cec05a7ba081414978cdcf88f",
+  "LICENSE": "338979ccbffeb3fa263138d0e7ae686924c690a10530aeb3dcdf332b49cd4030",
+  "NOTICE": "ebbe269ba2e525461f94f8f52cadb9fa68c51cc245f1381f0d5bb0de5cde5798",
+  "data/source.json": "3032fca3deebda397b61ec15b6cd8c34edb849d935ed886a09e82e5f53c9114f",
+  "data/pt.jsonl": "cc94b24d3173c8c310578fa4fc8d78f64c948ce7bd0fdeaf6c27bf8bae13a8dc",
+  "evaluation/__init__.py": "d5943706c60ac60a75e22d884ec95a1753565b010aa79ba10960545d101f4348",
+  "evaluation/evaluation_main.py": "2d0218885d957cb8da09a33fb2cde414256c8fde1b3cf5a08dd65d9ec2d76277",
+  "evaluation/instructions.py": "37037ae7b192eb18cff4a798fc9ecef1eec6742553daeeb7c963b715e96b40bf",
+  "evaluation/instructions_registry.py": "4535f561470391ca3da6e8cce241e35c99d420d417111d85fadbf51a2c040e35",
+  "evaluation/instructions_util.py": "8f837d367d39cd319127642a997772720e8cda6ef87ac6cd7354f67c96ed563a",
+  "evaluation/language_detector.py": "997153cab2b1cc094e7af74d6cbe84908f9a899f82407606b1327001a2b02435"
+}

@@ -1,0 +1,46 @@
+{
+  "study_id": "qasper_unused_papers_20261216",
+  "created_utc": "2026-12-16T14:45:00Z",
+  "status": "written and committed before any build answered a question of this set",
+  "purpose": "Confirm or refute the Qasper fine-tuning gains on papers that no earlier step used. The recipe of the second Ministral 3 3B study (experiments/finetuning_qasper_ministral_v2) was written after the first study (experiments/finetuning_qasper_ministral) had detected no gain on LongBench Qasper, and was then tested on the same 200 questions, so that result is not independent of the first one. These papers are.",
+  "test_set": {
+    "source": "Qasper v0.3 development split (qasper-dev-v0.3.json, sha256 2ae7ee62a65b1c4225791c70de80c2aad4e8998cf1fd4f09a53103db4f21af93) without the 148 papers of LongBench Qasper",
+    "size": "133 papers, 406 questions, all with at least one reference answer; 22 questions have only unanswerable references",
+    "never_used_for": "training, validation, checkpoint selection, replay generation, LongBench Qasper, the Qasper test split; no script of the repository read the development split before 2026-12-16",
+    "identification": "01_prepare.py: the 148 LongBench papers match a LongBench context on the first twelve words of every paragraph; the other 133 match on at most 4.7% of their paragraphs, all stock phrases",
+    "prompts": "rendered as the Qasper test split of the earlier studies: LongBench template, paper from Qasper's JSON, head-and-tail crop to 6,112 prompt tokens with the tokenizer of the model; recorded in results/finetuning_qasper_fresh/inputs.json"
+  },
+  "builds": {
+    "ministral_base": {"tag": "ministral3-qasper-own-base:f16", "digest": "251f9418bbac6c7f1d6f99378039bd19d4afe5af693eb81e9c4b040e9aa79051"},
+    "ministral_v2_ft": {"tag": "ministral3-qasper-v2-ft-e05:f16", "digest": "7c7a5384d1de04d2659c5af723a0a31cce6506c51ac97d5c16455f76d78b6b21"},
+    "ministral_v2_replay": {"tag": "ministral3-qasper-v2-replay:f16", "digest": "46948df6d5d781e43fe220e5d4f8651b2a15d5332217bcc6f60ef4b37e316532"},
+    "ministral_v1_ft": {"tag": "ministral3-qasper-ft:f16", "digest": "5bc0ceccb11d668ff9228329eb9044e60e907f1b4087a583ae9ced2259a90de9"},
+    "ministral_v1_replay": {"tag": "ministral3-qasper-ft-replay:f16", "digest": "f1214f129df0e9db951f82a9f9b96958cf9c30535d6ed2fe715199845cc8ddbe"},
+    "lfm3_base": {"tag": "lfm3-qasper-own-base:f16", "digest": "54d924270cd8f2184b6e1ffcaedfd7b2969a0a99fc3eb7d9f1b96324e59d9743"},
+    "lfm3_ft_s42": {"tag": "lfm3-qasper-ft:f16", "digest": "a49f426bfe10c0e327632526f0bcf6e7225021344b6dd17ae2fd73235c78ab42"},
+    "lfm3_ft_s43": {"tag": "lfm3-qasper-ft-s43:f16", "digest": "c9b656297da3a1549d6bfa77fb2c815427764bc357db6aa743575fb655867861"},
+    "lfm3_ft_s44": {"tag": "lfm3-qasper-ft-s44:f16", "digest": "4228bf9f5663f8158a9043ea5c10ed8c40e4d86012a3bf68d3fe22ba7d8dc76b"},
+    "lfm3_replay": {"tag": "lfm3-qasper-ft-replay:f16", "digest": "9df2c02bdcc3cd2e15848e5096a2e55dfb6e56bff1424cf16d7724e3d9df7667"}
+  },
+  "generation": {
+    "options": {"temperature": 0, "seed": 42, "num_ctx": 8192, "num_predict": 2048},
+    "ministral": "raw prompts rendered as in training, four requests at a time (as both Ministral batteries)",
+    "lfm3": "templated prompts with think:false, one request at a time (as the LFM3 robustness battery)",
+    "server": "private Ollama server on 127.0.0.1:11435; OLLAMA_MAX_LOADED_MODELS=1, OLLAMA_KV_CACHE_TYPE=q8_0, OLLAMA_FLASH_ATTENTION=true, OLLAMA_NOPRUNE=true",
+    "runs": "each build answers every question once; nothing is repeated, dropped or replaced after its score is seen; a failed request counts as an empty answer"
+  },
+  "scoring": "LongBench token F1, best match over every annotator's reference (the scorer of the earlier studies)",
+  "analysis": {
+    "primary": "ministral_v2_ft - ministral_base, F1 over all questions: two-sided paper-level sign-flip permutation test (10,000 draws, seed 42), alpha 0.05, with a 95% percentile bootstrap interval over papers (10,000 draws, seed 42); paper_stats of experiments/overnight/summarize_round2.py, as in the earlier studies",
+    "secondary_holm": [
+      "ministral_v2_replay - ministral_base",
+      "ministral_v1_ft - ministral_base",
+      "ministral_v2_ft - ministral_v1_ft",
+      "lfm3_ft_s42 - lfm3_base",
+      "lfm3_replay - lfm3_base"
+    ],
+    "descriptive": "LFM3 seeds 43 and 44; token precision and recall of the best-matching reference; answer length; false unanswerable answers; questions with an answerable reference only",
+    "reading": "The second recipe's gain counts as confirmed on unused papers only if the primary difference is positive with p < 0.05. The estimate and its interval are reported in either case.",
+    "expected_precision": "the half-width of the 95% interval on the Qasper test split (2.0 F1 points with 416 papers) scales to about 3.6 points with 133 papers"
+  }
+}

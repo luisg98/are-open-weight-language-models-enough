@@ -1,0 +1,79 @@
+{
+  "selected": "medium",
+  "wins": {
+    "low": 1,
+    "medium": 3
+  },
+  "selection_rule": "more benchmark scores",
+  "interpretation": "Exploratory selection on the evaluation items; not independent evidence of general superiority.",
+  "benchmarks": {
+    "gsm8k": {
+      "n": 300,
+      "low": 88.33333333333333,
+      "medium": 92.0,
+      "medium_minus_low": 3.6666666666666736,
+      "ci95": null,
+      "p_unadjusted": 0.043285250663757324,
+      "low_capped": 0,
+      "medium_capped": 0,
+      "low_empty": 1,
+      "medium_empty": 0,
+      "low_errors": 1,
+      "medium_errors": 0,
+      "p_holm_four_benchmarks": 0.1731410026550293
+    },
+    "longbench_qasper": {
+      "n": 200,
+      "low": 41.3129689536523,
+      "medium": 40.64091996428199,
+      "medium_minus_low": -0.6720489893703108,
+      "ci95": [
+        -3.72510668216658,
+        2.275731168448781
+      ],
+      "p_unadjusted": 0.6567,
+      "low_capped": 0,
+      "medium_capped": 1,
+      "low_empty": 0,
+      "medium_empty": 1,
+      "low_errors": 0,
+      "medium_errors": 0,
+      "p_holm_four_benchmarks": 0.6567
+    },
+    "longbench_multinews": {
+      "n": 200,
+      "low": 19.818143328802037,
+      "medium": 20.23229902379653,
+      "medium_minus_low": 0.4141556949944919,
+      "ci95": [
+        -0.02199426398332377,
+        0.8498089838312697
+      ],
+      "p_unadjusted": 0.0632,
+      "low_capped": 0,
+      "medium_capped": 0,
+      "low_empty": 0,
+      "medium_empty": 0,
+      "low_errors": 0,
+      "medium_errors": 0,
+      "p_holm_four_benchmarks": 0.18960000000000002
+    },
+    "ifeval": {
+      "n": 541,
+      "low": 72.82809611829944,
+      "medium": 75.23105360443623,
+      "medium_minus_low": 2.402957486136781,
+      "ci95": null,
+      "p_unadjusted": 0.3087525691928275,
+      "low_capped": 5,
+      "medium_capped": 92,
+      "low_empty": 1,
+      "medium_empty": 85,
+      "low_errors": 1,
+      "medium_errors": 1,
+      "p_holm_four_benchmarks": 0.617505138385655
+    }
+  },
+  "low_sha256": "69d0f948204e2d4666e7691e7bc54c87d3505231f5013dddff6063bb07dd79fe",
+  "medium_sha256": "0475b1e3d98d716e80c0de7e187f95eba553bf776d86c3d3d47eaf60020a8133"
+}

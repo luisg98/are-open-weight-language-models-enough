@@ -1,0 +1,1002 @@
+{
+  "items": 2000,
+  "exam_groups": 665,
+  "choice_questions": 1718,
+  "runs": {
+    "qwen25_15b": {
+      "device": "iPhone 11 Pro",
+      "correct": 765,
+      "accuracy": 38.25,
+      "wilson95": [
+        36.14450901754,
+        40.400541594278785
+      ],
+      "exam_group_bootstrap95": [
+        35.981414577871426,
+        40.51440770573747
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 365,
+          "accuracy": 18.25
+        },
+        "30s": {
+          "correct": 628,
+          "accuracy": 31.4
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          468,
+          976
+        ],
+        "maths": [
+          40,
+          255
+        ],
+        "science": [
+          181,
+          569
+        ],
+        "pt": [
+          76,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          755,
+          1718
+        ],
+        "numeric_exact": [
+          3,
+          171
+        ],
+        "short_text_exact": [
+          7,
+          111
+        ]
+      },
+      "first_token_seconds_median": 10.389005187498697,
+      "latency_seconds_median": 10.720118749999529,
+      "latency_seconds_p90": 50.40882408333346,
+      "decode_tokens_per_second_median": 17.89081463860799,
+      "memory_gb_median": 1.258448832,
+      "output_tokens_median": 3.0,
+      "capped": 40,
+      "capped_correct": 0,
+      "shorter": 1960,
+      "shorter_correct": 765,
+      "unidentified": 105,
+      "campaign_reading_correct": 764,
+      "format_compliant": 1378,
+      "inference_minutes": 647.4476347805552
+    },
+    "lfm3_17b": {
+      "device": "iPhone 11 Pro",
+      "correct": 629,
+      "accuracy": 31.45,
+      "wilson95": [
+        29.45228256816585,
+        33.5188398870885
+      ],
+      "exam_group_bootstrap95": [
+        29.34831427369287,
+        33.577031781407726
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 6,
+          "accuracy": 0.3
+        },
+        "30s": {
+          "correct": 106,
+          "accuracy": 5.3
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          375,
+          976
+        ],
+        "maths": [
+          68,
+          255
+        ],
+        "science": [
+          133,
+          569
+        ],
+        "pt": [
+          53,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          603,
+          1718
+        ],
+        "numeric_exact": [
+          25,
+          171
+        ],
+        "short_text_exact": [
+          1,
+          111
+        ]
+      },
+      "first_token_seconds_median": 11.372537083334464,
+      "latency_seconds_median": 64.45969727083502,
+      "latency_seconds_p90": 88.03323379166659,
+      "decode_tokens_per_second_median": 9.150940265468762,
+      "memory_gb_median": 1.352730728,
+      "output_tokens_median": 492.0,
+      "capped": 963,
+      "capped_correct": 60,
+      "shorter": 1037,
+      "shorter_correct": 569,
+      "unidentified": 853,
+      "campaign_reading_correct": 629,
+      "format_compliant": 14,
+      "inference_minutes": 2045.5023545152783
+    },
+    "lfm25_12b": {
+      "device": "iPhone 11 Pro",
+      "correct": 507,
+      "accuracy": 25.35,
+      "wilson95": [
+        23.49199663690994,
+        27.30251379554395
+      ],
+      "exam_group_bootstrap95": [
+        23.419877959592643,
+        27.277227722772277
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 145,
+          "accuracy": 7.25
+        },
+        "30s": {
+          "correct": 435,
+          "accuracy": 21.75
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          309,
+          976
+        ],
+        "maths": [
+          43,
+          255
+        ],
+        "science": [
+          114,
+          569
+        ],
+        "pt": [
+          41,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          496,
+          1718
+        ],
+        "numeric_exact": [
+          10,
+          171
+        ],
+        "short_text_exact": [
+          1,
+          111
+        ]
+      },
+      "first_token_seconds_median": 8.202952291663678,
+      "latency_seconds_median": 13.612830395843048,
+      "latency_seconds_p90": 41.26632991665974,
+      "decode_tokens_per_second_median": 15.015174728254603,
+      "memory_gb_median": 0.88351728,
+      "output_tokens_median": 47.0,
+      "capped": 57,
+      "capped_correct": 7,
+      "shorter": 1943,
+      "shorter_correct": 500,
+      "unidentified": 313,
+      "campaign_reading_correct": 507,
+      "format_compliant": 182,
+      "inference_minutes": 644.7031347680636
+    },
+    "llama32_1b": {
+      "device": "iPhone 11 Pro",
+      "correct": 447,
+      "accuracy": 22.35,
+      "wilson95": [
+        20.57823181059618,
+        24.22778090572633
+      ],
+      "exam_group_bootstrap95": [
+        20.338096749350868,
+        24.34126448483739
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 204,
+          "accuracy": 10.2
+        },
+        "30s": {
+          "correct": 402,
+          "accuracy": 20.1
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          267,
+          976
+        ],
+        "maths": [
+          29,
+          255
+        ],
+        "science": [
+          126,
+          569
+        ],
+        "pt": [
+          25,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          447,
+          1718
+        ],
+        "numeric_exact": [
+          0,
+          171
+        ],
+        "short_text_exact": [
+          0,
+          111
+        ]
+      },
+      "first_token_seconds_median": 7.670894104161562,
+      "latency_seconds_median": 12.18305889583462,
+      "latency_seconds_p90": 38.97386929166532,
+      "decode_tokens_per_second_median": 27.069306669915804,
+      "memory_gb_median": 1.128294408,
+      "output_tokens_median": 82.0,
+      "capped": 165,
+      "capped_correct": 7,
+      "shorter": 1835,
+      "shorter_correct": 440,
+      "unidentified": 492,
+      "campaign_reading_correct": 376,
+      "format_compliant": 27,
+      "inference_minutes": 602.4342437770788
+    },
+    "qwen25_3b": {
+      "device": "iPhone 14 Pro",
+      "correct": 886,
+      "accuracy": 44.3,
+      "wilson95": [
+        42.13596675291286,
+        46.485887586437535
+      ],
+      "exam_group_bootstrap95": [
+        41.9270506832999,
+        46.79985484365992
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 759,
+          "accuracy": 37.95
+        },
+        "30s": {
+          "correct": 885,
+          "accuracy": 44.25
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          553,
+          976
+        ],
+        "maths": [
+          43,
+          255
+        ],
+        "science": [
+          206,
+          569
+        ],
+        "pt": [
+          84,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          877,
+          1718
+        ],
+        "numeric_exact": [
+          6,
+          171
+        ],
+        "short_text_exact": [
+          3,
+          111
+        ]
+      },
+      "first_token_seconds_median": 2.7996075416594977,
+      "latency_seconds_median": 3.2548674791623853,
+      "latency_seconds_p90": 13.145904166666696,
+      "decode_tokens_per_second_median": 15.770005613731119,
+      "memory_gb_median": 2.218895464,
+      "output_tokens_median": 3.0,
+      "capped": 0,
+      "capped_correct": 0,
+      "shorter": 2000,
+      "shorter_correct": 886,
+      "unidentified": 85,
+      "campaign_reading_correct": 886,
+      "format_compliant": 1186,
+      "inference_minutes": 175.66464153331927
+    },
+    "llama32_3b": {
+      "device": "iPhone 14 Pro",
+      "correct": 716,
+      "accuracy": 35.8,
+      "wilson95": [
+        33.72798270959845,
+        37.92646143404639
+      ],
+      "exam_group_bootstrap95": [
+        33.43943662205087,
+        38.17721830766352
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 622,
+          "accuracy": 31.1
+        },
+        "30s": {
+          "correct": 715,
+          "accuracy": 35.75
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          478,
+          976
+        ],
+        "maths": [
+          24,
+          255
+        ],
+        "science": [
+          153,
+          569
+        ],
+        "pt": [
+          61,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          711,
+          1718
+        ],
+        "numeric_exact": [
+          0,
+          171
+        ],
+        "short_text_exact": [
+          5,
+          111
+        ]
+      },
+      "first_token_seconds_median": 3.2290036041704298,
+      "latency_seconds_median": 3.438401375000467,
+      "latency_seconds_p90": 15.626882041688077,
+      "decode_tokens_per_second_median": 17.60007568839601,
+      "memory_gb_median": 2.696923384,
+      "output_tokens_median": 3.0,
+      "capped": 15,
+      "capped_correct": 0,
+      "shorter": 1985,
+      "shorter_correct": 716,
+      "unidentified": 260,
+      "campaign_reading_correct": 715,
+      "format_compliant": 1450,
+      "inference_minutes": 205.03089618610684
+    },
+    "lfm25_26b": {
+      "device": "iPhone 14 Pro",
+      "correct": 620,
+      "accuracy": 31.0,
+      "wilson95": [
+        29.011111355239727,
+        33.06173644259491
+      ],
+      "exam_group_bootstrap95": [
+        28.852956038403235,
+        33.119014958771416
+      ],
+      "within_deadline": {
+        "10s": {
+          "correct": 44,
+          "accuracy": 2.2
+        },
+        "30s": {
+          "correct": 205,
+          "accuracy": 10.25
+        }
+      },
+      "areas": {
+        "humanities_social": [
+          353,
+          976
+        ],
+        "maths": [
+          77,
+          255
+        ],
+        "science": [
+          129,
+          569
+        ],
+        "pt": [
+          61,
+          200
+        ]
+      },
+      "correct_by_type": {
+        "choice_exact": [
+          595,
+          1718
+        ],
+        "numeric_exact": [
+          23,
+          171
+        ],
+        "short_text_exact": [
+          2,
+          111
+        ]
+      },
+      "first_token_seconds_median": 2.4506701458303723,
+      "latency_seconds_median": 51.704732645834156,
+      "latency_seconds_p90": 63.21376987500116,
+      "decode_tokens_per_second_median": 9.018678321760994,
+      "memory_gb_median": 1.88394104,
+      "output_tokens_median": 482.5,
+      "capped": 948,
+      "capped_correct": 77,
+      "shorter": 1052,
+      "shorter_correct": 543,
+      "unidentified": 885,
+      "campaign_reading_correct": 610,
+      "format_compliant": 32,
+      "inference_minutes": 1511.1386247854177
+    }
+  },
+  "same_phone_pairs": [
+    {
+      "a": "qwen25_15b",
+      "b": "lfm3_17b",
+      "difference": 6.800000000000001,
+      "mcnemar_p": 2.7431407338719123e-07,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 1.097256293548765e-06,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "qwen25_15b",
+      "b": "lfm25_12b",
+      "difference": 12.9,
+      "mcnemar_p": 1.247592540544418e-20,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 8.733147783810926e-20,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "qwen25_15b",
+      "b": "llama32_1b",
+      "difference": 15.9,
+      "mcnemar_p": 7.421165966371014e-35,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 6.679049369733913e-34,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "lfm3_17b",
+      "b": "lfm25_12b",
+      "difference": 6.1,
+      "mcnemar_p": 2.166802455422518e-06,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 6.500407366267554e-06,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "lfm3_17b",
+      "b": "llama32_1b",
+      "difference": 9.1,
+      "mcnemar_p": 3.6300189912979244e-12,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 1.815009495648962e-11,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "lfm25_12b",
+      "b": "llama32_1b",
+      "difference": 3.0,
+      "mcnemar_p": 0.020392567360271095,
+      "exam_group_p": 0.020897910208979104,
+      "mcnemar_holm": 0.020392567360271095,
+      "exam_group_holm": 0.020897910208979104
+    },
+    {
+      "a": "qwen25_3b",
+      "b": "llama32_3b",
+      "difference": 8.5,
+      "mcnemar_p": 2.923556006113757e-12,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 1.7541336036682543e-11,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "qwen25_3b",
+      "b": "lfm25_26b",
+      "difference": 13.3,
+      "mcnemar_p": 9.106050800814338e-24,
+      "exam_group_p": 9.999000099990002e-05,
+      "mcnemar_holm": 7.28484064065147e-23,
+      "exam_group_holm": 0.0008999100089991002
+    },
+    {
+      "a": "llama32_3b",
+      "b": "lfm25_26b",
+      "difference": 4.8,
+      "mcnemar_p": 0.0002865182347991479,
+      "exam_group_p": 0.0007999200079992001,
+      "mcnemar_holm": 0.0005730364695982958,
+      "exam_group_holm": 0.0015998400159984002
+    }
+  ],
+  "representativeness": {
+    "desktop": {
+      "amalia_dpo": {
+        "edition": 48.41186211049225,
+        "sample": 48.55,
+        "sample_minus_edition": 0.13813788950774608,
+        "sample_reweighted": 48.7087038185354
+      },
+      "eurollm9": {
+        "edition": 46.72587686286317,
+        "sample": 46.550000000000004,
+        "sample_minus_edition": -0.17587686286316284,
+        "sample_reweighted": 46.58376688814808
+      },
+      "qwen35_9b": {
+        "edition": 69.24582267048021,
+        "sample": 69.3,
+        "sample_minus_edition": 0.054177329519788486,
+        "sample_reweighted": 69.33700867631735
+      },
+      "ministral3_8b": {
+        "edition": 60.620201716092126,
+        "sample": 61.75000000000001,
+        "sample_minus_edition": 1.1297982839078813,
+        "sample_reweighted": 61.91186914451071
+      },
+      "nemotron9b": {
+        "edition": 57.24823122083396,
+        "sample": 57.3,
+        "sample_minus_edition": 0.05176877916603928,
+        "sample_reweighted": 57.400295723373276
+      },
+      "llama31_8b": {
+        "edition": 39.0185157308445,
+        "sample": 39.15,
+        "sample_minus_edition": 0.13148426915550004,
+        "sample_reweighted": 39.25392876707649
+      }
+    },
+    "phones_reweighted": {
+      "qwen25_15b": 38.314505287154496,
+      "lfm3_17b": 31.478632030589377,
+      "lfm25_12b": 25.43788248743152,
+      "llama32_1b": 22.449750245312835,
+      "qwen25_3b": 44.41668499800478,
+      "llama32_3b": 35.89516591889366,
+      "lfm25_26b": 31.091491997781805
+    },
+    "same_phone_differences": [
+      {
+        "a": "qwen25_15b",
+        "b": "lfm3_17b",
+        "difference": 6.800000000000001,
+        "reweighted": 6.835873256565119
+      },
+      {
+        "a": "qwen25_15b",
+        "b": "lfm25_12b",
+        "difference": 12.9,
+        "reweighted": 12.876622799722977
+      },
+      {
+        "a": "qwen25_15b",
+        "b": "llama32_1b",
+        "difference": 15.9,
+        "reweighted": 15.864755041841661
+      },
+      {
+        "a": "lfm3_17b",
+        "b": "lfm25_12b",
+        "difference": 6.1,
+        "reweighted": 6.040749543157858
+      },
+      {
+        "a": "lfm3_17b",
+        "b": "llama32_1b",
+        "difference": 9.1,
+        "reweighted": 9.028881785276543
+      },
+      {
+        "a": "lfm25_12b",
+        "b": "llama32_1b",
+        "difference": 3.0,
+        "reweighted": 2.9881322421186844
+      },
+      {
+        "a": "qwen25_3b",
+        "b": "llama32_3b",
+        "difference": 8.5,
+        "reweighted": 8.521519079111123
+      },
+      {
+        "a": "qwen25_3b",
+        "b": "lfm25_26b",
+        "difference": 13.3,
+        "reweighted": 13.325193000222978
+      },
+      {
+        "a": "llama32_3b",
+        "b": "lfm25_26b",
+        "difference": 4.8,
+        "reweighted": 4.803673921111855
+      }
+    ]
+  },
+  "prompt_length_quarters": {
+    "qwen25_15b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 112,
+        "prompt_tokens_max": 193,
+        "prompt_tokens_median": 166.0,
+        "first_token_seconds_median": 6.682869395834132,
+        "latency_seconds_median": 7.05624302083379,
+        "output_tokens_median": 3.0,
+        "correct": 226,
+        "capped": 1
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 193,
+        "prompt_tokens_max": 249,
+        "prompt_tokens_median": 216.0,
+        "first_token_seconds_median": 9.044206854166987,
+        "latency_seconds_median": 9.174258208331594,
+        "output_tokens_median": 3.0,
+        "correct": 184,
+        "capped": 8
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 249,
+        "prompt_tokens_max": 421,
+        "prompt_tokens_median": 301.0,
+        "first_token_seconds_median": 13.058247500001016,
+        "latency_seconds_median": 13.227641395835235,
+        "output_tokens_median": 3.0,
+        "correct": 159,
+        "capped": 27
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 421,
+        "prompt_tokens_max": 2215,
+        "prompt_tokens_median": 948.0,
+        "first_token_seconds_median": 43.06874929166406,
+        "latency_seconds_median": 44.13224037500186,
+        "output_tokens_median": 3.0,
+        "correct": 196,
+        "capped": 4
+      }
+    ],
+    "lfm3_17b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 110,
+        "prompt_tokens_max": 185,
+        "prompt_tokens_median": 161.0,
+        "first_token_seconds_median": 7.222603625001284,
+        "latency_seconds_median": 45.202262479167075,
+        "output_tokens_median": 345.0,
+        "correct": 219,
+        "capped": 161
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 185,
+        "prompt_tokens_max": 238,
+        "prompt_tokens_median": 207.5,
+        "first_token_seconds_median": 9.926990895833114,
+        "latency_seconds_median": 62.79033304166478,
+        "output_tokens_median": 485.5,
+        "correct": 172,
+        "capped": 234
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 239,
+        "prompt_tokens_max": 395,
+        "prompt_tokens_median": 287.0,
+        "first_token_seconds_median": 12.976634062499215,
+        "latency_seconds_median": 68.06415285416733,
+        "output_tokens_median": 512.0,
+        "correct": 124,
+        "capped": 297
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 395,
+        "prompt_tokens_max": 2120,
+        "prompt_tokens_median": 896.0,
+        "first_token_seconds_median": 41.7582203333335,
+        "latency_seconds_median": 81.33051854166843,
+        "output_tokens_median": 512.0,
+        "correct": 114,
+        "capped": 271
+      }
+    ],
+    "lfm25_12b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 120,
+        "prompt_tokens_max": 206,
+        "prompt_tokens_median": 178.0,
+        "first_token_seconds_median": 5.961372270832953,
+        "latency_seconds_median": 9.97093464583304,
+        "output_tokens_median": 68.5,
+        "correct": 163,
+        "capped": 29
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 206,
+        "prompt_tokens_max": 264,
+        "prompt_tokens_median": 229.0,
+        "first_token_seconds_median": 7.170944916662847,
+        "latency_seconds_median": 10.698323104166775,
+        "output_tokens_median": 53.5,
+        "correct": 144,
+        "capped": 12
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 264,
+        "prompt_tokens_max": 435,
+        "prompt_tokens_median": 319.0,
+        "first_token_seconds_median": 10.033250145839702,
+        "latency_seconds_median": 13.685219395832974,
+        "output_tokens_median": 45.5,
+        "correct": 94,
+        "capped": 14
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 435,
+        "prompt_tokens_max": 3548,
+        "prompt_tokens_median": 1005.5,
+        "first_token_seconds_median": 33.13414289584034,
+        "latency_seconds_median": 35.4810706666608,
+        "output_tokens_median": 19.0,
+        "correct": 106,
+        "capped": 2
+      }
+    ],
+    "llama32_1b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 116,
+        "prompt_tokens_max": 196,
+        "prompt_tokens_median": 170.0,
+        "first_token_seconds_median": 5.6620960000072955,
+        "latency_seconds_median": 8.0062369999996,
+        "output_tokens_median": 81.0,
+        "correct": 147,
+        "capped": 30
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 196,
+        "prompt_tokens_max": 250,
+        "prompt_tokens_median": 219.5,
+        "first_token_seconds_median": 6.679412041663454,
+        "latency_seconds_median": 9.81069131249933,
+        "output_tokens_median": 84.5,
+        "correct": 132,
+        "capped": 41
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 250,
+        "prompt_tokens_max": 415,
+        "prompt_tokens_median": 301.0,
+        "first_token_seconds_median": 9.629111833329262,
+        "latency_seconds_median": 13.046117666672217,
+        "output_tokens_median": 96.0,
+        "correct": 87,
+        "capped": 49
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 415,
+        "prompt_tokens_max": 2144,
+        "prompt_tokens_median": 945.5,
+        "first_token_seconds_median": 31.47749075000138,
+        "latency_seconds_median": 35.44188587500139,
+        "output_tokens_median": 66.0,
+        "correct": 81,
+        "capped": 45
+      }
+    ],
+    "qwen25_3b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 112,
+        "prompt_tokens_max": 193,
+        "prompt_tokens_median": 166.0,
+        "first_token_seconds_median": 1.8407741875125794,
+        "latency_seconds_median": 2.058805166670936,
+        "output_tokens_median": 5.0,
+        "correct": 269,
+        "capped": 0
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 193,
+        "prompt_tokens_max": 249,
+        "prompt_tokens_median": 216.0,
+        "first_token_seconds_median": 2.4536384791535966,
+        "latency_seconds_median": 2.7093966666689084,
+        "output_tokens_median": 3.0,
+        "correct": 219,
+        "capped": 0
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 249,
+        "prompt_tokens_max": 421,
+        "prompt_tokens_median": 301.0,
+        "first_token_seconds_median": 3.42609358332993,
+        "latency_seconds_median": 3.7965223958267416,
+        "output_tokens_median": 5.0,
+        "correct": 179,
+        "capped": 0
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 421,
+        "prompt_tokens_max": 2215,
+        "prompt_tokens_median": 948.0,
+        "first_token_seconds_median": 10.737475062494923,
+        "latency_seconds_median": 11.17148091668787,
+        "output_tokens_median": 3.0,
+        "correct": 219,
+        "capped": 0
+      }
+    ],
+    "llama32_3b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 116,
+        "prompt_tokens_max": 196,
+        "prompt_tokens_median": 170.0,
+        "first_token_seconds_median": 2.0283092291792855,
+        "latency_seconds_median": 2.2635931666663964,
+        "output_tokens_median": 3.0,
+        "correct": 217,
+        "capped": 0
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 196,
+        "prompt_tokens_max": 250,
+        "prompt_tokens_median": 219.5,
+        "first_token_seconds_median": 2.8036756458404852,
+        "latency_seconds_median": 2.9346473750119912,
+        "output_tokens_median": 3.0,
+        "correct": 182,
+        "capped": 2
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 250,
+        "prompt_tokens_max": 415,
+        "prompt_tokens_median": 301.0,
+        "first_token_seconds_median": 3.7919749374996172,
+        "latency_seconds_median": 4.165219791670097,
+        "output_tokens_median": 3.0,
+        "correct": 152,
+        "capped": 10
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 415,
+        "prompt_tokens_max": 2144,
+        "prompt_tokens_median": 945.5,
+        "first_token_seconds_median": 12.13402464583487,
+        "latency_seconds_median": 12.607929020836309,
+        "output_tokens_median": 3.0,
+        "correct": 165,
+        "capped": 3
+      }
+    ],
+    "lfm25_26b": [
+      {
+        "n": 500,
+        "prompt_tokens_min": 110,
+        "prompt_tokens_max": 185,
+        "prompt_tokens_median": 161.0,
+        "first_token_seconds_median": 1.6310294374943624,
+        "latency_seconds_median": 44.8286179583356,
+        "output_tokens_median": 396.5,
+        "correct": 218,
+        "capped": 181
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 185,
+        "prompt_tokens_max": 238,
+        "prompt_tokens_median": 207.5,
+        "first_token_seconds_median": 2.1073554166650865,
+        "latency_seconds_median": 52.20245112500743,
+        "output_tokens_median": 512.0,
+        "correct": 148,
+        "capped": 305
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 239,
+        "prompt_tokens_max": 395,
+        "prompt_tokens_median": 287.0,
+        "first_token_seconds_median": 2.954838104175451,
+        "latency_seconds_median": 53.149306020829044,
+        "output_tokens_median": 512.0,
+        "correct": 104,
+        "capped": 300
+      },
+      {
+        "n": 500,
+        "prompt_tokens_min": 395,
+        "prompt_tokens_max": 2120,
+        "prompt_tokens_median": 896.0,
+        "first_token_seconds_median": 8.513185166668336,
+        "latency_seconds_median": 40.17277885416115,
+        "output_tokens_median": 287.0,
+        "correct": 150,
+        "capped": 162
+      }
+    ]
+  }
+}

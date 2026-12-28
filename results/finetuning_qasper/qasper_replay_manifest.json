@@ -1,0 +1,59 @@
+{
+  "study_id": "qasper_lfm3_ft_robustness_20261210",
+  "model": "lfm3-qasper-own-base:f16",
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "no_robots": {
+    "repo": "HuggingFaceH4/no_robots",
+    "revision": "e6f9a4ac5c37faeb744ba9ecf0473184d7f8105b",
+    "sha256": "76d64120a2ab20eb85d6b22bdced5b1ec638a6213a97004741006745c92489ef"
+  },
+  "per_source": {
+    "gsm8k_train": {
+      "tried": 1347,
+      "kept": 1147,
+      "rejected": {
+        "done_reason=length": 99,
+        "wrong_answer": 101
+      },
+      "target_tokens": {
+        "mean": 252.71578029642546,
+        "median": 207,
+        "max": 1014
+      }
+    },
+    "no_robots": {
+      "tried": 1252,
+      "kept": 1147,
+      "rejected": {
+        "done_reason=length": 85,
+        "empty": 20
+      },
+      "target_tokens": {
+        "mean": 347.4149956408021,
+        "median": 289,
+        "max": 1023
+      }
+    }
+  },
+  "no_robots_categories": {
+    "Brainstorm": 140,
+    "Classify": 41,
+    "Closed QA": 36,
+    "Coding": 41,
+    "Extract": 22,
+    "Generation": 573,
+    "Open QA": 156,
+    "Rewrite": 78,
+    "Summarize": 60
+  },
+  "examples": 2294,
+  "sha256": {
+    "replay.jsonl": "0efb026a79ba7c03e2feece342d06678e55e5261529def4443e8b88409cf23af",
+    "replay_generations.jsonl": "747703001065c4a228be748fd0d0ecc8872d8e029dac17a3e6b7eba2099787a1"
+  }
+}

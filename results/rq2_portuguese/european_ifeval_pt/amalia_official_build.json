@@ -1,0 +1,20 @@
+{
+  "hf_snapshot": "c4614b9b5c7b4fe303fa20902e692fc7dface640",
+  "llama_cpp_commit": "1f1e6cb26a478c772d8d1c1d456f62ecd1a3be6c",
+  "quantizer": "llama-bin-b12870",
+  "template_from": "hf.co/duarteocarmo/AMALIA-9B-0626-DPO-GGUF:Q4_K_M",
+  "f16_sha256": "703e91123940cb4ebf8f17cf94307986e872b1d6e4d7561e80a0841d2bc9c35e",
+  "builds": {
+    "Q4_K_M": {
+      "tag": "amalia-official:q4_K_M",
+      "gguf_sha256": "27cff16965d4b175b9c0250c47d8e6e1966a516efea2b7f452213721f85b14f8",
+      "ollama_digest": "cad5fc30df8f201d85d500d7eedaf5b0aa9af3c4e135ddcf780e1af0eee800cb"
+    },
+    "Q8_0": {
+      "tag": "amalia-official:q8_0",
+      "gguf_sha256": "4100fb8da501f423a23184a020c7d249a8706592338ecfcaf67958c4751e88cc",
+      "ollama_digest": "029c03cf31afdab3d61b9713c99846640fc0073566effa2af9fa15d0b3302102"
+    }
+  },
+  "created_utc": "2026-12-03T15:43:52.317901+00:00"
+}

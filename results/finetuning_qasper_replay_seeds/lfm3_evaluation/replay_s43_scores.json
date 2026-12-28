@@ -1,0 +1,15 @@
+{
+  "scores": {
+    "qasper200:score": 45.52950746665055,
+    "gsm8k300:ai2": 84.33333333333334,
+    "gsm8k300:strict": 52.33333333333333,
+    "ifeval541:strict": 73.19778188539742,
+    "ifeval541:loose": 77.07948243992607,
+    "qasper_test:score": 56.09230847320617,
+    "multinews200:score": 21.97362616313233,
+    "euroifeval541:strict": 61.367837338262476,
+    "eummlu527:exact": 48.95635673624288,
+    "eummlu527:first_char": 49.146110056926
+  },
+  "errors": 0
+}

@@ -1,0 +1,46 @@
+{
+  "study_id": "qasper_lfm3_rag_ft_20261201",
+  "finished_utc": "2026-12-11T00:18:16.788027+00:00",
+  "probe_only": false,
+  "seed": 43,
+  "replay": false,
+  "steps": 288,
+  "train_examples": 2294,
+  "val_examples": 299,
+  "trainable_params": 16468736,
+  "total_params": 1745270272,
+  "tokens_processed": 15717706,
+  "train_time_s": 21222.293303900005,
+  "tokens_per_s": 740.6224094128211,
+  "peak_allocated_vram_gib": 14.088359355926514,
+  "idle_gpu_power_w": 9.95,
+  "power_samples": 163908,
+  "mean_gpu_power_w": 94.99438990165216,
+  "gross_gpu_energy_j": 2015382.0890165328,
+  "net_gpu_energy_j": 1804220.2706427276,
+  "history": [
+    {
+      "epoch": 1,
+      "val_loss": 1.1153770024661833,
+      "step": 144,
+      "elapsed_s": 12811.0592034,
+      "adapter": "~\\.cache\\qasper-ft\\work\\lora_s43\\epoch_1"
+    },
+    {
+      "epoch": 2,
+      "val_loss": 1.09410124939541,
+      "step": 288,
+      "elapsed_s": 21222.293285099993,
+      "adapter": "~\\.cache\\qasper-ft\\work\\lora_s43\\epoch_2"
+    }
+  ],
+  "selected": {
+    "epoch": 2,
+    "val_loss": 1.09410124939541,
+    "step": 288,
+    "elapsed_s": 21222.293285099993,
+    "adapter": "~\\.cache\\qasper-ft\\work\\lora_s43\\epoch_2"
+  },
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti"
+}
