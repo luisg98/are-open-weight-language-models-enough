@@ -5742,7 +5742,10 @@
     "ttft_p95_s": 6.507462542195569,
     "peak_rss_gib": 8.300399780273438,
     "peak_delta_rss_gib": 0.136932373046875,
-    "mean_latency_s": 3.6549560457588175
+    "mean_latency_s": 3.6549560457588175,
+    "median_latency_s": 2.3365257089899387,
+    "p95_latency_s": 9.070665516611186,
+    "mean_output_tokens": 231.39857651245552
    },
    "lfm3_1_7b": {
     "tokens_per_second_median": 91.74257624991861,
@@ -5751,7 +5754,10 @@
     "ttft_p95_s": 12.58950827049845,
     "peak_rss_gib": 4.2142333984375,
     "peak_delta_rss_gib": 0.17791748046875,
-    "mean_latency_s": 9.146227161540878
+    "mean_latency_s": 9.146227161540878,
+    "median_latency_s": 6.912467416957952,
+    "p95_latency_s": 24.481210941995958,
+    "mean_output_tokens": 708.9836298932385
    },
    "qwen35_4b_inst": {
     "tokens_per_second_median": 37.72810082318595,
@@ -5760,7 +5766,10 @@
     "ttft_p95_s": 16.173980408988427,
     "peak_rss_gib": 12.718765258789062,
     "peak_delta_rss_gib": 0.5643768310546875,
-    "mean_latency_s": 9.98313784822598
+    "mean_latency_s": 9.98313784822598,
+    "median_latency_s": 7.020361999981105,
+    "p95_latency_s": 24.674552833416957,
+    "mean_output_tokens": 246.02350427350427
    },
    "phi4_mini": {
     "tokens_per_second_median": 44.15790868144485,
@@ -5769,7 +5778,10 @@
     "ttft_p95_s": 14.790567916783038,
     "peak_rss_gib": 14.433853149414062,
     "peak_delta_rss_gib": 0.996124267578125,
-    "mean_latency_s": 9.580612017607894
+    "mean_latency_s": 9.580612017607894,
+    "median_latency_s": 5.055612291995203,
+    "p95_latency_s": 47.683468308195,
+    "mean_output_tokens": 294.14021352313165
    },
    "gemma4_e4b": {
     "tokens_per_second_median": 37.664783427495294,
@@ -5778,7 +5790,10 @@
     "ttft_p95_s": 12.40046101679909,
     "peak_rss_gib": 10.650833129882812,
     "peak_delta_rss_gib": 0.2673492431640625,
-    "mean_latency_s": 10.723726102919443
+    "mean_latency_s": 10.723726102919443,
+    "median_latency_s": 7.52030012497562,
+    "p95_latency_s": 28.50147487478098,
+    "mean_output_tokens": 301.4633451957295
    },
    "ministral3_3b": {
     "tokens_per_second_median": 48.086907309051384,
@@ -5787,7 +5802,10 @@
     "ttft_p95_s": 14.520548449998023,
     "peak_rss_gib": 14.54095458984375,
     "peak_delta_rss_gib": 0.762664794921875,
-    "mean_latency_s": 10.97191285227284
+    "mean_latency_s": 10.97191285227284,
+    "median_latency_s": 7.0515346660104115,
+    "p95_latency_s": 34.695899591414474,
+    "mean_output_tokens": 385.45480427046266
    },
    "gemma4_26b_a4b": {
     "tokens_per_second_median": 33.54037518360545,
@@ -5796,7 +5814,10 @@
     "ttft_p95_s": 26.43927734182216,
     "peak_rss_gib": 17.910781860351562,
     "peak_delta_rss_gib": 0.84375,
-    "mean_latency_s": 13.011091777006722
+    "mean_latency_s": 13.011091777006722,
+    "median_latency_s": 8.05971254198812,
+    "p95_latency_s": 32.71947985781589,
+    "mean_output_tokens": 253.18803418803418
    },
    "qwen35_9b_inst": {
     "tokens_per_second_median": 22.431495522542505,
@@ -5805,7 +5826,10 @@
     "ttft_p95_s": 28.65089249218581,
     "peak_rss_gib": 16.279922485351562,
     "peak_delta_rss_gib": 0.5093536376953125,
-    "mean_latency_s": 18.0443539478628
+    "mean_latency_s": 18.0443539478628,
+    "median_latency_s": 12.255487916991115,
+    "p95_latency_s": 47.99676635859067,
+    "mean_output_tokens": 265.9950177935943
    },
    "llama31_8b": {
     "tokens_per_second_median": 24.379188952951452,
@@ -5814,7 +5838,10 @@
     "ttft_p95_s": 29.683768458402483,
     "peak_rss_gib": 14.07098388671875,
     "peak_delta_rss_gib": 1.1378021240234375,
-    "mean_latency_s": 18.170627195439057
+    "mean_latency_s": 18.170627195439057,
+    "median_latency_s": 14.118139625003096,
+    "p95_latency_s": 56.74863109938451,
+    "mean_output_tokens": 305.8405693950178
    },
    "gptoss_20b": {
     "tokens_per_second_median": 31.61848994636373,
@@ -5823,7 +5850,10 @@
     "ttft_p95_s": 17.959173695539356,
     "peak_rss_gib": 15.026504516601562,
     "peak_delta_rss_gib": 0.2761688232421875,
-    "mean_latency_s": 14.396912194547898
+    "mean_latency_s": 14.396912194547898,
+    "median_latency_s": 10.113414084014948,
+    "p95_latency_s": 37.610728866391575,
+    "mean_output_tokens": 352.42236467236467
    }
   },
   "seconds_per_correct": {

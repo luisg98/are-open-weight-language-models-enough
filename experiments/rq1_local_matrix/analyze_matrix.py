@@ -557,7 +557,9 @@ def cost(cells, quality: dict) -> dict:
             "ttft_median_s": float(np.median(ttft)), "ttft_p95_s": float(np.quantile(ttft, .95)),
             "peak_rss_gib": float(peak.max()) / 2 ** 30,
             "peak_delta_rss_gib": float((peak - base).max()) / 2 ** 30 if len(base) == len(peak) else None,
-            "mean_latency_s": lat_mean[m]}
+            "mean_latency_s": lat_mean[m],
+            "median_latency_s": float(np.median(lat)), "p95_latency_s": float(np.quantile(lat, .95)),
+            "mean_output_tokens": float(np.mean([d["out_tokens"] for d in recs if d["out_tokens"]]))}
         out["seconds_per_correct"][m] = {}
         for b in ("humaneval_plus", "gsm8k", "ifeval"):
             recs_b = cells[(m, b)]
