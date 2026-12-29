@@ -67,6 +67,7 @@ Paths in the second column are under `experiments/`, except the last row. Paths 
 |---|---|---|
 | **Laptop** (M1 Pro): scores, tests and latency of ten configurations | `rq1_local_matrix/analyze_matrix.py` | `rq1_local_matrix/matrix_analysis_10models.json` |
 | Laptop: GSM8K with the AI2 verifier, and the summaries that depend on it | `rq1_local_matrix/gsm8k_ai2_audit.py`, `gsm8k_ai2_effects.py` | `rq1_local_matrix/gsm8k_ai2_*.json` |
+| Laptop: GSM8K without the stop string of the harness, on the three builds that it cut, and what the repeats change in the ranking | `rq1_local_matrix/laptop_gsm8k_nostop.py`, `gsm8k_nostop_effects.py` | `rq1_local_matrix/laptop_gsm8k_nostop_20261229/` |
 | Laptop: AMALIA as the eleventh configuration | `rq1_local_matrix/analyze_amalia_extension.py` | `rq1_local_matrix/matrix_analysis_amalia.json` |
 | Laptop: items solved by deadline | `rq1_local_matrix/time_budgets.py` | `rq1_local_matrix/time_budgets.json` |
 | Laptop: size and quality, minimum detectable differences | `rq1_local_matrix/size_quality_uncertainty.py`, `qasper_paper_mde.py`, `paired_tests_paper_level.py` | `rq1_local_matrix/size_quality_uncertainty_20261209.json` and two others |
@@ -102,7 +103,7 @@ results/               archived answers, protocols and result files
 thesis_tables/         LaTeX tables written by the scripts
 ```
 
-The archived answers are JSON Lines files (`.jsonl`), one line per question. Most hold the identifier of the question, the text of the answer, its score, the number of tokens and the times. The laptop answers are inside two `.tar.gz` files, which the scripts read directly. Each study also keeps the identity of its models (Ollama digest or SHA-256 of the weights) and its settings.
+The archived answers are JSON Lines files (`.jsonl`), one line per question. Most hold the identifier of the question, the text of the answer, its score, the number of tokens and the times. The laptop answers are inside two `.tar.gz` files, which the scripts read directly; the GSM8K repeats of 29 December are `.jsonl` files. Each study also keeps the identity of its models (Ollama digest or SHA-256 of the weights) and its settings.
 
 Names with a date, such as `strata_20261218`, give the day on which that run or file was first created.
 
@@ -123,6 +124,7 @@ The other studies have these entry points. Their first lines describe what they 
 | Study | Scripts, in order |
 |---|---|
 | Laptop matrix | `rq1_local_matrix/prepare_benchmarks.py`, `matrix_campaign.py` (macOS; HumanEval+ runs its tests in Docker) |
+| Laptop GSM8K without the stop string | `rq1_local_matrix/laptop_gsm8k_nostop.py --model llama31_8b`, and the same with `gemma4_e4b` and `lfm3_1_7b` |
 | Desktop matrix | `rq1_local_matrix/prepare_benchmarks.py`, `run_desktop_matrix.py`, `desktop_humaneval.py`, `score_desktop_humaneval.py` |
 | Document tasks | `document_tasks/prepare.py`, `run.py` |
 | EU-MMLU and European IFEval PT | `rq2_portuguese/eu_mmlu/run_phase.py`, `rq2_portuguese/european_ifeval_pt/extend_full541.py` |
@@ -147,7 +149,8 @@ The results include material from these sources, which keep their own terms:
 | [Qasper](https://allenai.org/data/qasper) (questions and reference answers) | CC BY 4.0 |
 | [XFUND](https://github.com/doc-analysis/XFUND) (labels and values of the Portuguese forms) | CC BY-NC-SA 4.0 |
 | [LongBench](https://github.com/THUDM/LongBench) | MIT |
-| [GSM8K](https://github.com/openai/grade-school-math), [HumanEval+](https://github.com/evalplus/evalplus) | MIT, Apache 2.0 |
+| [GSM8K](https://github.com/openai/grade-school-math), and the worked examples of [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness), in `results/rq1_local_matrix/laptop_gsm8k_nostop_20261229/inputs.json` | MIT (`inputs.LICENSE.txt` in that folder) |
+| [HumanEval+](https://github.com/evalplus/evalplus) | Apache 2.0 |
 | IFEval, and European IFEval in `data/european_ifeval_pt/` | Apache 2.0 (`LICENSE`, `NOTICE` and `DATA_LICENSES.md` in that folder) |
 | EU-MMLU in `data/eu_mmlu_ptpt/` | CC BY 4.0 |
 | [Epoch AI](https://epoch.ai/data) data in `published_evidence/snapshots/` | CC BY 4.0 |
