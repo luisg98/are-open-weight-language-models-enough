@@ -31,6 +31,10 @@ MEAS = HERE / "aa_mobile_measurements_20261130.csv"
 SHA = {BUILDS.name: "6a09cd17e4da397d4ec7c8d9883b5305b2e253f18321640cd42af3c84948ce6f",
        MEAS.name: "ade6d8e104d3c3e4b01877e6f1c944d12f6ea808a058040b3e5e5717f72cabf0"}
 PHONES = ["iPhone 18 Pro", "iPhone 17 Pro", "Galaxy S26 Ultra", "Pixel 11 Pro"]
+# The dense 4-bit builds of 8B to 9B parameters. LFM2.5-8B-A1B is a mixture of experts, and Gemma 4 E4B, 8B in
+# total, uses 4.5B per token.
+DENSE_8B_9B = ["granite-4-2-8b-q4km", "ministral-3-8b-q4km", "qwen3-5-9b-q4km", "mimo-v2-6-distill-qwen-9b-q4km",
+               "ornith-1-5-9b-q4_k_m", "nvidia-nemotron-nano-9b-v2-reasoning-q4km"]
 RQ1_OVERLAP = ["lfm3-1-7b-q4km", "qwen3-5-9b-q4km", "gemma-4-e4b-q4km",
                "qwen3-5-4b-q4km", "ministral-3-3b-q4km"]
 
@@ -87,17 +91,37 @@ def main():
             best = s
     print("\nScore-vs-time Pareto front:", "; ".join(front))
 
+    # The timing comparison across phones: every scored Q4_K_M build measured on all four. The two other builds
+    # measured on all four are in Q2_0.
+    def seconds(slug, phone):
+        return m[(slug, phone)][("end_to_end_latency", 1024)] / 1000
+
+    complete = {b["slug"]: b["quant"] for _, b in scored
+                if all(("end_to_end_latency", 1024) in m.get((b["slug"], p), {}) for p in PHONES)}
+    common = sorted((s for s, quant in complete.items() if quant == "Q4_K_M"), key=lambda s: seconds(s, "iPhone 17 Pro"))
+    assert (len(complete), len(common)) == (33, 31), (len(complete), len(common))
     print("\nEnd-to-end seconds at a 1,024-token prompt, by phone")
-    for slug in ["lfm3-1-7b-q4km", "lfm2-5-2-6b-q4km", "gemma-4-e2b-q4km",
-                 "gemma-4-e4b-q4km", "qwen3-5-4b-q4km",
-                 "qwen3-5-9b-q4km", "ministral-3-3b-q4km", "ministral-3-8b-q4km"]:
-        cells = []
-        for phone in PHONES:
-            d = m.get((slug, phone), {})
-            cells.append(f"{d[('end_to_end_latency', 1024)] / 1000:5.1f}" if d else "   --")
-        ratio = (m[(slug, "Pixel 11 Pro")][("end_to_end_latency", 1024)]
-                 / m[(slug, "iPhone 17 Pro")][("end_to_end_latency", 1024)])
-        print(f"{slug:30} " + " | ".join(cells) + f" | Pixel/iPhone17 {ratio:.1f}x")
+    for slug in common:
+        print(f"{slug:42} " + " | ".join(f"{seconds(slug, p):5.1f}" for p in PHONES)
+              + f" | Pixel/iPhone17 {seconds(slug, 'Pixel 11 Pro') / seconds(slug, 'iPhone 17 Pro'):.1f}x")
+
+    def times_iphone_17(slugs):
+        ratios = [seconds(s, p) / seconds(s, "iPhone 17 Pro") for s in slugs for p in PHONES[2:]]
+        return f"{len(slugs)} builds: Android phones {min(ratios):.1f} to {max(ratios):.1f} times the iPhone 17 Pro"
+
+    faster = sum(max(seconds(s, p) for p in PHONES[:2]) < min(seconds(s, p) for p in PHONES[2:]) for s in complete)
+    newer = [1 - seconds(s, "iPhone 18 Pro") / seconds(s, "iPhone 17 Pro") for s in common]
+    print(f"\nBoth iPhones faster than both Android phones with {faster} of {len(complete)} builds")
+    print(f"Q4_K_M, {times_iphone_17(common)}; iPhone 18 Pro {min(newer):.0%} to {max(newer):.0%} less, "
+          f"median {statistics.median(newer):.0%}")
+    print(f"Q2_0, {times_iphone_17([s for s in complete if s not in common])}")
+    memory = [m[(s, "iPhone 17 Pro")][("peak_memory", 1024)] / 1e9 for s in DENSE_8B_9B]
+    times = [seconds(s, "iPhone 17 Pro") for s in DENSE_8B_9B]
+    print(f"Dense 4-bit builds of 8B to 9B on the iPhone 17 Pro: {len(times)}, {min(times):.1f} to {max(times):.1f} s, "
+          f"{min(memory):.1f} to {max(memory):.1f} GB")
+    moe = next(b for b in builds if b["slug"] == "lfm2-5-8b-a1b-q4km")
+    print(f"{moe['name']}: {score(moe):.0f} points, {seconds(moe['slug'], 'iPhone 17 Pro'):.1f} s, "
+          f"{m[(moe['slug'], 'iPhone 17 Pro')][('peak_memory', 1024)] / 1e9:.1f} GB")
 
     print("\nTime to first token (s) by prompt length")
     for slug in ["lfm3-1-7b-q4km", "qwen3-5-4b-q4km"]:

@@ -1,0 +1,74 @@
+{
+  "second_pass": {
+    "gsm8k": {
+      "items": 15,
+      "answered_twice": 15,
+      "same_text": 15,
+      "same_score": 15
+    },
+    "ifeval": {
+      "items": 20,
+      "answered_twice": 20,
+      "same_text": 8,
+      "same_score": 19
+    },
+    "longbench_multinews": {
+      "items": 7,
+      "answered_twice": 6,
+      "same_text": 6,
+      "same_score": 6
+    },
+    "longbench_qasper": {
+      "items": 8,
+      "answered_twice": 7,
+      "same_text": 7,
+      "same_score": 7
+    }
+  },
+  "second_pass_by_prompt_length": {
+    "up_to_68_tokens": {
+      "items": 11,
+      "answered_twice": 11,
+      "same_text": 0,
+      "same_score": 10
+    },
+    "longer": {
+      "items": 39,
+      "answered_twice": 37,
+      "same_text": 36,
+      "same_score": 37
+    }
+  },
+  "short_prompts_by_benchmark": {
+    "ifeval": 11
+  },
+  "median_reading_ms_by_prompt_tokens": {
+    "68": 491.1,
+    "69": 284.3
+  },
+  "first_pass_ifeval_scores": {
+    "up_to_68_tokens": {
+      "items": 317,
+      "strata": 68.1,
+      "ollama": 68.8,
+      "only_strata": 23,
+      "only_ollama": 25,
+      "p": 0.885
+    },
+    "longer": {
+      "items": 224,
+      "strata": 69.2,
+      "ollama": 68.3,
+      "only_strata": 17,
+      "only_ollama": 15,
+      "p": 0.86
+    }
+  },
+  "drafted_by_prompt_lookup": {
+    "requests_with_drafts": 1041,
+    "requests": 1230,
+    "accepted_tokens": 37628,
+    "output_tokens": 894172,
+    "percent": 4.2
+  }
+}

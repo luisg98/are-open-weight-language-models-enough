@@ -1,5 +1,7 @@
 """Verify the repeated replay battery and generate the dissertation's seed table.
 
+Three series: LFM3-1.7B trained with replay and on Qasper alone, and Ministral 3 3B trained with replay.
+
 Uses the archived item-level results and the original robustness scorer.
 Run with Python, without inference or the model cache.
 """
@@ -23,14 +25,14 @@ TABLE = ROOT / "thesis_tables/ReplaySeeds.tex"
 OLD_LFM = RESULTS / "finetuning_qasper"
 OLD_MINISTRAL = RESULTS / "finetuning_qasper_ministral_v2"
 METRICS = (
-    ("qasper200:score", "LongBench Qasper (F1)"),
-    ("qasper_test:score", "Qasper test (F1)"),
+    ("qasper200:score", "LongBench Qasper"),
+    ("qasper_test:score", "Qasper test split"),
     ("gsm8k300:ai2", "GSM8K, numerical"),
     ("gsm8k300:strict", "GSM8K, strict cue"),
     ("ifeval541:strict", "IFEval, strict"),
     ("ifeval541:loose", "IFEval, loose"),
     ("euroifeval541:strict", "European IFEval PT"),
-    ("multinews200:score", "MultiNews (ROUGE-L)"),
+    ("multinews200:score", "MultiNews"),
     ("eummlu527:exact", "EU-MMLU, exact"),
     ("eummlu527:first_char", "EU-MMLU, first char."),
 )
@@ -169,37 +171,45 @@ def verify():
         close({str(s): v[metric] for s, v in ministral_scores.items()}, expected["by_seed"])
     print(f"Verified five replay runs, {5 * sum(counts.values()):,} responses, matched item IDs, "
           "training records, validation selection and all seed statistics.")
-    return {42: original_scores, **lfm_scores}, ministral_scores
+    # Qasper-only builds of LFM3, from the battery of the robustness study.
+    battery, archived = rows(historical["lfm3"]), read(OLD_LFM / "qasper_lfm3_robustness_summary.json")["battery"]["scores"]
+    alone = {}
+    for seed in (42, 43, 44):
+        alone[seed] = score(scorer, counts, [r for r in battery if r["model_key"] == f"ft_s{seed}"], references["lfm3"])
+        close(alone[seed], archived[f"ft_s{seed}"])
+    # Attempts behind Ministral's second replay set, which the note gives.
+    assert "1147 examples from each source but required 1278 GSM8K and 1365 No Robots attempts" in mini_protocol["reason"]
+    return {42: original_scores, **lfm_scores}, ministral_scores, alone
 
 
-def render(lfm, mini):
+def render(lfm, mini, alone):
     lines = [
         "% LFM3 seed 42 comes from the original replay run; the other seeds come from the repeat study.",
-        r"\begin{table}[!htbp]",
-        r"\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3.5pt}",
-        r"\begin{tabular}{@{}lcccccccc@{}}",
+        r"\begin{table}[H]",
+        r"\centering\singlespacing\footnotesize\setlength{\tabcolsep}{2.5pt}",
+        r"\begin{tabular}{@{}l" + "c" * 14 + "@{}}",  # an empty column between two series
         r"\toprule",
-        r" & \tblspan{4}{LFM3-1.7B} & \tblspan{4}{Ministral 3 3B} \\",
-        r"\cmidrule(lr){2-5}\cmidrule(lr){6-9}",
-        r"\rowcolor{tblhead}\textbf{Metric} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} \\",
+        " & " + " & & ".join(rf"\tblspan{{4}}{{\thsub{{{model}}}{{{training}}}}}" for model, training in (
+            ("LFM3-1.7B", "with replay"), ("LFM3-1.7B", "Qasper alone"), ("Ministral 3 3B", "with replay"))) + r" \\",
+        r"\cmidrule(lr){2-5}\cmidrule(lr){7-10}\cmidrule(lr){12-15}",
+        r"\rowcolor{tblhead}\textbf{Metric} & " + " & & ".join(3 * [r"\textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD}"]) + r" \\",
         r"\midrule",
     ]
     for key, label in METRICS:
-        cells = [label]
-        for group in (lfm, mini):
-            values = [v[key] for v in group.values()]
+        blocks = []
+        for series in (lfm, alone, mini):
+            values = [v[key] for v in series.values()]
             stat = summarize(values)
-            cells.extend(f"{v:.2f}" for v in values)
-            cells.append("$" + f"{stat['mean']:.2f}\\pm{stat['sample_sd']:.2f}" + "$")
-        lines.append(" & ".join(cells) + r" \\")
+            blocks.append(" & ".join([*(f"{v:.1f}" for v in values), "$" + f"{stat['mean']:.1f}\\pm{stat['sample_sd']:.1f}" + "$"]))
+        lines.append(label + " & " + " & & ".join(blocks) + r" \\")
     lines += [
         r"\bottomrule",
         r"\end{tabular}",
         r"\par\vspace{2pt}",
         r"\begin{minipage}{\linewidth}\scriptsize",
-        r"Columns 42--44 denote training seeds. Ministral's runs used its second replay set. SD is the sample standard deviation. Scores are on a 0--100 scale.",
+        r"Units as in Table~\ref{tab:ft-retention-joint}. 42--44 are training seeds, and SD is the sample standard deviation. Ministral used its second replay set, kept from 1278 GSM8K and 1365 \texttt{no\_robots} attempts (the first is not archived), and trained on Qasper alone only with seed 42.",
         r"\end{minipage}",
-        r"\caption{Replay scores across three training seeds.}",
+        r"\caption{Scores across three training seeds.}",
         r"\label{tab:replay-seeds}",
         r"\end{table}",
     ]

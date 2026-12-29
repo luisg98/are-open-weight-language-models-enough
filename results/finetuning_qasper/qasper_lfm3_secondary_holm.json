@@ -1,0 +1,158 @@
+{
+  "study": "finetuning_qasper, LFM3-1.7B, seed 42",
+  "analysis": "Post-hoc Holm adjustment of 20 secondary tests, same family as the Ministral 3 3B v2 battery",
+  "primary_test_not_in_family": {
+    "contrast": "ft - own_base",
+    "task": "qasper200:score",
+    "difference": 23.274541793248044,
+    "ci95": [
+      17.093064024478668,
+      29.49789324434356
+    ],
+    "p": 9.999000099990002e-05
+  },
+  "multinews_draws": 10000,
+  "multinews_seed": 42,
+  "tests": [
+    {
+      "contrast": "ft - own_base",
+      "task": "qasper_test:score",
+      "difference": 28.12258223148504,
+      "p": 9.999000099990002e-05,
+      "p_holm_all20": 0.0011998800119988001
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "gsm8k300:ai2",
+      "difference": -57.99999999999999,
+      "p": 7.796807359600509e-45,
+      "p_holm_all20": 1.4813933983240967e-43
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "ifeval541:strict",
+      "difference": -26.062846580406656,
+      "p": 5.782902255598328e-22,
+      "p_holm_all20": 8.726701213222908e-21
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "multinews200:score",
+      "difference": -2.4592218755012825,
+      "p": 9.999000099990002e-05,
+      "p_holm_all20": 0.0011998800119988001
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "euroifeval541:strict",
+      "difference": -23.47504621072089,
+      "p": 1.9081928249368653e-19,
+      "p_holm_all20": 2.6714699549116115e-18
+    },
+    {
+      "contrast": "ft - own_base",
+      "task": "eummlu527:exact",
+      "difference": 29.601518026565465,
+      "p": 3.3883191487016303e-34,
+      "p_holm_all20": 6.0989744676629346e-33
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "qasper200:score",
+      "difference": 23.14451020861726,
+      "p": 9.999000099990002e-05,
+      "p_holm_all20": 0.0011998800119988001
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "qasper_test:score",
+      "difference": 29.191879717637235,
+      "p": 9.999000099990002e-05,
+      "p_holm_all20": 0.0011998800119988001
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "gsm8k300:ai2",
+      "difference": -0.33333333333332993,
+      "p": 1.0,
+      "p_holm_all20": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "ifeval541:strict",
+      "difference": -0.9242144177449174,
+      "p": 0.6878853435796911,
+      "p_holm_all20": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "multinews200:score",
+      "difference": 0.7471500823289847,
+      "p": 0.0033996600339966003,
+      "p_holm_all20": 0.023797620237976203
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "euroifeval541:strict",
+      "difference": -1.6635859519408491,
+      "p": 0.41191007368097654,
+      "p_holm_all20": 1.0
+    },
+    {
+      "contrast": "ft_replay - own_base",
+      "task": "eummlu527:exact",
+      "difference": 28.6527514231499,
+      "p": 6.935860617364552e-33,
+      "p_holm_all20": 1.1790963049519738e-31
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "qasper200:score",
+      "difference": -0.13003158463078704,
+      "p": 0.9223077692230777,
+      "p_holm_all20": 1.0
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "qasper_test:score",
+      "difference": 1.0692974861521949,
+      "p": 0.08859114088591141,
+      "p_holm_all20": 0.5315468453154685
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "gsm8k300:ai2",
+      "difference": 57.666666666666664,
+      "p": 2.886866931763008e-47,
+      "p_holm_all20": 5.773733863526016e-46
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "ifeval541:strict",
+      "difference": 25.13863216266174,
+      "p": 5.454188258264318e-22,
+      "p_holm_all20": 8.726701213222908e-21
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "multinews200:score",
+      "difference": 3.2063719578302674,
+      "p": 9.999000099990002e-05,
+      "p_holm_all20": 0.0011998800119988001
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "euroifeval541:strict",
+      "difference": 21.81146025878004,
+      "p": 8.687309292103867e-18,
+      "p_holm_all20": 1.1293502079735028e-16
+    },
+    {
+      "contrast": "ft_replay - ft",
+      "task": "eummlu527:exact",
+      "difference": -0.9487666034155628,
+      "p": 0.6646454904132143,
+      "p_holm_all20": 1.0
+    }
+  ]
+}

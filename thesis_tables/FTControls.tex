@@ -1,0 +1,38 @@
+\begin{table}[H]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \tblspan{2}{Base} & \tblspan{2}{Fine-tuned} & \textbf{Tuned $-$ base} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+\rowcolor{tblhead}\textbf{Condition} & \textbf{Score} & \thsub{Change}{[95\% interval] or ($p$)} & \textbf{Score} & \thsub{Change}{[95\% interval] or ($p$)} & \thsub{Points}{[95\% interval]} \\
+\midrule
+\tblgroup{6}{LONGBENCH QASPER, F1} \\
+\hspace{0.75em}F16, full papers & 25.0 &  & 47.3 &  & $+22.3$ $[15.9,28.6]$ \\
+\hspace{0.75em}Three examples for the base & 26.9 & $+1.9$ $[-1.6,5.5]$ & 47.3 &  & $+20.4$ $[14.4,26.7]$ \\
+\hspace{0.75em}Q4\_K\_M & 21.1 & $-3.9$ $[-7.1,-0.8]$ & 46.9 & $-0.4$ $[-3.0,2.0]$ & $+25.8$ $[19.5,32.3]$ \\
+\hspace{0.75em}Retrieved passages & 22.3 & $-2.7$ $[-6.1,0.8]$ & 45.7 & $-1.6$ $[-4.9,1.6]$ & $+23.3$ $[17.9,29.0]$ \\
+\hspace{0.75em}Passages for the tuned model & 25.0 &  & 45.7 & $-1.6$ $[-4.9,1.6]$ & $+20.7$ $[14.9,26.6]$ \\
+\hspace{0.75em}172 questions the base answered & 29.1 &  & 49.7 &  & $+20.6$ $[13.7,27.6]$ \\
+\midrule
+\tblgroup{6}{GSM8K, NUMERICAL (\%)} \\
+\hspace{0.75em}F16 & 83.3 &  & 26.3 &  & $-57.0$ \\
+\hspace{0.75em}Worked answers requested & 87.3 & $+4.0$ (0.096) & 32.7 & $+6.3$ (0.025) & $-54.7$ \\
+\hspace{0.75em}Q4\_K\_M & 83.0 & $-0.3$ & 24.7 & $-1.7$ (0.533) & $-58.3$ \\
+\midrule
+\tblgroup{6}{IFEVAL, STRICT (\%)} \\
+\hspace{0.75em}F16 & 73.4 &  & 47.3 &  & $-26.1$ \\
+\hspace{0.75em}Q4\_K\_M & 69.3 & $-4.1$ (0.032) & 41.6 & $-5.7$ ($<0.001$) & $-27.7$ \\
+\midrule
+\tblgroup{6}{ADAPTER SERVED UNMERGED, IDENTICAL ANSWERS} \\
+\hspace{0.75em}Switched off, vs.\ the base & \tblspan{2}{\mdseries 841 of 841} &  &  &  \\
+\hspace{0.75em}Switched on, vs.\ merged &  &  & \tblspan{2}{\mdseries 195 of 200} &  \\
+\hspace{0.75em}Median time, on / merged (s) &  &  & \tblspan{2}{\mdseries 0.58 / 0.41} &  \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+Changes are from the F16 row of each block, with unadjusted McNemar $p$-values. The runs are not those of Table~\ref{tab:ft-retention-joint}.
+\end{minipage}
+\caption{LFM3-1.7B and its Qasper-only build under other conditions.}
+\label{tab:ft-controls}
+\end{table}

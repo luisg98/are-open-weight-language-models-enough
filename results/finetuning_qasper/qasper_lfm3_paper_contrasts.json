@@ -1,0 +1,50 @@
+{
+ "description": "LongBench Qasper F1 in points, [difference, low, high] with 10,000 draws of whole papers; Holm over the four planned tests",
+ "contrasts": {
+  "own_base_rag - own_base_full": {
+   "difference": [
+    -2.6729017486146747,
+    -6.0898572810455365,
+    0.8172151735565899
+   ],
+   "p": 0.14208579142085792,
+   "p_holm": 0.28417158284171584
+  },
+  "ft_full - own_base_full": {
+   "difference": [
+    22.300732898246434,
+    15.943935710779774,
+    28.630971250428168
+   ],
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.00039996000399960006
+  },
+  "ft_rag - own_base_full": {
+   "difference": [
+    20.67024506521423,
+    14.865063062312585,
+    26.63641657923697
+   ],
+   "p": 9.999000099990002e-05,
+   "p_holm": 0.00039996000399960006
+  },
+  "ft_rag - ft_full": {
+   "difference": [
+    -1.6304878330321995,
+    -4.8603346715292455,
+    1.6274478305339994
+   ],
+   "p": 0.33626637336266374,
+   "p_holm": 0.33626637336266374
+  },
+  "ft_rag - own_base_rag": {
+   "difference": [
+    23.34314681382891,
+    17.88230465038738,
+    28.957125612488007
+   ],
+   "p": null,
+   "p_holm": null
+  }
+ }
+}

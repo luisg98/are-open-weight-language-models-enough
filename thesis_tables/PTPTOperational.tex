@@ -1,19 +1,27 @@
-\begin{table}[htbp]
+\begin{table}[H]
 \centering
 \singlespacing
-\small
-\begin{tabular}{@{}lccc@{}}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccccc@{}}
 \toprule
-\textbf{Configuration} & \textbf{Errors} & \thsub{Capped}{(\%)} & \thsub{Unidentified}{(\%)} \\
+ & \tblspan{3}{Failed answers} & \tblspan{3}{Accuracy (\%)} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+\rowcolor{tblhead}\textbf{Configuration} & \thsub{Errors}{(items)} & \thsub{Capped}{(\%)} & \thsub{Unidentified}{(\%)} & \thsub{2026 items}{$n = 243$} & \thsub{Earlier items}{$n = 6400$} & \thsub{Difference}{[95\% interval]} \\
 \midrule
-AMALIA 9B DPO & 122 & 3.0 & 8.6 \\
-EuroLLM 9B 2512 & 5 & 4.1 & 7.9 \\
-Qwen3.5 9B & 1 & 0.9 & 1.0 \\
-Ministral 3 8B & 0 & 0.9 & 11.5 \\
-Nemotron Nano 9B v2 & 0 & 1.0 & 7.5 \\
-Llama 3.1 8B & 0 & 0.6 & 18.7 \\
+AMALIA 9B DPO & 122 & 3.0 & 8.6 & 39.5 & 48.7 & $-9.2$ $[-16.3,-2.1]$ \\
+EuroLLM 9B 2512 & 5 & 4.1 & 7.9 & 44.4 & 46.8 & $-2.4$ $[-9.2,4.6]$ \\
+Qwen3.5 9B & 1 & 0.9 & 1.0 & 59.7 & 69.6 & $-9.9$ $[-18.8,-1.6]$ \\
+Ministral 3 8B & 0 & 0.9 & 11.5 & 53.1 & 60.6 & $-7.5$ $[-16.2,0.8]$ \\
+Nemotron Nano 9B v2 & 0 & 1.0 & 7.5 & 52.3 & 57.4 & $-5.2$ $[-12.6,2.7]$ \\
+Llama 3.1 8B & 0 & 0.6 & 18.7 & 26.3 & 30.4 & $-4.0$ $[-11.3,3.4]$ \\
 \bottomrule
 \end{tabular}
-\caption{Operational diagnostics of the six models on National Exams PT.}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+All errors are repeat aborts. The intervals draw whole exam groups again 10\,000 times, with 39 groups in 2026. After Bonferroni's correction, those of the change in accuracy and of the change in the gap to AMALIA all include zero. Mathematics makes up 12.3\% of the 2026 items and 12.7\% of the earlier ones, and science 31.3\% and 28.3\%.
+\end{minipage}
+\caption{Failed answers on National Exams PT, and accuracy on the 2026 and the earlier items.}
 \label{tab:app-ptpt-operational}
+\label{tab:app-exams-recent}
 \end{table}

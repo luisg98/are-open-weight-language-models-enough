@@ -1,0 +1,88 @@
+{
+  "note": "Post-hoc Qasper diagnostic, chosen after the results were known.",
+  "questions": 1059,
+  "unanswerable_questions": 79,
+  "answerable_questions": 980,
+  "models": {
+    "qwen4_35b": {
+      "group": "A",
+      "abstained_unanswerable": 62,
+      "abstained_answerable": 35,
+      "share_of_abstentions_correct": 0.6391752577319587,
+      "complete_unanswerable": 62,
+      "complete_answerable": 107
+    },
+    "gemma4_26b": {
+      "group": "A",
+      "abstained_unanswerable": 72,
+      "abstained_answerable": 178,
+      "share_of_abstentions_correct": 0.288,
+      "complete_unanswerable": 72,
+      "complete_answerable": 106
+    },
+    "eurollm_22b": {
+      "group": "A",
+      "abstained_unanswerable": 17,
+      "abstained_answerable": 2,
+      "share_of_abstentions_correct": 0.8947368421052632,
+      "complete_unanswerable": 17,
+      "complete_answerable": 54
+    },
+    "gptoss_20b": {
+      "group": "A",
+      "abstained_unanswerable": 52,
+      "abstained_answerable": 24,
+      "share_of_abstentions_correct": 0.6842105263157895,
+      "complete_unanswerable": 52,
+      "complete_answerable": 114
+    },
+    "amalia_dpo": {
+      "group": "B",
+      "abstained_unanswerable": 25,
+      "abstained_answerable": 4,
+      "share_of_abstentions_correct": 0.8620689655172413,
+      "complete_unanswerable": 25,
+      "complete_answerable": 42
+    },
+    "eurollm9": {
+      "group": "B",
+      "abstained_unanswerable": 11,
+      "abstained_answerable": 2,
+      "share_of_abstentions_correct": 0.8461538461538461,
+      "complete_unanswerable": 11,
+      "complete_answerable": 55
+    },
+    "qwen35_9b": {
+      "group": "B",
+      "abstained_unanswerable": 53,
+      "abstained_answerable": 32,
+      "share_of_abstentions_correct": 0.6235294117647059,
+      "complete_unanswerable": 53,
+      "complete_answerable": 131
+    },
+    "ministral3_8b": {
+      "group": "B",
+      "abstained_unanswerable": 37,
+      "abstained_answerable": 15,
+      "share_of_abstentions_correct": 0.7115384615384616,
+      "complete_unanswerable": 34,
+      "complete_answerable": 79
+    },
+    "nemotron9b": {
+      "group": "B",
+      "abstained_unanswerable": 49,
+      "abstained_answerable": 49,
+      "share_of_abstentions_correct": 0.5,
+      "complete_unanswerable": 49,
+      "complete_answerable": 59
+    },
+    "llama31_8b": {
+      "group": "B",
+      "abstained_unanswerable": 27,
+      "abstained_answerable": 5,
+      "share_of_abstentions_correct": 0.84375,
+      "complete_unanswerable": 27,
+      "complete_answerable": 123
+    }
+  }
+}

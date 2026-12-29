@@ -19,6 +19,7 @@ from common import EVAL_ITEMS, HF_BASE, REPORTS, ROOT, RQ1_CACHE, read_jsonl, sh
 original = import_module("05_analyze")
 PREDICTIONS = REPORTS / "qasper_lfm3_rag_ft_predictions.jsonl"
 INPUTS = REPORTS / "qasper_audit_inputs.json"
+PAPER_CONTRASTS = REPORTS / "qasper_lfm3_paper_contrasts.json"
 BENCH = "longbench_qasper"
 TOKENIZER_SHA = "7e226e34bface23ccf6e495d157bf77186c1c30a7659880e1a8994db528c3701"
 
@@ -143,6 +144,17 @@ def main():
     print("Pre-specified contrasts | paper-level sign-flip p (10,000 draws) | Holm-adjusted p")
     for (a, b), p, q in zip(comparisons, raw, holm):
         print(f"{a} - {b}: p = {p:.4f}; Holm {q:.4f}")
+
+    # Read by thesis_tables/write_ft_appendix_tables.py. The last contrast, with passages for both models, is not
+    # one of the planned tests, so it has no p value.
+    saved = {}
+    for (a, b), p, q in [*zip(original.CONTRASTS, raw, holm), (("ft_rag", "own_base_rag"), None, None)]:
+        saved[f"{a} - {b}"] = {
+            "difference": [float(v) for v in cluster_interval(scores[a], scores[b], groups, draws, denominators)],
+            "p": None if p is None else float(p), "p_holm": None if q is None else float(q)}
+    PAPER_CONTRASTS.write_bytes((json.dumps({
+        "description": "LongBench Qasper F1 in points, [difference, low, high] with 10,000 draws of whole papers; Holm over the four planned tests",
+        "contrasts": saved}, indent=1) + "\n").encode("utf-8"))
 
     print("Question-weighted difference | individual 95% bootstrap interval (148 documents)")
     for a, b in comparisons:

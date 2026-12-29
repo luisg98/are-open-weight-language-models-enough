@@ -1,0 +1,29 @@
+{
+  "all": {
+    "pairs": 1230,
+    "strata_median_tok_s": 96.0,
+    "ollama_median_tok_s": 44.0
+  },
+  "by_benchmark": {
+    "gsm8k": {
+      "pairs": 300,
+      "strata_median_tok_s": 99.0,
+      "ollama_median_tok_s": 56.7
+    },
+    "ifeval": {
+      "pairs": 541,
+      "strata_median_tok_s": 93.5,
+      "ollama_median_tok_s": 39.8
+    },
+    "longbench_multinews": {
+      "pairs": 197,
+      "strata_median_tok_s": 96.8,
+      "ollama_median_tok_s": 44.5
+    },
+    "longbench_qasper": {
+      "pairs": 192,
+      "strata_median_tok_s": 96.5,
+      "ollama_median_tok_s": 45.4
+    }
+  }
+}

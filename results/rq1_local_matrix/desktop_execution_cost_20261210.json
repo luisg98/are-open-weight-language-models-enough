@@ -3,6 +3,7 @@
     "results/rq1_local_matrix/rtx_matrix_20261206",
     "results/rq1_local_matrix/rtx_humaneval_20261228"
   ],
+  "decode_rate_source": "results/document_tasks",
   "models": {
     "qwen4_35b": {
       "model": "qwen4:35b-a3b-q4_K_M",
@@ -17,6 +18,8 @@
         "latency_p95_s": 107.48,
         "generated_tokens_mean": 1049.0,
         "throughput_tok_s": 30.0,
+        "capped": 14,
+        "capped_share_of_time": 0.119,
         "gpu_used_peak_gib": 15.5,
         "system_ram_used_peak_gib": 31.7
       },
@@ -29,6 +32,8 @@
           "latency_p95_s": 10.23,
           "generated_tokens_mean": 182.2,
           "throughput_tok_s": 34.3,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 15.2,
           "system_ram_used_peak_gib": 30.2
         },
@@ -40,6 +45,8 @@
           "latency_p95_s": 35.26,
           "generated_tokens_mean": 631.8,
           "throughput_tok_s": 39.2,
+          "capped": 1,
+          "capped_share_of_time": 0.143,
           "gpu_used_peak_gib": 15.5,
           "system_ram_used_peak_gib": 31.5
         },
@@ -51,6 +58,8 @@
           "latency_p95_s": 221.45,
           "generated_tokens_mean": 2021.9,
           "throughput_tok_s": 32.0,
+          "capped": 12,
+          "capped_share_of_time": 0.147,
           "gpu_used_peak_gib": 15.5,
           "system_ram_used_peak_gib": 31.7
         },
@@ -62,6 +71,8 @@
           "latency_p95_s": 56.8,
           "generated_tokens_mean": 893.3,
           "throughput_tok_s": 26.7,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 15.2,
           "system_ram_used_peak_gib": 31.5
         },
@@ -73,9 +84,18 @@
           "latency_p95_s": 32.02,
           "generated_tokens_mean": 215.4,
           "throughput_tok_s": 10.7,
+          "capped": 1,
+          "capped_share_of_time": 0.106,
           "gpu_used_peak_gib": 15.2,
           "system_ram_used_peak_gib": 31.6
         }
+      },
+      "decode_rate_documents": {
+        "requests": 1250,
+        "timed": 1250,
+        "qasper_median_tok_s": 40.5,
+        "xfund_median_tok_s": 40.7,
+        "median_tok_s": 40.5
       }
     },
     "gemma4_26b": {
@@ -91,6 +111,8 @@
         "latency_p95_s": 15.02,
         "generated_tokens_mean": 257.1,
         "throughput_tok_s": 43.2,
+        "capped": 0,
+        "capped_share_of_time": 0.0,
         "gpu_used_peak_gib": 15.4,
         "system_ram_used_peak_gib": 28.8
       },
@@ -103,6 +125,8 @@
           "latency_p95_s": 4.53,
           "generated_tokens_mean": 122.9,
           "throughput_tok_s": 43.4,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.9,
           "system_ram_used_peak_gib": 20.9
         },
@@ -114,6 +138,8 @@
           "latency_p95_s": 8.56,
           "generated_tokens_mean": 214.9,
           "throughput_tok_s": 49.4,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 15.4,
           "system_ram_used_peak_gib": 28.2
         },
@@ -125,6 +151,8 @@
           "latency_p95_s": 16.2,
           "generated_tokens_mean": 320.0,
           "throughput_tok_s": 52.1,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.9,
           "system_ram_used_peak_gib": 28.3
         },
@@ -136,6 +164,8 @@
           "latency_p95_s": 17.19,
           "generated_tokens_mean": 559.4,
           "throughput_tok_s": 43.5,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.9,
           "system_ram_used_peak_gib": 28.4
         },
@@ -147,9 +177,18 @@
           "latency_p95_s": 7.92,
           "generated_tokens_mean": 20.4,
           "throughput_tok_s": 4.5,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.9,
           "system_ram_used_peak_gib": 28.8
         }
+      },
+      "decode_rate_documents": {
+        "requests": 1250,
+        "timed": 1250,
+        "qasper_median_tok_s": 54.7,
+        "xfund_median_tok_s": 54.1,
+        "median_tok_s": 54.5
       }
     },
     "eurollm_22b": {
@@ -165,6 +204,8 @@
         "latency_p95_s": 77.0,
         "generated_tokens_mean": 482.4,
         "throughput_tok_s": 9.8,
+        "capped": 21,
+        "capped_share_of_time": 0.54,
         "gpu_used_peak_gib": 15.4,
         "system_ram_used_peak_gib": 28.5
       },
@@ -177,6 +218,8 @@
           "latency_p95_s": 16.09,
           "generated_tokens_mean": 97.9,
           "throughput_tok_s": 11.2,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.7,
           "system_ram_used_peak_gib": 18.6
         },
@@ -188,6 +231,8 @@
           "latency_p95_s": 15.61,
           "generated_tokens_mean": 85.0,
           "throughput_tok_s": 11.4,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.8,
           "system_ram_used_peak_gib": 17.4
         },
@@ -199,6 +244,8 @@
           "latency_p95_s": 119.43,
           "generated_tokens_mean": 920.1,
           "throughput_tok_s": 10.2,
+          "capped": 19,
+          "capped_share_of_time": 0.675,
           "gpu_used_peak_gib": 15.4,
           "system_ram_used_peak_gib": 28.3
         },
@@ -210,6 +257,8 @@
           "latency_p95_s": 80.32,
           "generated_tokens_mean": 502.7,
           "throughput_tok_s": 9.8,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 15.4,
           "system_ram_used_peak_gib": 28.1
         },
@@ -221,9 +270,18 @@
           "latency_p95_s": 16.04,
           "generated_tokens_mean": 180.6,
           "throughput_tok_s": 6.1,
+          "capped": 2,
+          "capped_share_of_time": 0.715,
           "gpu_used_peak_gib": 15.0,
           "system_ram_used_peak_gib": 28.5
         }
+      },
+      "decode_rate_documents": {
+        "requests": 1250,
+        "timed": 1249,
+        "qasper_median_tok_s": 10.4,
+        "xfund_median_tok_s": 11.5,
+        "median_tok_s": 10.5
       }
     },
     "gptoss_20b": {
@@ -239,6 +297,8 @@
         "latency_p95_s": 191.02,
         "generated_tokens_mean": 1985.7,
         "throughput_tok_s": 86.9,
+        "capped": 95,
+        "capped_share_of_time": 0.566,
         "gpu_used_peak_gib": 15.3,
         "system_ram_used_peak_gib": 24.0
       },
@@ -251,6 +311,8 @@
           "latency_p95_s": 7.11,
           "generated_tokens_mean": 316.8,
           "throughput_tok_s": 90.5,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.8,
           "system_ram_used_peak_gib": 15.9
         },
@@ -262,6 +324,8 @@
           "latency_p95_s": 14.76,
           "generated_tokens_mean": 740.9,
           "throughput_tok_s": 91.6,
+          "capped": 2,
+          "capped_share_of_time": 0.283,
           "gpu_used_peak_gib": 15.3,
           "system_ram_used_peak_gib": 18.5
         },
@@ -273,6 +337,8 @@
           "latency_p95_s": 191.13,
           "generated_tokens_mean": 4098.1,
           "throughput_tok_s": 87.2,
+          "capped": 92,
+          "capped_share_of_time": 0.692,
           "gpu_used_peak_gib": 14.8,
           "system_ram_used_peak_gib": 24.0
         },
@@ -284,6 +350,8 @@
           "latency_p95_s": 47.03,
           "generated_tokens_mean": 1424.2,
           "throughput_tok_s": 86.5,
+          "capped": 0,
+          "capped_share_of_time": 0.0,
           "gpu_used_peak_gib": 14.8,
           "system_ram_used_peak_gib": 23.5
         },
@@ -295,9 +363,18 @@
           "latency_p95_s": 7.88,
           "generated_tokens_mean": 356.8,
           "throughput_tok_s": 68.9,
+          "capped": 1,
+          "capped_share_of_time": 0.227,
           "gpu_used_peak_gib": 14.8,
           "system_ram_used_peak_gib": 23.3
         }
+      },
+      "decode_rate_documents": {
+        "requests": 1250,
+        "timed": 1250,
+        "qasper_median_tok_s": 90.3,
+        "xfund_median_tok_s": 92.6,
+        "median_tok_s": 90.6
       }
     }
   }

@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Comparison} & \thsub{All prompts}{$n=541$} & \thsub{Added prompts}{$n=406$} & \thsub{No language rules}{$n=419$} & \thsub{No failures}{$n=387$--$477$} \\
+\midrule
+AMALIA $-$ AMALIA$^\ast$ & $+5.0$ (0.009) & $+5.4$ (0.017) & $+3.1$ (0.165) & $+3.4$ (0.089) \\
+AMALIA $-$ Llama 3.1 8B & $+23.1$ ($<0.001$) & $+21.7$ ($<0.001$) & $+15.0$ ($<0.001$) & $+22.2$ ($<0.001$) \\
+AMALIA $-$ Qwen2.5 7B & $+10.0$ ($<0.001$) & $+9.9$ ($<0.001$) & $+7.9$ (0.006) & $+9.7$ ($<0.001$) \\
+AMALIA $-$ EuroLLM 9B & $+18.7$ ($<0.001$) & $+18.5$ ($<0.001$) & $+20.0$ ($<0.001$) & $+18.6$ ($<0.001$) \\
+AMALIA$^\ast$ $-$ EuroLLM 9B & $+13.7$ ($<0.001$) & $+13.1$ ($<0.001$) & $+16.9$ ($<0.001$) & $+15.2$ ($<0.001$) \\
+Ministral 3 8B $-$ AMALIA & $-20.9$ ($<0.001$) & $-21.4$ ($<0.001$) & $-23.2$ ($<0.001$) & $-20.4$ ($<0.001$) \\
+Ministral 3 8B $-$ Qwen2.5 7B & $-10.9$ ($<0.001$) & $-11.6$ ($<0.001$) & $-15.3$ ($<0.001$) & $-10.9$ ($<0.001$) \\
+Qwen3-4B $-$ Qwen2.5 7B & $+10.4$ ($<0.001$) & $+9.9$ ($<0.001$) & $+8.4$ (0.002) & $+11.8$ ($<0.001$) \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+Differences in percentage points, with Holm-adjusted $p$-values in parentheses. $^\ast$Empty system prompt. The added prompts are those beyond the first 135. The last two columns leave out the prompts that set the response language, checked with \texttt{py3langid}, and the pairs with a capped or failed response.
+\end{minipage}
+\caption{The eight planned comparisons on European IFEval PT.}
+\label{tab:app-ifeval-planned}
+\end{table}

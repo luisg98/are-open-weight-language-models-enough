@@ -1,0 +1,1714 @@
+{
+  "description": "Questions of National Exams PT whose published text has a defect, found on 29 December 2026. The six models answered this text. No exam text here.",
+  "dataset": "ai-lugon/exames-nacionais-ptpt, commit 3ca7733",
+  "items": 6643,
+  "items_with_defects": 527,
+  "by_area": {
+    "ciencias_naturais": 56,
+    "humanidades_sociais": 90,
+    "fisica_quimica": 134,
+    "portugues": 146,
+    "matematica": 101
+  },
+  "by_kind": {
+    "reading passage, table or experiment that the question depends on missing": 158,
+    "formula lost or damaged": 138,
+    "words split between lines, with the first letters apart": 57,
+    "blank to be filled in lost": 52,
+    "symbols, superscripts or arrows lost or replaced": 46,
+    "text of the next block left at the end": 26,
+    "first line missing": 25,
+    "line breaks written out as a backslash and an n": 16,
+    "digits or signs that the PDF stores but does not show on the page": 14,
+    "control characters or invisible hyphens": 8,
+    "figure needed for the answer missing": 7,
+    "introduction missing or taken from another question": 6,
+    "underlining or bold that the question refers to lost": 4,
+    "listening question, which depends on an audio recording": 2
+  },
+  "accuracy_percent": {
+    "qwen35_9b": {
+      "all_items": 69.25,
+      "without_defects": 70.93,
+      "change": 1.68
+    },
+    "ministral3_8b": {
+      "all_items": 60.35,
+      "without_defects": 62.07,
+      "change": 1.72
+    },
+    "nemotron9b": {
+      "all_items": 57.25,
+      "without_defects": 58.52,
+      "change": 1.27
+    },
+    "amalia_dpo": {
+      "all_items": 48.37,
+      "without_defects": 49.9,
+      "change": 1.54
+    },
+    "eurollm9": {
+      "all_items": 46.73,
+      "without_defects": 47.83,
+      "change": 1.1
+    },
+    "llama31_8b": {
+      "all_items": 30.23,
+      "without_defects": 31.03,
+      "change": 0.81
+    }
+  },
+  "questions_that_appear_twice": [
+    {
+      "kept_transcription": "ocr-standalone-25d3f6448def28463404",
+      "damaged_transcription": "eduqa-1998-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-8-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-3d53afefd0b353c0fbf0",
+      "damaged_transcription": "eduqa-1998-Matem_tica_135-2._fase-gNA-p1-item-1-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-e07fcb9045255eefa72e",
+      "damaged_transcription": "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-5-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-0cd3b248fb797a1cc807",
+      "damaged_transcription": "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-7-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-fe967b7a89dca9a78fef",
+      "damaged_transcription": "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-9-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-6bb2984d62a44d19599f",
+      "damaged_transcription": "eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-8-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-cd3f276cfd3c738a9862",
+      "damaged_transcription": "eduqa-2000-Matem_tica_135-2._fase-gNA-p4-item-7-o1"
+    },
+    {
+      "kept_transcription": "ocr-standalone-860432ebfca38d2904a2",
+      "damaged_transcription": "eduqa-2000-Matem_tica_435-1._fase_2._chamada-gNA-p5-item-5-o1"
+    },
+    {
+      "kept_transcription": "manual-eduqa-2023-Fisica_Quimica_A_715-1_fase-item-6.3",
+      "damaged_transcription": "eduqa-2023-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-3-sub-6.3"
+    }
+  ],
+  "defects": {
+    "eduqa-1997-Ci_ncias_do_Ambiente_103-1._fase_1._chamada-gNA-p1-item-2-sub-2.1.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1997-Matem_tica_135-1._fase_1._chamada-gNA-p1-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1998-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-8-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1998-Matem_tica_135-1._fase_2._chamada-gNA-p2-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1998-Matem_tica_135-2._fase-gNA-p1-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1998-Matem_tica_135-2._fase-gNA-p3-item-9-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1999-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1999-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1999-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-1999-Matem_tica_135-2._fase-gNA-p4-item-8-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-F_sica_115-1._fase_2._chamada-gNA-p5-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p3-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Matem_tica_135-1._fase_1._chamada-gNA-p4-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Matem_tica_135-1._fase_2._chamada-gNA-p3-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Matem_tica_135-1._fase_2._chamada-gNA-p4-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Matem_tica_135-2._fase-gNA-p4-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Matem_tica_435-1._fase_2._chamada-gNA-p5-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Qu_mica_142-1._fase_1._chamada-gNA-p4-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2000-Qu_mica_142-2._fase-gNA-p4-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2001-F_sica_115-2._fase-gNA-p5-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2001-Matem_tica_135-1._fase_2._chamada-gNA-p5-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2001-Qu_mica_142-1._fase_1._chamada-gNA-p5-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2001-Qu_mica_142-2._fase-gNA-p5-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2002-Introdu_o_ao_Desenvolvimento_Econ_mico_e_Social_128-1._fase_1._chamada-gNA-p7-item-20-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2002-Introdu_o_ao_Desenvolvimento_Econ_mico_e_Social_128-2._fase-gNA-p7-item-20-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2002-Qu_mica_142-1._fase_1._chamada-gNA-p4-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2002-Qu_mica_142-1._fase_1._chamada-gNA-p5-item-6-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2002-Qu_mica_142-2._fase-gNA-p5-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2002-Sociologia_144-1._fase_1._chamada-gNA-p8-item-20-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2002-Sociologia_144-1._fase_2._chamada-gNA-p8-item-20-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2002-Sociologia_144-2._fase-gNA-p8-item-20-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2003-Matem_tica_435-1._fase_1._chamada-gI-p6-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2003-Qu_mica_142-1._fase_2._chamada-gNA-p5-item-6-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2004-Qu_mica_142-1._fase-gNA-p6-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2004-Qu_mica_142-2._fase-gNA-p6-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2005-Matem_tica_435-2._fase-gI-p4-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2005-Qu_mica_142-2._fase-gNA-p6-item-6-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2006-Biologia_602-1._fase-gNA-p13-item-2-o1": [
+      "figure needed for the answer missing"
+    ],
+    "eduqa-2006-Biologia_602-1._fase-gNA-p13-item-5-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-1._fase-gNA-p13-item-7-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2006-Biologia_602-1._fase-gNA-p15-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-1._fase-gNA-p9-item-4-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-2._fase-gNA-p10-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-2._fase-gNA-p12-item-7-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2006-Biologia_602-2._fase-gNA-p4-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-2._fase-gNA-p4-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-2._fase-gNA-p7-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_602-2._fase-gNA-p7-item-4-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_e_Geologia_702-1._fase-gNA-p10-item-4-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_e_Geologia_702-1._fase-gNA-p4-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_e_Geologia_702-1._fase-gNA-p4-item-3-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_e_Geologia_702-2._fase-gNA-p12-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_e_Geologia_702-2._fase-gNA-p13-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Biologia_e_Geologia_702-2._fase-gNA-p13-item-3-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Economia_A_712-1._fase-gNA-p7-item-16-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2006-Economia_A_712-2._fase-gNA-p5-item-7-o1": [
+      "figure needed for the answer missing"
+    ],
+    "eduqa-2006-F_sica_615-2._fase-gNA-p12-item-4-sub-4.2": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2006-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-3-sub-3.3": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2006-F_sica_e_Qu_mica_A_715-2._fase-gNA-p6-item-1-sub-1.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2006-F_sica_e_Qu_mica_A_715-2._fase-gNA-p6-item-1-sub-1.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2006-F_sica_e_Qu_mica_A_715-2._fase-gNA-p6-item-1-sub-1.3": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2006-F_sica_e_Qu_mica_A_715-2._fase-gNA-p6-item-1-sub-1.4.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2006-F_sica_e_Qu_mica_A_715-2._fase-gNA-p6-item-1-sub-1.5": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2006-Geografia_A_719-2._fase-gNA-p10-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Geografia_A_719-2._fase-gNA-p11-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Geografia_A_719-2._fase-gNA-p11-item-5-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Literatura_Portuguesa_734-1._fase-gI-p3-item-3-sub-1.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2006-Portugu_s_B_639-1._fase-gNA-p4-item-1-sub-1.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Portugu_s_B_639-1._fase-gNA-p4-item-1-sub-1.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Portugu_s_B_639-1._fase-gNA-p4-item-1-sub-1.4": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Portugu_s_B_639-2._fase-gNA-p4-item-1-sub-1.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Portugu_s_B_639-2._fase-gNA-p4-item-1-sub-1.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Portugu_s_B_639-2._fase-gNA-p4-item-1-sub-1.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2006-Qu_mica_142-2._fase-gNA-p6-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2006-Qu_mica_642-1._fase-gIII-p14-item-5-sub-5.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2006-Qu_mica_642-2._fase-gII-p11-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-Biologia_602-1._fase-gNA-p8-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_602-1._fase-gNA-p9-item-3-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_602-2._fase-gNA-p4-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_e_Geologia_702-1._fase-gNA-p13-item-4-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_e_Geologia_702-1._fase-gNA-p7-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_e_Geologia_702-1._fase-gNA-p9-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_e_Geologia_702-2._fase-gNA-p4-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Biologia_e_Geologia_702-2._fase-gNA-p6-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Economia_A-Introdu_o_Economia_712-2._fase-gNA-p6-item-13-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2007-F_sica_615-1._fase-gNA-p10-item-5-sub-5.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-F_sica_615-1._fase-gNA-p8-item-3-sub-3.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-F_sica_e_Qu_mica_A_715-1._fase-gNA-p14-item-5-sub-5.1.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-F_sica_e_Qu_mica_A_715-1._fase-gNA-p7-item-2-sub-2.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-F_sica_e_Qu_mica_A_715-2._fase-gNA-p13-item-6-sub-6.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-F_sica_e_Qu_mica_A_715-2._fase-gNA-p13-item-6-sub-6.3": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-Geografia_A_719-2._fase-gNA-p4-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Geografia_A_719-2._fase-gNA-p4-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Geografia_A_719-2._fase-gNA-p8-item-3-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2007-Qu_mica_642-1._fase-gNA-p12-item-5-sub-5.2": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2007-Qu_mica_642-2._fase-gNA-p12-item-5-sub-5.1.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2007-Qu_mica_642-2._fase-gNA-p12-item-5-sub-5.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2007-Qu_mica_642-2._fase-gNA-p14-item-6-sub-6.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2007-Qu_mica_642-2._fase-gNA-p8-item-3-sub-3.3": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2008-Economia_A_712-1._fase-gI-p6-item-13-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2008-Economia_A_712-2._fase-gI-p5-item-11-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2008-F_sica_e_Qu_mica_A_715-2._fase-gNA-p12-item-4-sub-4.3.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2008-F_sica_e_Qu_mica_A_715-2._fase-gNA-p6-item-1-sub-1.4": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2008-Geografia_A_719-1._fase-gNA-p10-item-1-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2008-Geografia_A_719-1._fase-gNA-p10-item-2-o1": [
+      "digits or signs that the PDF stores but does not show on the page",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2008-Matem_tica_A_635-1._fase-gI-p7-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-Economia_A_712-2._fase-gI-p4-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-Economia_A_712-2._fase-gI-p6-item-14-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-F_sica_e_Qu_mica_715-1._fase-gNA-p11-item-5-sub-5.2.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-F_sica_e_Qu_mica_715-1._fase-gNA-p4-item-1-sub-1.4": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-F_sica_e_Qu_mica_715-1._fase-gNA-p4-item-1-sub-1.5.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-F_sica_e_Qu_mica_715-2._fase-gNA-p11-item-4-sub-4.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-F_sica_e_Qu_mica_715-2._fase-gNA-p7-item-2-sub-2.2.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-Geografia_A_719-2._fase-gNA-p5-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2009-Matem_tica_A_635-1._fase-gI-p6-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2009-Matem_tica_A_635-2._fase-gI-p6-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2010-Economia_A_712-1._fase-gI-p6-item-11-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2010-Geografia_A_719-2._fase-gNA-p8-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2010-Matem_tica_A_635-2._fase-gI-p5-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2010-Matem_tica_A_635-2._fase-gI-p6-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p13-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p13-item-2-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p14-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p14-item-4-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p14-item-5-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p14-item-6-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-2._fase-gIV-p14-item-7-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-Fase_especial-gIV-p11-item-1-o1": [
+      "figure needed for the answer missing"
+    ],
+    "eduqa-2011-Biologia_e_Geologia_702-Fase_especial-gIV-p11-item-2-o1": [
+      "figure needed for the answer missing"
+    ],
+    "eduqa-2011-F_sica_e_Qu_mica_A_715-2._fase-gII-p7-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2011-F_sica_e_Qu_mica_A_715-Fase_especial-gVI-p13-item-2-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2011-Matem_tica_A_635-2._fase-gI-p5-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2012-Biologia_e_Geologia_702-1._fase-gIV-p13-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2012-Biologia_e_Geologia_702-1._fase-gIV-p13-item-2-o1": [
+      "figure needed for the answer missing",
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2012-Biologia_e_Geologia_702-1._fase-gIV-p13-item-3-o1": [
+      "figure needed for the answer missing",
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2012-Biologia_e_Geologia_702-1._fase-gIV-p13-item-4-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2012-Biologia_e_Geologia_702-1._fase-gIV-p14-item-5-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2012-Biologia_e_Geologia_702-1._fase-gIV-p14-item-6-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2012-Economia_A_712-1._fase-gI-p3-item-4-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2012-Economia_A_712-1._fase-gI-p5-item-9-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2012-F_sica_e_Qu_mica_A_715-1._fase-gII-p8-item-3-sub-3.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2012-F_sica_e_Qu_mica_A_715-2._fase-gIII-p8-item-2-o1": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2012-F_sica_e_Qu_mica_A_715-Fase_especial-gI-p5-item-1-o1": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2012-F_sica_e_Qu_mica_A_715-Fase_especial-gI-p5-item-3-sub-3.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2012-F_sica_e_Qu_mica_A_715-Fase_especial-gI-p5-item-3-sub-3.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2012-F_sica_e_Qu_mica_A_715-Fase_especial-gI-p6-item-6-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2012-Matem_tica_A_635-1._fase-gI-p3-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2012-Matem_tica_A_635-2._fase-gI-p3-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2012-Matem_tica_A_635-2._fase-gI-p5-item-7-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2013-Economia_A_712-1._fase-gI-p5-item-8-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2013-Economia_A_712-1._fase-gI-p7-item-13-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2013-Economia_A_712-1._fase-gI-p8-item-15-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2013-Economia_A_712-2._fase-gI-p5-item-8-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2013-Economia_A_712-2._fase-gI-p6-item-11-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-1._fase-gIV-p10-item-3-sub-3.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-1._fase-gIV-p10-item-3-sub-3.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-1._fase-gV-p12-item-2-sub-2.1": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-2._fase-gI-p5-item-1-o1": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-2._fase-gI-p5-item-3-sub-3.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-2._fase-gII-p7-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-2._fase-gIV-p12-item-1-sub-1.2": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-2._fase-gV-p13-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-2._fase-gVI-p14-item-1-sub-1.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2013-F_sica_e_Qu_mica_A_715-Fase_especial-gVI-p11-item-2-sub-2.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2013-Matem_tica_A_635-2._fase-gI-p6-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-1._fase-gII-p6-item-2-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-1._fase-gVI-p13-item-4-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-1._fase-gVII-p15-item-1-sub-1.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-2._fase-gIII-p8-item-2-o1": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-2._fase-gVI-p14-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-Fase_especial-gI-p5-item-2-sub-2.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2014-F_sica_e_Qu_mica_A_715-Fase_especial-gI-p5-item-2-sub-2.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2014-Matem_tica_A_635-1._fase-gI-p8-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2014-Portugu_s_639-Fase_especial-gII-p4-item-1-sub-1.7": [
+      "underlining or bold that the question refers to lost"
+    ],
+    "eduqa-2015-Economia_A_712-1._fase-gI-p7-item-11-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2015-F_sica_e_Qu_mica_A_715-1._fase-gV-p13-item-1-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2015-F_sica_e_Qu_mica_A_715-2._fase-gI-p5-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2015-F_sica_e_Qu_mica_A_715-2._fase-gIII-p9-item-3-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2015-F_sica_e_Qu_mica_A_715-2._fase-gIV-p10-item-1-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2015-Hist_ria_B_723-2._fase-gI-p5-item-4-o1": [
+      "digits or signs that the PDF stores but does not show on the page"
+    ],
+    "eduqa-2015-Matem_tica_A_635-1._fase-gI-p7-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2016-F_sica_e_Qu_mica_A_715-1._fase-gVI-p14-item-1-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2016-F_sica_e_Qu_mica_A_715-1._fase-gVI-p14-item-2-sub-2.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2016-F_sica_e_Qu_mica_A_715-Fase_especial-gII-p8-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2016-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p12-item-1-sub-1.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2016-Filosofia_714-1._fase-gI-p3-item-2-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2016-Filosofia_714-2._fase-gI-p3-item-2-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2016-Hist_ria_B_723-1._fase-gIV-p14-item-1-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2017-F_sica_e_Qu_mica_A_715-1._fase-gII-p7-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2017-F_sica_e_Qu_mica_A_715-2._fase-gI-p5-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2017-F_sica_e_Qu_mica_A_715-Fase_especial-gIV-p8-item-1-sub-1.3": [
+      "formula lost or damaged",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2017-Filosofia_714-1._fase-gI-p2-item-4-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2017-Matem_tica_A_635-1._fase-gI-p4-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2017-Matem_tica_A_635-1._fase-gI-p5-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-Economia_A_712-1._fase-gI-p6-item-9-o1": [
+      "first line missing"
+    ],
+    "eduqa-2018-Economia_A_712-1._fase-gI-p8-item-13-o1": [
+      "first line missing"
+    ],
+    "eduqa-2018-Economia_A_712-Fase_especial-gI-p6-item-11-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2018-F_sica_e_Qu_mica_A_715-1._fase-gV-p12-item-2-sub-2.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2018-F_sica_e_Qu_mica_A_715-1._fase-gVI-p14-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-F_sica_e_Qu_mica_A_715-2._fase-gVII-p13-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p11-item-1-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2018-Filosofia_714-1._fase-gI-p2-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Filosofia_714-1._fase-gI-p2-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Filosofia_714-2._fase-gI-p2-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Filosofia_714-2._fase-gI-p2-item-5-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Filosofia_714-2._fase-gI-p4-item-3-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2018-Filosofia_714-2._fase-gI-p5-item-9-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Filosofia_714-Fase_especial-gI-p3-item-4-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2018-Geografia_A_719-1._fase-gNA-p13-item-13-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Geografia_A_719-2._fase-gNA-p12-item-16-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Geografia_A_719-2._fase-gNA-p13-item-18-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Geografia_A_719-2._fase-gNA-p9-item-11-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2018-Matem_tica_A_635-1._fase-gNA-p1-item-8-sub-8.1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-11-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-Matem_tica_A_635-2._fase-gNA-p3-item-12-sub-12.2-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p1-item-10-sub-10.1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p1-item-10-sub-10.2-cad2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2018-Matem_tica_A_635-Fase_especial-gNA-p5-item-6-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2019-Economia_A_712-2._fase-gI-p9-item-16-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-2._fase-gII-p7-item-3-sub-3.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-2._fase-gII-p7-item-3-sub-3.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-2._fase-gIV-p10-item-1-sub-1.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-2._fase-gV-p12-item-1-sub-1.3": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-Fase_especial-gIV-p9-item-4-sub-4.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p10-item-1-sub-1.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p10-item-1-sub-1.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2019-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p10-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2019-Filosofia_714-1._fase-gI-p3-item-6-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-Filosofia_714-1._fase-gI-p3-item-7-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-Filosofia_714-1._fase-gI-p4-item-2-o1": [
+      "control characters or invisible hyphens"
+    ],
+    "eduqa-2019-Filosofia_714-2._fase-gI-p2-item-2-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-Filosofia_714-2._fase-gI-p3-item-5-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-Geografia_719-1._fase-gNA-p14-item-12-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-Geografia_719-2._fase-gNA-p11-item-10-o1": [
+      "first line missing"
+    ],
+    "eduqa-2019-Matem_tica_A_635-1._fase-gNA-p3-item-3-sub-3.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-11-sub-11.2-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-2.2": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-3.1": [
+      "introduction missing or taken from another question"
+    ],
+    "eduqa-2019-Matem_tica_A_635-2._fase-gNA-p3-item-2-sub-3.2": [
+      "introduction missing or taken from another question"
+    ],
+    "eduqa-2019-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-sub-3.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2020-Economia_A_712-Fase_especial-gI-p9-item-13-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-1._fase-gI-p4-item-2-sub-2.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-1._fase-gIV-p12-item-2-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-1._fase-gIV-p12-item-3-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-1._fase-gIV-p12-item-4-sub-4.1": [
+      "introduction missing or taken from another question"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-1._fase-gV-p14-item-2-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-2._fase-gI-p4-item-1-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-2._fase-gI-p4-item-2-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-2._fase-gI-p5-item-6-sub-6.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-2._fase-gI-p5-item-6-sub-6.3": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-2._fase-gII-p8-item-1-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-Fase_especial-gII-p6-item-2-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p11-item-1-sub-1.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p11-item-1-sub-1.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p11-item-1-sub-1.3": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-F_sica_e_Qu_mica_A_715-Fase_especial-gV-p11-item-2-sub-2.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2020-Filosofia_714-Fase_especial-gNA-p1-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2020-Filosofia_714-Fase_especial-gNA-p2-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2020-Filosofia_714-Fase_especial-gNA-p2-item-5-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2020-Filosofia_714-Fase_especial-gNA-p3-item-8-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2020-Geografia_A_719-2._fase-gNA-p11-item-7-sub-7.2": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2020-Geografia_A_719-2._fase-gNA-p16-item-11-sub-11.1": [
+      "first line missing"
+    ],
+    "eduqa-2020-Geografia_A_719-2._fase-gNA-p16-item-11-sub-11.2": [
+      "first line missing"
+    ],
+    "eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2020-Matem_tica_A_635-2._fase-gNA-p3-item-5-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2020-Matem_tica_A_635-2._fase-gNA-p4-item-8-sub-8.2": [
+      "first line missing"
+    ],
+    "eduqa-2020-Matem_tica_A_635-Fase_especial-gNA-p3-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2020-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p14-item-9-sub-9.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2020-Portugu_s_639-1._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2020-Portugu_s_639-2._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2021-Biologia_e_Geologia_702-1._fase-gI-p4-item-7-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-Biologia_e_Geologia_702-1._fase-gII-p13-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2021-Biologia_e_Geologia_702-2._fase-gII-p13-item-2-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2021-Biologia_e_Geologia_702-Fase_especial-gI-p2-item-1-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-Biologia_e_Geologia_702-Fase_especial-gII-p12-item-2-o2": [
+      "blank to be filled in lost",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2021-Economia_A_712-1._fase-gI-p2-item-2-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Economia_A_712-1._fase-gI-p8-item-12-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Economia_A_712-2._fase-gI-p2-item-2-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2021-Economia_A_712-Fase_especial-gI-p10-item-14-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Economia_A_712-Fase_especial-gI-p8-item-12-sub-12.1": [
+      "first line missing"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-1._fase-gNA-p5-item-3-sub-3.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-1._fase-gNA-p7-item-5-sub-5.4": [
+      "blank to be filled in lost",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-1._fase-gNA-p8-item-6-sub-6.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-1._fase-gNA-p9-item-8-sub-8.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-2._fase-gNA-p10-item-8-sub-8.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-2._fase-gNA-p11-item-10-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-2._fase-gNA-p3-item-1-sub-1.3.2": [
+      "blank to be filled in lost",
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-2._fase-gNA-p4-item-2-sub-2.2.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-2._fase-gNA-p8-item-6-sub-6.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-Fase_especial-gNA-p9-item-5-sub-5.1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2021-F_sica_e_Qu_mica_A_715-Fase_especial-gNA-p9-item-5-sub-5.2": [
+      "first line missing"
+    ],
+    "eduqa-2021-Filosofia_714-2._fase-gNA-p1-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2021-Filosofia_714-2._fase-gNA-p2-item-3-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Filosofia_714-2._fase-gNA-p3-item-6-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Filosofia_714-2._fase-gNA-p4-item-7-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Filosofia_714-2._fase-gNA-p4-item-9-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2021-Filosofia_714-Fase_especial-gNA-p5-item-10-o1": [
+      "first line missing"
+    ],
+    "eduqa-2021-Matem_tica_A_635-1._fase-gNA-p5-item-8-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2021-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p10-item-8-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2021-Portugu_s_639-1._fase-gI-p2-item-2-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-Portugu_s_639-1._fase-gI-p4-item-6-o1": [
+      "blank to be filled in lost",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2021-Portugu_s_639-2._fase-gI-p2-item-3-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-Portugu_s_639-2._fase-gI-p4-item-4-o1": [
+      "blank to be filled in lost",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2021-Portugu_s_639-Fase_especial-gI-p3-item-3-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2021-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": [
+      "blank to be filled in lost",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2022-Biologia_e_Geologia_702-1._fase-gI-p2-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2022-Biologia_e_Geologia_702-1._fase-gI-p6-item-11-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2022-Biologia_e_Geologia_702-Fase_especial-gI-p4-item-4-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2022-Biologia_e_Geologia_702-Fase_especial-gIII-p15-item-4-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2022-Economia_A_712-1._fase-gI-p7-item-13-sub-13.1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2022-Economia_A_712-1._fase-gI-p7-item-13-sub-13.2": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2022-F_sica_e_Qu_mica_A_715-1._fase-gNA-p9-item-5-sub-5.4": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2022-F_sica_e_Qu_mica_A_715-2._fase-gNA-p3-item-1-sub-1.2.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2022-F_sica_e_Qu_mica_A_715-2._fase-gNA-p3-item-1-sub-1.2.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2022-F_sica_e_Qu_mica_A_715-Fase_especial-gNA-p10-item-5-sub-5.3": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2022-Filosofia_714-1._fase-gNA-p2-item-4-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2022-Matem_tica_A_635-Fase_especial-gNA-p4-item-8-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2022-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.2": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2022-Portugu_s_639-1._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2022-Portugu_s_639-2._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2022-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2023-Biologia_e_Geologia_702-Fase_especial-gIII-p14-item-4-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2023-Economia_A_712-1._fase-gNA-p2-item-2-o1": [
+      "first line missing"
+    ],
+    "eduqa-2023-Economia_A_712-2._fase-gNA-p2-item-2-o1": [
+      "first line missing"
+    ],
+    "eduqa-2023-Economia_A_712-Fase_especial-gNA-p11-item-14-o1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2023-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-3-sub-6.4": [
+      "introduction missing or taken from another question"
+    ],
+    "eduqa-2023-F_sica_e_Qu_mica_A_715-2._fase-gNA-p7-item-5-sub-5.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2023-Filosofia_714-2._fase-gNA-p3-item-5-o1": [
+      "first line missing"
+    ],
+    "eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-5-sub-5.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2023-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p9-item-6-sub-6.2": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2023-Portugu_s_639-1._fase-gI-p4-item-5-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2023-Portugu_s_639-1._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gII-p6-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gII-p6-item-2-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gII-p7-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gII-p7-item-4-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gII-p7-item-5-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2023-Portugu_s_639-2._fase-gII-p7-item-6-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Biologia_e_Geologia_702-2._fase-gIII-p12-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-F_sica_e_Qu_mica_A_715-1._fase-gNA-p4-item-3-sub-1.2": [
+      "introduction missing or taken from another question"
+    ],
+    "eduqa-2024-F_sica_e_Qu_mica_A_715-2._fase-gNA-p11-item-5-sub-5.3.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2024-F_sica_e_Qu_mica_A_715-2._fase-gNA-p5-item-3-sub-1.3": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2024-F_sica_e_Qu_mica_A_715-2._fase-gNA-p7-item-3-sub-3.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2024-F_sica_e_Qu_mica_A_715-Fase_especial-gNA-p3-item-1-sub-1.4": [
+      "figure needed for the answer missing"
+    ],
+    "eduqa-2024-F_sica_e_Qu_mica_A_715-Fase_especial-gNA-p6-item-3-sub-3.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2024-Hist_ria_B_723-1._fase-gII-p7-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Hist_ria_B_723-2._fase-gIII-p9-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Matem_tica_A_635-2._fase-gNA-p5-item-7-sub-7.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p11-item-8-sub-8.2": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p7-item-5-sub-5.3": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p8-item-5-sub-5.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2024-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p8-item-5-sub-5.3": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2024-Matem_tica_B_735-2._fase-gNA-p2-item-1-o1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2024-Portugu_s_639-2._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gII-p6-item-1-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gII-p7-item-2-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gII-p7-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gII-p7-item-4-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gII-p7-item-5-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2024-Portugu_s_639-Fase_especial-gII-p7-item-6-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2025-Biologia_e_Geologia_702-1._fase-gII-p12-item-1-o2": [
+      "words split between lines, with the first letters apart",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2025-Biologia_e_Geologia_702-2._fase-gII-p12-item-1-o2": [
+      "words split between lines, with the first letters apart",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2025-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-9-sub-9.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2025-F_sica_e_Qu_mica_A_715-1._fase-gNA-p6-item-4-sub-4.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2025-Geografia_A_719-1._fase-gNA-p10-item-3-sub-6.2": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2025-Geografia_A_719-2._fase-gNA-p5-item-3-sub-3.3": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2025-Matem_tica_A_635-Fase_especial-gNA-p5-item-8-sub-8.2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p9-item-5-sub-5.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p4-item-1-sub-1.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2025-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-2._fase-gNA-p7-item-5-sub-5.3": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2025-Matem_tica_B_735-1._fase-gNA-p8-item-6-sub-6.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2025-Portugu_s_639-1._fase-gI-p3-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2025-Portugu_s_639-1._fase-gI-p4-item-6-o1": [
+      "words split between lines, with the first letters apart",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2025-Portugu_s_639-2._fase-gI-p2-item-3-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-2025-Portugu_s_639-2._fase-gI-p4-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2025-Portugu_s_639-2._fase-gII-p7-item-3-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2025-Portugu_s_639-Fase_especial-gI-p5-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2026-Biologia_e_Geologia_702-1._fase-gII-p11-item-1-o2": [
+      "words split between lines, with the first letters apart",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2026-Biologia_e_Geologia_702-1._fase-gII-p11-item-2-o2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2026-F_sica_e_Qu_mica_A_715-1._fase-gNA-p11-item-8-sub-8.5": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2026-F_sica_e_Qu_mica_A_715-1._fase-gNA-p5-item-2-sub-2.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2026-F_sica_e_Qu_mica_A_715-1._fase-gNA-p5-item-2-sub-2.2": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2026-F_sica_e_Qu_mica_A_715-1._fase-gNA-p8-item-6-sub-6.1": [
+      "blank to be filled in lost"
+    ],
+    "eduqa-2026-F_sica_e_Qu_mica_A_715-2._fase-gNA-p9-item-5-sub-5.1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2026-Geografia_A_719-2._fase-gNA-p14-item-10-sub-10.2": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2026-Hist_ria_A_623-2._fase-gIII-p11-item-4-o1": [
+      "words split between lines, with the first letters apart"
+    ],
+    "eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-1._fase-gNA-p13-item-9-o1": [
+      "symbols, superscripts or arrows lost or replaced"
+    ],
+    "eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p12-item-9-sub-9.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p6-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-2026-Matem_tica_Aplicada_s_Ci_ncias_Sociais_835-Fase_especial-gNA-p8-item-5-sub-5.2": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2026-Matem_tica_B_735-1._fase-gNA-p2-item-2-sub-2.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2026-Matem_tica_B_735-1._fase-gNA-p3-item-3-sub-3.1": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2026-Matem_tica_B_735-2._fase-gNA-p5-item-4-sub-4.2": [
+      "line breaks written out as a backslash and an n"
+    ],
+    "eduqa-2026-Portugu_s_639-1._fase-gI-p7-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-2026-Portugu_s_639-Fase_especial-gI-p6-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p3-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2013-Matem_tica_92-1._fase-gNA-p4-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p3-item-1-sub-1.1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2013-Matem_tica_92-2._fase-gNA-p5-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p3-item-7-sub-7.1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2014-Matem_tica_92-1._fase-gNA-p5-item-14-sub-14.2.1-cad2": [
+      "introduction missing or taken from another question"
+    ],
+    "eduqa-bas-2014-Matem_tica_92-2._fase-gNA-p3-item-8-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2015-Matem_tica_92-1._fase-gNA-p4-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2015-Matem_tica_92-2._fase-gNA-p3-item-10-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2015-Portugu_s_91-Fase_especial-gIII-p10-item-3-sub-3.1": [
+      "underlining or bold that the question refers to lost"
+    ],
+    "eduqa-bas-2015-Portugu_s_91-Fase_especial-gIII-p10-item-3-sub-3.2": [
+      "underlining or bold that the question refers to lost"
+    ],
+    "eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p2-item-6-sub-6.2-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2016-Matem_tica_92-2._fase-gNA-p4-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2017-Matem_tica_92-1._fase-gNA-p4-item-12-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2017-Matem_tica_92-2._fase-gNA-p4-item-15-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2017-Matem_tica_92-Fase_especial-gNA-p3-item-13-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2018-Matem_tica_92-1._fase-gNA-p3-item-8-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p3-item-8-o1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2018-Matem_tica_92-Fase_especial-gNA-p4-item-2-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2018-Portugu_s_55-Documentos-gNA-p10-item-12-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2018-Portugu_s_55-Documentos-gNA-p13-item-17-o1": [
+      "underlining or bold that the question refers to lost"
+    ],
+    "eduqa-bas-2018-Portugu_s_55-Documentos-gNA-p5-item-7-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2018-Portugu_s_55-Documentos-gNA-p9-item-10-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2018-Portugu_s_55-Documentos-gNA-p9-item-9-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2018-Portugu_s_91-2._fase-gII-p5-item-2-sub-2.3": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-bas-2018-Portugu_s_91-2._fase-gII-p8-item-8-o1": [
+      "text of the next block left at the end"
+    ],
+    "eduqa-bas-2021-Matem_tica_92_prova_disponibilizada_s_escolas_-1._fase-gNA-p2-item-8-sub-8.1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2021-Portugu_s_55-Documentos-gNA-p11-item-15-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_55-Documentos-gNA-p5-item-5-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_55-Documentos-gNA-p5-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_55-Documentos-gNA-p9-item-10-sub-10.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_55-Documentos-gNA-p9-item-10-sub-10.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p10-item-8-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p10-item-9-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p11-item-12-sub-12.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p11-item-12-sub-12.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p5-item-3-sub-3.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p5-item-3-sub-3.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p5-item-3-sub-3.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p5-item-3-sub-3.4": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p9-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2021-Portugu_s_91_prova_disponibilizada_s_escolas_-1._fase-gNA-p9-item-7-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p2-item-8-sub-8.1-cad2": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2022-Matem_tica_92-1._fase-gNA-p4-item-1-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p10-item-13-o1": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p3-item-1-o1": [
+      "listening question, which depends on an audio recording"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p5-item-4-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p5-item-5-sub-5.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p7-item-7-sub-7.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p7-item-7-sub-7.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p7-item-7-sub-7.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p9-item-10-sub-10.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-1._fase-gNA-p9-item-10-sub-10.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p3-item-1-o1": [
+      "listening question, which depends on an audio recording"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p5-item-4-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p5-item-5-sub-5.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p5-item-5-sub-5.2": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p7-item-7-sub-7.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p7-item-7-sub-7.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p7-item-7-sub-7.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p7-item-7-sub-7.4": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p9-item-10-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p9-item-12-sub-12.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2022-Portugu_s_91-2._fase-gNA-p9-item-12-sub-12.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Matem_tica_92-2._fase-gNA-p4-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2023-Matem_tica_92-2._fase-gNA-p4-item-4-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2023-Matem_tica_92-Fase_especial-gNA-p4-item-3-o1": [
+      "formula lost or damaged"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p10-item-12-o1": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p5-item-3-sub-3.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p5-item-3-sub-3.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p7-item-5-sub-5.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p7-item-5-sub-5.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p8-item-7-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p9-item-8-o1": [
+      "words split between lines, with the first letters apart",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p9-item-9-sub-9.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-1._fase-gNA-p9-item-9-sub-9.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p5-item-3-sub-3.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p5-item-3-sub-3.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p5-item-3-sub-3.3": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p8-item-5-sub-5.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p8-item-5-sub-5.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p8-item-5-sub-5.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p8-item-5-sub-5.4": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p9-item-7-sub-7.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p9-item-7-sub-7.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p9-item-7-sub-7.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p9-item-7-sub-7.4": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-2._fase-gNA-p9-item-7-sub-7.5": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p5-item-3-sub-3.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p5-item-3-sub-3.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p5-item-4-o1": [
+      "text of the next block left at the end",
+      "blank to be filled in lost",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p7-item-5-sub-5.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p7-item-5-sub-5.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p8-item-7-sub-7.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p8-item-7-sub-7.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p8-item-7-sub-7.3": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p8-item-7-sub-7.4": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p9-item-9-sub-9.1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p9-item-9-sub-9.2": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2023-Portugu_s_91-Fase_especial-gNA-p9-item-9-sub-9.3": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p5-item-5-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p5-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p5-item-7-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p7-item-10-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p7-item-9-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p8-item-11-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p8-item-12-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p8-item-13-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p8-item-14-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p8-item-15-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p9-item-16-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-1._fase-gNA-p9-item-17-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p5-item-5-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p5-item-6-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p5-item-7-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p5-item-8-o1": [
+      "text of the next block left at the end",
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p7-item-10-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p7-item-11-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p7-item-12-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p7-item-9-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p8-item-13-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p8-item-14-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p8-item-15-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p8-item-16-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ],
+    "eduqa-bas-2024-Portugu_s_91-2._fase-gNA-p8-item-17-o1": [
+      "reading passage, table or experiment that the question depends on missing"
+    ]
+  }
+}

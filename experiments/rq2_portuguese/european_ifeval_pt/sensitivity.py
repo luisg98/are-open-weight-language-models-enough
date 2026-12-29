@@ -10,7 +10,10 @@ contrasts (Holm-adjusted within the family) plus AMALIA against Qwen3-4B-Instruc
   language detector can affect;
 - without the prompts on which either configuration of a pair reached the 1,024-token output cap
   or failed;
-- with both exclusions.
+- with both exclusions;
+- on the 406 prompts outside the first run. The eight contrasts were first recorded with the results of a
+  135-prompt sample, whose responses were reused when the run was extended to all 541 prompts, so only these
+  406 are independent of that first look.
 
     python experiments/rq2_portuguese/european_ifeval_pt/sensitivity.py
 """
@@ -112,12 +115,19 @@ def main() -> None:
     for m in models:
         print(f"  {m}: capped or failed on {len(troubled[m])} prompts")
 
+    # Every configuration but Llama starts its journal with the 135 prompts of the first run; Llama's cache held 59 more.
+    openings = {frozenset([r["key"] for r in rows if r["model_key"] == m][:135]) for m in models if m != "llama"}
+    assert len(openings) == 1
+    first_run = next(iter(openings))
+    assert len(first_run) == 135
+
     keys = [ex.key for ex in inputs]
     variants = {
         "all prompts": lambda a, b: keys,
         "without language instructions": lambda a, b: [k for k in keys if k not in language],
         "without capped or failed responses": lambda a, b: [k for k in keys if k not in troubled[a] | troubled[b]],
         "both exclusions": lambda a, b: [k for k in keys if k not in language | troubled[a] | troubled[b]],
+        "outside the first 135 prompts": lambda a, b: [k for k in keys if k not in first_run],
     }
     report = {}
     for name, select in variants.items():

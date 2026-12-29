@@ -1,7 +1,7 @@
 """Score and compare the six 9B-class models on National Exams PT (6643 items).
 
 Checks that every stored answer belongs to the published question and reproduces its score, then writes
-analysis.json: accuracy by area, paired differences from AMALIA with exam-group bootstrap intervals, the
+analysis.json: accuracy by area, paired differences from AMALIA with exam-group bootstrap intervals and tests, the
 sensitivity analyses, the exams of 2026 against the earlier ones, and the effect of accepting explicit
 answer labels.
 
@@ -108,6 +108,27 @@ def adjusted_contrasts(answers: dict, items: list, campaign: dict) -> dict:
             for model, c in campaign['contrasts'].items()}
 
 
+def sign_flip_tests(answers: dict, items: list, campaign: dict, draws: int = 200_000) -> dict:
+    """Two-sided sign-flip tests of the five differences from AMALIA over whole exam groups, with Holm's correction.
+    Each draw swaps the scores of the two models at random in every group."""
+    members = collections.defaultdict(list)
+    for item in items:
+        members[item['group_id']].append(item['candidate_id'])
+    rng = np.random.default_rng(bm.SEED)
+    p = {}
+    for model, contrast in campaign['contrasts'].items():
+        first = answers[contrast['first']]
+        sums = np.array([sum(float(first[c]['correct']) - float(answers[model][c]['correct']) for c in cs)
+                         for cs in members.values()], dtype=np.float32)
+        hits = 0
+        for start in range(0, draws, 10_000):
+            signs = 2 * rng.integers(0, 2, size=(min(10_000, draws - start), len(sums)), dtype=np.int8) - 1
+            hits += int((np.abs(signs.astype(np.float32) @ sums) >= abs(float(sums.sum())) - 1e-3).sum())
+        p[model] = (hits + 1) / (draws + 1)
+    return {model: {'difference_pp': campaign['contrasts'][model]['difference_pp'], 'p': p[model], 'p_holm': q}
+            for model, q in zip(p, bm.holm(list(p.values())))}
+
+
 def explicit_label(answers: dict, by_id: dict) -> dict:
     """Accuracy (%) when a labelled answer line also counts for the choice items left without a letter."""
     report = {}
@@ -140,6 +161,7 @@ def main() -> None:
     report = {
         'items': len(items), 'groups': len({i['group_id'] for i in items}), 'campaign': campaign,
         'contrasts_bonferroni_5': adjusted_contrasts(answers, items, campaign),
+        'contrasts_holm_5': sign_flip_tests(answers, items, campaign),
         'sensitivity': {
             'all_items': estimate(items, answers),
             'equal_area': estimate(items, answers, equal_area=True),

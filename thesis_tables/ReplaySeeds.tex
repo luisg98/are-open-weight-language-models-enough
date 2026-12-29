@@ -1,28 +1,28 @@
 % LFM3 seed 42 comes from the original replay run; the other seeds come from the repeat study.
-\begin{table}[!htbp]
-\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3.5pt}
-\begin{tabular}{@{}lcccccccc@{}}
+\begin{table}[H]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccccccccccc@{}}
 \toprule
- & \tblspan{4}{LFM3-1.7B} & \tblspan{4}{Ministral 3 3B} \\
-\cmidrule(lr){2-5}\cmidrule(lr){6-9}
-\rowcolor{tblhead}\textbf{Metric} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} \\
+ & \tblspan{4}{\thsub{LFM3-1.7B}{with replay}} & & \tblspan{4}{\thsub{LFM3-1.7B}{Qasper alone}} & & \tblspan{4}{\thsub{Ministral 3 3B}{with replay}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){7-10}\cmidrule(lr){12-15}
+\rowcolor{tblhead}\textbf{Metric} & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} & & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} & & \textbf{42} & \textbf{43} & \textbf{44} & \thsub{Mean}{$\pm$ SD} \\
 \midrule
-LongBench Qasper (F1) & 47.18 & 45.53 & 44.82 & $45.84\pm1.21$ & 49.89 & 50.49 & 49.75 & $50.04\pm0.39$ \\
-Qasper test (F1) & 57.54 & 56.09 & 53.41 & $55.68\pm2.09$ & 60.43 & 60.86 & 61.17 & $60.82\pm0.37$ \\
-GSM8K, numerical & 83.67 & 84.33 & 87.00 & $85.00\pm1.76$ & 87.67 & 86.67 & 85.33 & $86.56\pm1.17$ \\
-GSM8K, strict cue & 36.33 & 52.33 & 48.67 & $45.78\pm8.38$ & 8.33 & 6.00 & 3.67 & $6.00\pm2.33$ \\
-IFEval, strict & 72.27 & 73.20 & 73.57 & $73.01\pm0.67$ & 59.15 & 60.07 & 59.33 & $59.52\pm0.49$ \\
-IFEval, loose & 77.45 & 77.08 & 77.63 & $77.39\pm0.28$ & 62.29 & 63.77 & 62.85 & $62.97\pm0.75$ \\
-European IFEval PT & 60.07 & 61.37 & 60.63 & $60.69\pm0.65$ & 47.69 & 47.32 & 48.98 & $48.00\pm0.87$ \\
-MultiNews (ROUGE-L) & 21.61 & 21.97 & 22.33 & $21.97\pm0.36$ & 20.13 & 20.16 & 19.97 & $20.08\pm0.10$ \\
-EU-MMLU, exact & 47.63 & 48.96 & 50.47 & $49.02\pm1.42$ & 63.57 & 62.24 & 62.81 & $62.87\pm0.67$ \\
-EU-MMLU, first char. & 47.82 & 49.15 & 50.47 & $49.15\pm1.33$ & 64.14 & 62.43 & 62.81 & $63.12\pm0.90$ \\
+LongBench Qasper & 47.2 & 45.5 & 44.8 & $45.8\pm1.2$ & & 47.3 & 47.4 & 46.2 & $47.0\pm0.7$ & & 49.9 & 50.5 & 49.7 & $50.0\pm0.4$ \\
+Qasper test split & 57.5 & 56.1 & 53.4 & $55.7\pm2.1$ & & 56.5 & 55.8 & 53.7 & $55.3\pm1.4$ & & 60.4 & 60.9 & 61.2 & $60.8\pm0.4$ \\
+GSM8K, numerical & 83.7 & 84.3 & 87.0 & $85.0\pm1.8$ & & 26.0 & 24.0 & 14.3 & $21.4\pm6.2$ & & 87.7 & 86.7 & 85.3 & $86.6\pm1.2$ \\
+GSM8K, strict cue & 36.3 & 52.3 & 48.7 & $45.8\pm8.4$ & & 10.0 & 10.3 & 4.3 & $8.2\pm3.4$ & & 8.3 & 6.0 & 3.7 & $6.0\pm2.3$ \\
+IFEval, strict & 72.3 & 73.2 & 73.6 & $73.0\pm0.7$ & & 47.1 & 42.7 & 38.8 & $42.9\pm4.2$ & & 59.1 & 60.1 & 59.3 & $59.5\pm0.5$ \\
+IFEval, loose & 77.4 & 77.1 & 77.6 & $77.4\pm0.3$ & & 49.0 & 43.6 & 39.6 & $44.1\pm4.7$ & & 62.3 & 63.8 & 62.8 & $63.0\pm0.7$ \\
+European IFEval PT & 60.1 & 61.4 & 60.6 & $60.7\pm0.6$ & & 38.3 & 36.8 & 33.3 & $36.1\pm2.6$ & & 47.7 & 47.3 & 49.0 & $48.0\pm0.9$ \\
+MultiNews & 21.6 & 22.0 & 22.3 & $22.0\pm0.4$ & & 18.4 & 20.5 & 17.6 & $18.8\pm1.5$ & & 20.1 & 20.2 & 20.0 & $20.1\pm0.1$ \\
+EU-MMLU, exact & 47.6 & 49.0 & 50.5 & $49.0\pm1.4$ & & 48.6 & 48.4 & 47.2 & $48.1\pm0.7$ & & 63.6 & 62.2 & 62.8 & $62.9\pm0.7$ \\
+EU-MMLU, first char. & 47.8 & 49.1 & 50.5 & $49.1\pm1.3$ & & 48.8 & 48.6 & 47.4 & $48.3\pm0.7$ & & 64.1 & 62.4 & 62.8 & $63.1\pm0.9$ \\
 \bottomrule
 \end{tabular}
 \par\vspace{2pt}
 \begin{minipage}{\linewidth}\scriptsize
-Columns 42--44 denote training seeds. Ministral's runs used its second replay set. SD is the sample standard deviation. Scores are on a 0--100 scale.
+Units as in Table~\ref{tab:ft-retention-joint}. 42--44 are training seeds, and SD is the sample standard deviation. Ministral used its second replay set, kept from 1278 GSM8K and 1365 \texttt{no\_robots} attempts (the first is not archived), and trained on Qasper alone only with seed 42.
 \end{minipage}
-\caption{Replay scores across three training seeds.}
+\caption{Scores across three training seeds.}
 \label{tab:replay-seeds}
 \end{table}

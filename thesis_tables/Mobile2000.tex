@@ -1,29 +1,29 @@
 \begin{table}[!htbp]
 \centering\singlespacing\small
-\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}lcccc@{}}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l>{\hspace{20pt}}c<{\hspace{20pt}}ccccc@{}}
 \toprule
-\textbf{Build} & \thsub{Accuracy}{(\%)} & \thsub{Latency}{median (s)} & \thsub{Decode rate}{(tok/s)} & \thsub{Memory}{(GB)} \\
+\textbf{Build} & \thsub{Accuracy}{(\%)} & \thsub{Latency}{median (s)} & \thsub{TTFT}{median (s)} & \thsub{Decode rate}{median (tok/s)} & \thsub{Output}{mean (tok)} & \thsub{Memory}{median (GB)} \\
 \midrule
-\tblgroup{5}{IPHONE 11 PRO, 4 GB} \\
-\hspace{0.75em}Qwen2.5 1.5B & 38.3 $\pm$ 2.1 & 10.7 & 17.9 & 1.3 \\
-\hspace{0.75em}LFM3-1.7B & 31.5 $\pm$ 2.0 & 64.5 & 9.2 & 1.4 \\
-\hspace{0.75em}LFM2.5 1.2B & 25.4 $\pm$ 1.9 & 13.6 & 15.0 & 0.9 \\
-\hspace{0.75em}Llama 3.2 1B & 22.4 $\pm$ 1.8 & 12.2 & 27.1 & 1.1 \\
+\tblgroup{7}{IPHONE 11 PRO, 4 GB} \\
+\hspace{0.75em}Qwen2.5 1.5B & 38.3 $\pm$ 2.1 & 10.7 & 10.4 & 17.9 & 19.6 & 1.3 \\
+\hspace{0.75em}LFM3-1.7B & 31.5 $\pm$ 2.0 & 64.5 & 11.4 & 9.2 & 390.0 & 1.4 \\
+\hspace{0.75em}LFM2.5 1.2B & 25.4 $\pm$ 1.9 & 13.6 & 8.2 & 15.0 & 77.2 & 0.9 \\
+\hspace{0.75em}Llama 3.2 1B & 22.4 $\pm$ 1.8 & 12.2 & 7.7 & 27.1 & 125.2 & 1.1 \\
 \midrule
-\tblgroup{5}{IPHONE 14 PRO, 6 GB} \\
-\hspace{0.75em}Qwen2.5 3B & 44.3 $\pm$ 2.2 & 3.3 & 15.8 & 2.2 \\
-\hspace{0.75em}Llama 3.2 3B & 35.8 $\pm$ 2.1 & 3.4 & 17.6 & 2.7 \\
-\hspace{0.75em}LFM2.5 2.6B & 31.0 $\pm$ 2.0 & 51.7 & 9.0 & 1.9 \\
+\tblgroup{7}{IPHONE 14 PRO, 6 GB} \\
+\hspace{0.75em}Qwen2.5 3B & 44.3 $\pm$ 2.2 & 3.3 & 2.8 & 15.8 & 8.9 & 2.2 \\
+\hspace{0.75em}Llama 3.2 3B & 35.8 $\pm$ 2.1 & 3.4 & 3.2 & 17.6 & 13.9 & 2.7 \\
+\hspace{0.75em}LFM2.5 2.6B & 31.0 $\pm$ 2.0 & 51.7 & 2.5 & 9.0 & 374.9 & 1.9 \\
 \midrule
-\tblgroup{5}{BASELINE} \\
-\hspace{0.75em}Random guess$^\dagger$ & 21.5 & & & \\
+\tblgroup{7}{BASELINE} \\
+\hspace{0.75em}Random guess$^\dagger$ & 21.5 & & & & & \\
 \bottomrule
 \end{tabular}
 \par\vspace{3pt}
 \begin{minipage}{\linewidth}
 \footnotesize
-$^\dagger$Expected accuracy when guessing among A--D and leaving other questions unanswered. Accuracy is shown with the rounded 95\% Wilson half-width. Decode rate and memory are medians.
+$^\dagger$Expected accuracy when guessing among A--D and leaving other questions unanswered. Accuracy is shown with the rounded 95\% Wilson half-width.
 \end{minipage}
 \caption{National Exams PT on two iPhones (2000 questions per build).}
 \label{tab:rq4-ondevice}

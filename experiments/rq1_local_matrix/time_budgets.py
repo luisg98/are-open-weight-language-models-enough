@@ -2,9 +2,9 @@
 
 1. For every configuration and binary benchmark (HumanEval+, GSM8K read robustly, IFEval), the share of
    items solved within 5, 10 and 30 seconds of end-to-end latency, from the archived per-item records.
-2. The latency equation of the dissertation: each item's latency predicted from its prompt and output
-   token counts and its configuration's median prefill and decode rates (Ollama's own timings), against
-   the measured end-to-end latency; and the accuracy within each budget computed from the predicted
+2. Latency as prompt reading plus token generation: each item's latency predicted from its prompt and
+   output token counts and its configuration's median prefill and decode rates (Ollama's own timings),
+   against the measured end-to-end latency; and the accuracy within each budget computed from the predicted
    latencies against that computed from the measured ones.
 
 Offline and deterministic:

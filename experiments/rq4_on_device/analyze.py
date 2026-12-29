@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import collections
 import itertools
+import re
 import statistics
 import sys
 from decimal import ROUND_HALF_UP, Decimal
@@ -54,9 +55,11 @@ def run_metrics(records: list, items: dict, group_draws, unit, sizes) -> dict:
                             for t in ('choice_exact', 'numeric_exact', 'short_text_exact')},
         'first_token_seconds_median': statistics.median(r['first_visible_seconds'] for r in records if r.get('first_visible_seconds') is not None),
         'latency_seconds_median': statistics.median(latency), 'latency_seconds_p90': percentile(latency, 0.9),
+        'latency_seconds_p95': statistics.quantiles(latency, n=20, method='inclusive')[-1],
         'decode_tokens_per_second_median': statistics.median(r['decode_tokens_per_second'] for r in records if r.get('decode_tokens_per_second') is not None),
         'memory_gb_median': statistics.median(r['memory_footprint_bytes'] for r in records) / 1e9,
         'output_tokens_median': statistics.median(r['output_tokens'] for r in records),
+        'output_tokens_mean': statistics.fmean(r['output_tokens'] for r in records),
         'capped': len(capped), 'capped_correct': sum(r['correct'] for r in capped),
         'shorter': len(stopped), 'shorter_correct': sum(r['correct'] for r in stopped),
         'unidentified': sum(r['parsed_answer'] in (None, '') for r in records),
@@ -102,6 +105,8 @@ def main() -> None:
     signs = np.random.default_rng(SEED).choice([-1.0, 1.0], size=(DRAWS, len(groups)))
     report = {'items': len(ids), 'exam_groups': len(groups),
               'choice_questions': sum(i['scoring_method'] == 'choice_exact' for i in sample),
+              'choice_questions_by_area': {a: sum(i['scoring_method'] == 'choice_exact' and bm.AREA_MAP[i['reporting_area']] == a
+                                                  for i in sample) for a in AREAS},
               'runs': {key: {'device': builds[key]['device'], **run_metrics(records, by_id, draws, unit, sizes)}
                        for key, records in runs.items()}}
 
@@ -155,51 +160,70 @@ def fmt(value) -> str:
     return str(Decimal(str(value)).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP))
 
 
-def rows_by_phone(report: dict, builds: dict, phones: tuple, span: int, cells) -> list:
-    lines = []
-    for number, (phone, memory) in enumerate(phones):
-        if number:
-            lines.append(r'\midrule')
-        lines.append(r'\tblgroup{' + str(span) + '}{' + phone.upper() + ', ' + str(memory) + r' GB} \\')
-        lines += [r'\hspace{0.75em}' + ' & '.join([builds[key]['label'], *cells(r)]) + r' \\'
-                  for key, r in report['runs'].items() if r['device'] == phone]
-    return lines
+PHONES = (('iPhone 11 Pro', 4), ('iPhone 14 Pro', 6))  # memory in GB
+AREA_LABELS = {'maths': 'Mathematics', 'science': 'Science', 'pt': 'Portuguese', 'humanities_social': 'Hum./Soc.'}
 
 
 def main_table(report: dict, builds: dict) -> str:
-    def cells(r):
-        half = (r['wilson95'][1] - r['wilson95'][0]) / 2
-        return [fmt(r['accuracy']) + r' $\pm$ ' + fmt(half), fmt(r['latency_seconds_median']),
-                fmt(r['decode_tokens_per_second_median']), fmt(r['memory_gb_median'])]
-    return '\n'.join([
-        r'\begin{table}[!htbp]', r'\centering\singlespacing\small', r'\setlength{\tabcolsep}{4pt}',
-        r'\begin{tabular}{@{}lcccc@{}}', r'\toprule',
-        r'\textbf{Build} & \thsub{Accuracy}{(\%)} & \thsub{Latency}{median (s)} & \thsub{Decode rate}{(tok/s)} & \thsub{Memory}{(GB)} \\',
-        r'\midrule', *rows_by_phone(report, builds, (('iPhone 11 Pro', 4), ('iPhone 14 Pro', 6)), 5, cells),
-        r'\midrule', r'\tblgroup{5}{BASELINE} \\',
-        r'\hspace{0.75em}Random guess$^\dagger$ & ' + fmt(100 * report['choice_questions'] / 4 / report['items']) + r' & & & \\',
+    lines = [r'\begin{table}[!htbp]', r'\centering\singlespacing\small', r'\setlength{\tabcolsep}{3pt}',
+             r'\begin{tabular}{@{}l>{\hspace{20pt}}c<{\hspace{20pt}}ccccc@{}}', r'\toprule',
+             r'\textbf{Build} & \thsub{Accuracy}{(\%)} & \thsub{Latency}{median (s)} & \thsub{TTFT}{median (s)}'
+             r' & \thsub{Decode rate}{median (tok/s)} & \thsub{Output}{mean (tok)} & \thsub{Memory}{median (GB)} \\', r'\midrule']
+    for number, (phone, memory) in enumerate(PHONES):
+        lines += [*([r'\midrule'] if number else []), r'\tblgroup{7}{' + phone.upper() + f', {memory}' + r' GB} \\']
+        for key, r in report['runs'].items():
+            if r['device'] != phone:
+                continue
+            half = (r['wilson95'][1] - r['wilson95'][0]) / 2
+            lines.append(r'\hspace{0.75em}' + ' & '.join([
+                builds[key]['label'], fmt(r['accuracy']) + r' $\pm$ ' + fmt(half), fmt(r['latency_seconds_median']),
+                fmt(r['first_token_seconds_median']), fmt(r['decode_tokens_per_second_median']), fmt(r['output_tokens_mean']),
+                fmt(r['memory_gb_median'])]) + r' \\')
+    return '\n'.join(lines + [
+        r'\midrule', r'\tblgroup{7}{BASELINE} \\',
+        r'\hspace{0.75em}Random guess$^\dagger$ & ' + fmt(100 * report['choice_questions'] / 4 / report['items']) + r' & & & & & \\',
         r'\bottomrule', r'\end{tabular}', r'\par\vspace{3pt}', r'\begin{minipage}{\linewidth}',
-        r'\footnotesize', r'$^\dagger$Expected accuracy when guessing among A--D and leaving other questions unanswered. Accuracy is shown with the rounded 95\% Wilson half-width. Decode rate and memory are medians.',
+        r'\footnotesize', r'$^\dagger$Expected accuracy when guessing among A--D and leaving other questions unanswered. Accuracy is shown with the rounded 95\% Wilson half-width.',
         r'\end{minipage}', r'\caption{National Exams PT on two iPhones (2000 questions per build).}',
         r'\label{tab:rq4-ondevice}', r'\end{table}', ''])
 
 
 def format_table(report: dict, builds: dict) -> str:
+    """The two scorers, the deadlines, the areas and the answer format, one column per build."""
+    keys = [key for phone, _ in PHONES for key, r in report['runs'].items() if r['device'] == phone]
+    runs = [report['runs'][key] for key in keys]
     share = 100 / report['items']
+    heads = [r'\thwrap{%s}{%s}' % re.fullmatch(r'(.+?)[ -]([\d.]+B)', builds[key]['label']).groups() for key in keys]
 
-    def cells(r):
-        return [fmt(share * r['campaign_reading_correct']), fmt(r['accuracy']),
-                ' / '.join(fmt(r['within_deadline'][f'{s}s']['accuracy']) for s in DEADLINES),
-                fmt(share * r['format_compliant']), str(r['unidentified']), fmt(share * r['capped']), fmt(r['inference_minutes'])]
+    def row(label: str, cells: list, guess: str = '') -> str:
+        return ' & '.join([r'\hspace{0.75em}' + label, *cells, guess]) + r' \\'
+
+    areas = []
+    for area, label in AREA_LABELS.items():
+        size = runs[0]['areas'][area][1]
+        areas.append(row(f'{label} ({size})', [fmt(100 * r['areas'][area][0] / size) for r in runs],
+                         fmt(25 * report['choice_questions_by_area'][area] / size)))
     return '\n'.join([
-        r'\begin{table}[!htbp]', r'\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3pt}',
-        r'\begin{tabular}{@{}lccccccc@{}}', r'\toprule',
-        r'\textbf{Build} & \thsub{Frozen}{score (\%)} & \thsub{v3}{score (\%)} & \thsub{v3, 10 s / 30 s}{(\%)} & \thsub{Format}{compliance (\%)} & \thsub{Unparseable}{(items)} & \thsub{Capped}{(\%)} & \thsub{Summed}{time (min)} \\',
-        r'\midrule', *rows_by_phone(report, builds, (('iPhone 14 Pro', 6), ('iPhone 11 Pro', 4)), 8, cells),
+        r'\begin{table}[H]', r'\centering\singlespacing\footnotesize\setlength{\tabcolsep}{2.5pt}',
+        r'\begin{tabular}{@{}lcccccccc@{}}', r'\toprule',
+        r' & \tblspan{4}{iPhone 11 Pro, 4 GB} & \tblspan{3}{iPhone 14 Pro, 6 GB} & \\', r'\cmidrule(lr){2-5}\cmidrule(lr){6-8}',
+        r'\rowcolor{tblhead}\textbf{Measure} & ' + ' & '.join(heads) + r' & \thwrap{Random}{guess} \\', r'\midrule',
+        r'\tblgroup{9}{ACCURACY (\%)} \\',
+        row('Corrected scorer', [fmt(r['accuracy']) for r in runs], fmt(100 * report['choice_questions'] / 4 / report['items'])),
+        row('Frozen scorer', [fmt(share * r['campaign_reading_correct']) for r in runs]),
+        *(row(f'Within {s} s', [fmt(r['within_deadline'][f'{s}s']['accuracy']) for r in runs]) for s in DEADLINES),
+        r'\midrule', r'\tblgroup{9}{ACCURACY BY AREA (\%)} \\', *areas,
+        r'\midrule', r'\tblgroup{9}{ANSWERS} \\',
+        row(r'Exact format (\%)', [fmt(share * r['format_compliant']) for r in runs]),
+        row('Unidentified (items)', [str(r['unidentified']) for r in runs]),
+        row(r'Capped (\%)', [fmt(share * r['capped']) for r in runs]),
+        row('Latency, p95 (s)', [fmt(r['latency_seconds_p95']) for r in runs]),
         r'\bottomrule', r'\end{tabular}', r'\par\vspace{2pt}', r'\begin{minipage}{\linewidth}\scriptsize',
-        r'Format measures strict compliance regardless of correctness. Summed inference latency excludes thermal waits.',
-        r'\end{minipage}', r'\caption{Scorer versions, deadlines, answer format and summed time on 2000 phone questions.}',
-        r'\label{tab:app-phone-format}', r'\end{table}', ''])
+        r'The corrected scorer, used for the areas and the deadlines too, also accepts explicitly labelled answers. The number of '
+        r'questions follows each area. The runs used no prefix caching, and LFM3-1.7B and LFM2.5 2.6B received an empty '
+        r'\texttt{<think></think>} prefix.',
+        r'\end{minipage}', r'\caption{Scores, areas and answer format on the 2000 phone questions.}',
+        r'\label{tab:app-phone-format}', r'\label{tab:app-phone-areas}', r'\end{table}', ''])
 
 
 if __name__ == '__main__':

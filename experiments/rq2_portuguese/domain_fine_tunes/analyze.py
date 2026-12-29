@@ -2,9 +2,10 @@
 
 Pairs: Qwen3-8B and Llama 3.1 8B, each with a science fine-tune (MegaScience) and a mathematics fine-tune
 (ODA-Math, OpenMath2). Within a pair only the weights differ. The science pairs ran with 512 output tokens.
-The mathematics pairs ran with 512 and with 8192, because 512 cut most responses of ODA-Math; the table
-reports 8192. Every stored answer is checked against its item and rescored, then the script writes
-summary.json and the thesis tables DomainPairs.tex and DomainCap.tex.
+The mathematics pairs ran with 512 and with 8192, because 512 cut most responses of ODA-Math; the text of the
+dissertation gives 8192. Every stored answer is checked against its item and rescored, then the script writes
+summary.json and the thesis table DomainPairs.tex, which has both caps and the ODA-Math run cut at three caps
+in between.
 
     python experiments/rq2_portuguese/domain_fine_tunes/analyze.py
 """
@@ -31,9 +32,14 @@ PAIRS = {  # set/family: (base, fine-tune)
     'maths_8192/qwen3': ('qwen3_8b_base', 'qwen3_8b_oda_math'),
     'maths_8192/llama31': ('llama31_base', 'openmath2_llama31'),
 }
-REPORTED = {'science_512/qwen3': 512, 'science_512/llama31': 512, 'maths_8192/qwen3': 8192, 'maths_8192/llama31': 8192}
-LABELS = {'qwen3_8b_megascience': 'Qwen3-8B-MegaScience', 'llama31_megascience': 'Llama3.1-8B-MegaScience',
-          'qwen3_8b_oda_math': 'Qwen3-8B-ODA-Math', 'openmath2_llama31': 'OpenMath2-Llama3.1-8B'}
+REPORTED = ('science_512/qwen3', 'science_512/llama31', 'maths_8192/qwen3', 'maths_8192/llama31')
+CAPS = (1024, 2048, 4096)
+GROUPS = {  # table heading: the sets of one fine-tune
+    'QWEN3-8B-MEGASCIENCE, SCIENCE': ('science_512/qwen3',),
+    'LLAMA3.1-8B-MEGASCIENCE, SCIENCE': ('science_512/llama31',),
+    'OPENMATH2-LLAMA3.1-8B, MATHEMATICS': ('maths_512/llama31', 'maths_8192/llama31'),
+    'QWEN3-8B-ODA-MATH, MATHEMATICS': ('maths_512/qwen3', 'maths_8192/qwen3'),
+}
 
 
 def load(folder: str, model: str, items: list) -> dict:
@@ -88,17 +94,52 @@ def campaign_accuracy(answers: dict, by_id: dict) -> float:
     return sum(r['status'] == 'ok' and bm.score(r['output_text'], by_id[c]) for c, r in answers.items()) / len(answers)
 
 
-def pp(value: float) -> str:
-    return f'{value:+.1f}'.replace('-', '$-$')
+def signed(value: float) -> str:
+    return f'${value:+.1f}$'
 
 
-def table(columns, header, body, caption, label, tabcolsep='5pt', note=None):
-    return '\n'.join([r'\begin{table}[htbp]', r'\centering', r'\singlespacing', r'\footnotesize',
-                      r'\setlength{\tabcolsep}{' + tabcolsep + '}',
-                      r'\begin{tabular}{@{}' + columns + r'@{}}', r'\toprule', header + r' \\', r'\midrule',
-                      *body, r'\bottomrule', r'\end{tabular}',
-                      *([r'\par\vspace{2pt}', r'\begin{minipage}{\linewidth}\scriptsize', note, r'\end{minipage}'] if note else []),
-                      r'\caption{' + caption + '}', r'\label{' + label + '}', r'\end{table}', ''])
+def table_row(cap: int, e: dict, unidentified: str = '', both: str = '', campaign: str = '') -> str:
+    low, high = e['interval_95_pp']
+    return (f'{cap} & {100 * e["base"]["accuracy"]:.1f} & {100 * e["fine_tune"]["accuracy"]:.1f} & '
+            f'{signed(e["difference_pp"])} $[{low:.1f},{high:.1f}]$ & {unidentified} & {e["fine_tune"]["capped"]} & {both} & {campaign}'
+            + r' \\')
+
+
+def run_row(name: str, e: dict, items: int) -> str:
+    both = e['both_identified']
+    return table_row(int(name.split('/')[0].split('_')[1]), e,
+                     ' / '.join(f'{100 * e[m]["unidentified"] / items:.1f}' for m in ('base', 'fine_tune')),
+                     f'{signed(both["difference_pp"])} ({both["items"]})', signed(e['campaign_reading']['difference_pp']))
+
+
+def table(pairs: dict, curve: dict, subsets: dict) -> str:
+    """One table with the runs of the four fine-tunes; ``curve`` holds the ODA-Math run cut at three caps."""
+    body = []
+    for heading, names in GROUPS.items():
+        items = subsets[names[0].split('/')[0]]
+        # Letters A to D guessed and the other items left blank.
+        guess = 100 * sum(i['scoring_method'] == 'choice_exact' for i in items) / 4 / len(items)
+        body += [*([r'\midrule'] if body else []),
+                 r'\tblgroup{8}{' + heading + rf' ({len(items)} QUESTIONS, {guess:.1f}\% BY GUESSING)' + r'} \\']
+        runs = [run_row(name, pairs[name], len(items)) for name in names]
+        if heading.startswith('QWEN3-8B-ODA'):
+            runs[1:1] = [table_row(cap, curve[cap]) for cap in CAPS]
+        body += runs
+    return '\n'.join([
+        r'\begin{table}[H]', r'\centering', r'\singlespacing', r'\footnotesize', r'\setlength{\tabcolsep}{2pt}',
+        r'\begin{tabular}{@{}rccccccc@{}}', r'\toprule',
+        r'\thsub{Cap}{(tokens)} & \thsub{Base}{(\%)} & \thsub{Fine-tuned}{(\%)} & \thsub{Difference}{[95\% interval]}'
+        r' & \thsub{Unidentified}{base / tuned (\%)} & \thsub{Capped}{tuned (items)} & \thsub{Both identified}{gap (pp), $n$}'
+        r' & \thsub{Original scorer}{gap (pp)} \\', r'\midrule', *body, r'\bottomrule', r'\end{tabular}',
+        r'\par\vspace{2pt}', r'\begin{minipage}{\linewidth}\scriptsize',
+        r'Unidentified answers count as wrong. Gaps are fine-tuned minus base in percentage points. '
+        r'The rows from 1024 to 4096 tokens rescore prefixes of answers from the runs with an 8192-token cap. '
+        r'The last two columns are post-hoc checks. In the first, $n$ is the number of items with identifiable answers from both models. '
+        r'The original scorer, that of the exam campaign, can read the verb '
+        r"\textit{é} (``is'') as option E and scores unfinished reasoning. Correcting both would move no score of "
+        r'Table~\ref{tab:rq2-exams} by more than 0.2 points.', r'\end{minipage}',
+        r'\caption{Subject fine-tunes against their base models, on the exam questions of their area.}',
+        r'\label{tab:ft-domain-pairs}', r'\end{table}', ''])
 
 
 def main() -> None:
@@ -124,51 +165,25 @@ def main() -> None:
                                   'mean_generated_tokens': {m: statistics.mean(r.get('eval_count') or 0 for r in x.values())
                                                             for m, x in (('base', a), ('fine_tune', b))}}
 
-    body, both = [], []
-    for name, cap in REPORTED.items():
-        e, items = summary['pairs'][name], subsets[name.split('/')[0]]
-        low, high = e['interval_95_pp']
-        guess = 100 * sum(i['scoring_method'] == 'choice_exact' for i in items) / 4 / len(items)
-        unidentified = ' / '.join(f'{100 * e[m]["unidentified"] / len(items):.1f}' for m in ('base', 'fine_tune'))
-        body.append(f'{LABELS[PAIRS[name][1]]} & {cap} & {guess:.1f} & {100 * e["base"]["accuracy"]:.1f} & '
-                    f'{100 * e["fine_tune"]["accuracy"]:.1f} & {pp(e["difference_pp"])} ({pp(low)} to {pp(high)}) & '
-                    f'{unidentified}' + r' \\')
-        both.append(e['both_identified'])
-    note = ('Guess: multiple-choice letters guessed, other items blank. The bases are not instruction-tuned, and unidentified '
-            'answers count as wrong. Post-hoc gains on the items that both models answered identifiably, by row: '
-            + ', '.join(f'${b["difference_pp"]:+.1f}$ ({b["items"]}{" items" if b is both[0] else ""})' for b in both) + '.')
-    tables = {'DomainPairs.tex': table('lrccccc',
-        r'\textbf{Fine-tune} & \thsub{Output cap}{(tokens)} & \textbf{Guess} & \textbf{Base} & \textbf{Fine-tuned} & \thsub{Difference}{(95\% interval)} & \thsub{Unidentified}{base / tuned (\%)}',
-        body, r'Accuracy (\%) of four fine-tunes and their base models on the exam items of their area.',
-        'tab:ft-domain-pairs', tabcolsep='3pt', note=note)}
-
     # ODA-Math and its base by output cap: the 512-token run, the 8192-token run cut at each cap, and the whole run.
     positions = bm.read(RESULTS / 'cut_positions.json')
     base, tuned = PAIRS['maths_8192/qwen3']
     items = subsets['maths_8192']
     a, b = runs['maths_8192/qwen3']
     curve = {512: summary['pairs']['maths_512/qwen3']}
-    for cap in (1024, 2048, 4096):
+    for cap in CAPS:
         curve[cap] = compare(cut(a, positions[base], cap, by_id), cut(b, positions[tuned], cap, by_id), items)
     curve[8192] = summary['pairs']['maths_8192/qwen3']
-    lines = []
     for cap, e in curve.items():
         low, high = e['interval_95_pp']
         summary['cap_curve'][str(cap)] = {'fine_tune': e['fine_tune']['accuracy'], 'base': e['base']['accuracy'],
                                           'fine_tune_capped': e['fine_tune']['capped'], 'difference_pp': e['difference_pp'],
                                           'interval_95_pp': [low, high]}
-        lines.append(f'{cap} & {100 * e["fine_tune"]["accuracy"]:.1f} & {100 * e["base"]["accuracy"]:.1f}'
-                     f' & {e["fine_tune"]["capped"]} & {pp(e["difference_pp"])} ({pp(low)} to {pp(high)})' + r' \\')
     check = compare(cut(a, positions[base], 512, by_id), cut(b, positions[tuned], 512, by_id), items)
     summary['cap_curve_check_512'] = {
         'cut_from_8192': {m: check[m]['accuracy'] for m in ('fine_tune', 'base')},
         'separate_run': {m: curve[512][m]['accuracy'] for m in ('fine_tune', 'base')}}
-    tables['DomainCap.tex'] = table('rcccc',
-        r'\thsub{Output cap}{(tokens)} & \textbf{ODA-Math} & \textbf{Base} & \thsub{Capped answers}{ODA-Math} & \thsub{Difference}{(95\% interval)}',
-        lines, f'ODA-Math and its base on the {len(items)} mathematics items by output cap (accuracy, \\%).',
-        'tab:ft-domain-cap')
-    for name, text in tables.items():
-        (TABLES / name).write_bytes(text.encode('utf-8'))
+    (TABLES / 'DomainPairs.tex').write_bytes(table(summary['pairs'], curve, subsets).encode('utf-8'))
     bm.write(RESULTS / 'summary.json', summary)
     for name in REPORTED:
         e = summary['pairs'][name]

@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \tblspan{2}{European IFEval PT} & \tblspan{2}{EU-MMLU} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+\rowcolor{tblhead}\textbf{Build} & \thsub{Score}{(\%)} & \thsub{Difference}{points ($p$)} & \thsub{Score}{(\%)} & \thsub{Difference}{points ($p$)} \\
+\midrule
+\tblgroup{5}{AMALIA 9B DPO} \\
+\hspace{0.75em}Third-party, Q4\_K\_M & 72.3 &  & 57.7 &  \\
+\hspace{0.75em}Third-party, Q4\_K\_M, repeated & 71.0 & $-1.3$ (0.349) &  &  \\
+\hspace{0.75em}Official weights, Q4\_K\_M & 71.7 & $-0.6$ (0.795) & 58.1 & $+0.4$ (0.791) \\
+\hspace{0.75em}Official weights, Q8\_0 & 72.1 & $-0.2$ (1.000) & 60.7 & $+3.0$ (0.033) \\
+\midrule
+\tblgroup{5}{EUROLLM 9B 2512} \\
+\hspace{0.75em}Third-party, Q4\_K\_M & 53.6 &  & 51.0 &  \\
+\hspace{0.75em}Third-party, Q4\_K\_M, repeated & 53.4 & $-0.2$ (1.000) &  &  \\
+\hspace{0.75em}Official weights, Q4\_K\_M & 47.1 & $-6.5$ ($<0.001$) & 51.4 & $+0.4$ (0.908) \\
+\hspace{0.75em}Official weights, Q8\_0 & 52.3 & $-1.3$ (0.576) & 54.6 & $+3.6$ (0.076) \\
+\midrule
+\tblgroup{5}{AMALIA MINUS EUROLLM} \\
+\hspace{0.75em}Official weights, Q8\_0 &  & $+19.8$ ($<0.001$) &  & $+6.1$ (0.004) \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+Desktop runs, with exact McNemar tests, unadjusted. The differences of each model are from its third-party build. The converted builds kept the chat template and stop tokens of the third-party ones. EU-MMLU has 527 questions, after a screen for Portuguese with Apple's NaturalLanguage framework and the exclusion of 35 that match the German split. On the laptop, the four models of EU-MMLU scored within 0.8 points of the desktop, and equal weight per subject kept their order.
+\end{minipage}
+\caption{AMALIA and EuroLLM 9B converted from the official weights.}
+\label{tab:app-official-weights}
+\end{table}

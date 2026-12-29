@@ -99,24 +99,27 @@ def fmt(value: float, digits: int, sign: bool = False) -> str:
 
 
 def table(summary: dict) -> str:
-    lines = [r'\begin{table}[!htbp]', r'\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3.2pt}',
-             r'\begin{tabular}{@{}lrrrrrr@{}}', r'\toprule',
-             r'\textbf{Model} & \thsub{A}{(\%)} & \thsub{B}{(\%)} & \thsub{A $-$ B}{pp [95\% CI]} & \thsub{McNemar}{\(p\)} & \thsub{Same}{correctness (\%)} & \thsub{Same}{text (\%)} \\']
-    for comparison, title in GROUP_TITLES.items():
-        lines += [r'\midrule', r'\tblgroup{7}{' + title + r'} \\']
+    """A longtable, which can break only between two groups (every other row ends in \\*)."""
+    lines = [r'\begingroup', r'\singlespacing\footnotesize\setlength{\tabcolsep}{10.67pt}', r'\makeatletter\@intbltrue\makeatother',
+             r'\rowcolors{2}{white}{tblzebra}', r'\setlength{\LTpre}{8pt}\setlength{\LTpost}{8pt}',
+             r'\begin{longtable}{@{}lrrrrrr@{}}', r'\toprule',
+             r'\textbf{Model} & \thsub{A}{(\%)} & \thsub{B}{(\%)} & \thsub{A $-$ B}{pp [95\% CI]} & \thsub{McNemar}{\(p\)} & \thsub{Same}{correctness (\%)} & \thsub{Same}{text (\%)} \\',
+             r'\midrule', r'\endhead', r'\bottomrule', r'\endfoot', r'\bottomrule', r'\noalign{\vspace{2pt}}', r'\hiderowcolors',
+             r'\multicolumn{7}{@{}p{\linewidth}@{}}{\scriptsize McNemar tests are unadjusted. The four Mac--RTX pairs of 7B to 9B models used an '
+             r'8192-token context, the others 4608 tokens. The matched Ollama runs used flash attention and an 8-bit key-value cache on both computers.} \\',
+             r'\caption{Paired accuracy on all 2000 exam questions of the phone set.}', r'\label{tab:app-device-pairs}', r'\endlastfoot',
+             r'\showrowcolors', r'\noalign{\makeatletter\global\tbl@ncols=7\relax\global\tbl@col\z@\makeatother}']
+    for number, (comparison, title) in enumerate(GROUP_TITLES.items()):
+        lines += [*([r'\midrule'] if number else []), r'\tblgroup{7}{' + title + r'} \\*']
         for label, a, b in COMPARISONS[comparison]:
             p = summary[comparison][f'{a} - {b}']
             low, high = (fmt(v, 1) for v in p['interval_95_pp'])
             probability = '$<0.001$' if p['mcnemar_p'] < 0.001 else fmt(p['mcnemar_p'], 3)
             lines.append(r'\hspace{0.75em}' + ' & '.join([
                 label, fmt(p['accuracy_a'], 1), fmt(p['accuracy_b'], 1),
-                f'${fmt(p["difference_pp"], 2, sign=True)}\\,[{low},{high}]$', probability,
-                fmt(p['same_correctness_pct'], 1), fmt(p['identical_text_pct'], 1)]) + r' \\')
-    return '\n'.join(lines + [
-        r'\bottomrule', r'\end{tabular}', r'\par\vspace{2pt}', r'\begin{minipage}{\linewidth}\scriptsize',
-        r'McNemar tests are unadjusted. The four Mac--RTX pairs of 7B to 9B models used an 8192-token context, the others 4608 tokens.',
-        r'\end{minipage}', r'\caption{Paired accuracy on all 2000 exam questions of the phone set.}',
-        r'\label{tab:app-device-pairs}', r'\end{table}', ''])
+                f'${fmt(p["difference_pp"], 2, sign=True)}$ $[{low},{high}]$', probability,
+                fmt(p['same_correctness_pct'], 1), fmt(p['identical_text_pct'], 1)]) + r' \\*')
+    return '\n'.join(lines + [r'\end{longtable}', r'\makeatletter\@intblfalse\makeatother', r'\rowcolors{1}{}{}', r'\endgroup', ''])
 
 
 def main() -> None:

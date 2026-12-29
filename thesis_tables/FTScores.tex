@@ -1,0 +1,37 @@
+\begin{table}[H]
+\centering\singlespacing\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \tblspan{3}{LFM3-1.7B} & \tblspan{3}{Ministral 3 3B, second recipe} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+\rowcolor{tblhead}\textbf{Measure} & \textbf{Base} & \textbf{Qasper-only} & \textbf{With replay} & \textbf{Base} & \textbf{Qasper-only} & \textbf{With replay} \\
+\midrule
+\tblgroup{7}{QASPER} \\
+\hspace{0.75em}LongBench (200), F1 & 24.03 & 47.31 & 47.18 & 41.00 & 49.25 & 49.84 \\
+\hspace{0.75em}Test split (1451), F1 & 28.35 & 56.47 & 57.54 & 46.11 & 60.48 & 60.64 \\
+\hspace{0.75em}Unused papers (406), F1 & 25.01 & 50.43 & 50.48 & 38.05 & 53.82 & 52.60 \\
+\hspace{0.75em}Unused papers, precision & 21.35 & 58.22 & 57.76 & 39.85 & 60.28 & 57.04 \\
+\hspace{0.75em}Unused papers, recall & 46.01 & 50.11 & 50.48 & 42.76 & 55.88 & 55.10 \\
+\hspace{0.75em}Unused papers, words per answer & 30.2 & 6.5 & 9.4 & 8.0 & 11.9 & 10.6 \\
+\hspace{0.75em}Unused papers, empty answers & 45 & 0 & 0 & 0 & 0 & 0 \\
+\hspace{0.75em}Unused papers, median time (s) & 7.2 & 0.3 & 0.3 &  &  &  \\
+\midrule
+\tblgroup{7}{OTHER TASKS} \\
+\hspace{0.75em}GSM8K, numerical (\%) & 84.00 & 26.00 & 83.67 & 84.67 & 80.33 & 85.67 \\
+\hspace{0.75em}GSM8K, strict cue (\%) & 49.33 & 10.00 & 36.33 & 1.67 & 28.67 & 8.33 \\
+\hspace{0.75em}IFEval, strict (\%) & 73.20 & 47.13 & 72.27 & 56.38 & 44.55 & 58.60 \\
+\hspace{0.75em}IFEval, loose (\%) & 78.74 & 48.98 & 77.45 & 64.14 & 46.03 & 62.29 \\
+\hspace{0.75em}European IFEval PT (\%) & 61.74 & 38.26 & 60.07 & 47.87 & 40.48 & 47.13 \\
+\hspace{0.75em}MultiNews (ROUGE-L) & 20.87 & 18.41 & 21.61 & 19.02 & 26.75 & 19.96 \\
+\hspace{0.75em}EU-MMLU, exact letter (\%) & 18.98 & 48.58 & 47.63 & 61.86 & 41.37 & 64.52 \\
+\hspace{0.75em}EU-MMLU, first character (\%) & 36.24 & 48.77 & 47.82 & 61.86 & 62.24 & 64.71 \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{\linewidth}\scriptsize
+The number of questions follows each Qasper set. Ministral answered four requests at a time, so its response times are left out.
+\end{minipage}
+\caption{Scores before and after fine-tuning, seed 42, F16 builds.}
+\label{tab:ft-retention-joint}
+\label{tab:app-ft-parts}
+\end{table}

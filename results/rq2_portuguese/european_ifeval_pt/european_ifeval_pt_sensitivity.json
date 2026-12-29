@@ -366,5 +366,97 @@
       "p_exact": 0.5504125118224712,
       "p_holm_prespecified": null
     }
+  ],
+  "outside the first 135 prompts": [
+    {
+      "first": "amalia_dpo_hf_sys",
+      "second": "amalia",
+      "n": 406,
+      "first_rate": 71.67487684729063,
+      "second_rate": 66.25615763546799,
+      "difference": 5.41871921182266,
+      "p_exact": 0.016853089894602595,
+      "p_holm_prespecified": 0.016853089894602595
+    },
+    {
+      "first": "amalia_dpo_hf_sys",
+      "second": "llama",
+      "n": 406,
+      "first_rate": 71.67487684729063,
+      "second_rate": 50.0,
+      "difference": 21.67487684729064,
+      "p_exact": 1.464188616706865e-14,
+      "p_holm_prespecified": 1.171350893365492e-13
+    },
+    {
+      "first": "amalia_dpo_hf_sys",
+      "second": "qwen",
+      "n": 406,
+      "first_rate": 71.67487684729063,
+      "second_rate": 61.82266009852217,
+      "difference": 9.852216748768473,
+      "p_exact": 0.0003304000183913207,
+      "p_holm_prespecified": 0.0006608000367826414
+    },
+    {
+      "first": "amalia_dpo_hf_sys",
+      "second": "eurollm",
+      "n": 406,
+      "first_rate": 71.67487684729063,
+      "second_rate": 53.20197044334975,
+      "difference": 18.472906403940886,
+      "p_exact": 5.969502290052047e-11,
+      "p_holm_prespecified": 3.5817013740312284e-10
+    },
+    {
+      "first": "amalia",
+      "second": "eurollm",
+      "n": 406,
+      "first_rate": 66.25615763546799,
+      "second_rate": 53.20197044334975,
+      "difference": 13.054187192118226,
+      "p_exact": 4.950860259590817e-06,
+      "p_holm_prespecified": 2.4754301297954082e-05
+    },
+    {
+      "first": "ministral3_8b",
+      "second": "amalia_dpo_hf_sys",
+      "n": 406,
+      "first_rate": 50.24630541871921,
+      "second_rate": 71.67487684729063,
+      "difference": -21.428571428571427,
+      "p_exact": 5.591514238827387e-13,
+      "p_holm_prespecified": 3.914059967179171e-12
+    },
+    {
+      "first": "ministral3_8b",
+      "second": "qwen",
+      "n": 406,
+      "first_rate": 50.24630541871921,
+      "second_rate": 61.82266009852217,
+      "difference": -11.576354679802956,
+      "p_exact": 0.00010494716691942186,
+      "p_holm_prespecified": 0.00041978866767768743
+    },
+    {
+      "first": "qwen3_4b_inst",
+      "second": "qwen",
+      "n": 406,
+      "first_rate": 71.67487684729063,
+      "second_rate": 61.82266009852217,
+      "difference": 9.852216748768473,
+      "p_exact": 0.0001982369985545843,
+      "p_holm_prespecified": 0.0005947109956637529
+    },
+    {
+      "first": "amalia_dpo_hf_sys",
+      "second": "qwen3_4b_inst",
+      "n": 406,
+      "first_rate": 71.67487684729063,
+      "second_rate": 71.67487684729063,
+      "difference": 0.0,
+      "p_exact": 1.0,
+      "p_holm_prespecified": null
+    }
   ]
 }
